@@ -623,7 +623,7 @@ class ClientsScreen extends StatelessWidget {
         builder: (c, snap) {
           if (!snap.hasData) return const Center(child: CircularProgressIndicator());
           final users = snap.data![0];
-          final grants = snap.data![1] as List<Map<String, dynamic>>;
+          final grants = snap.data![1];
           final mine = grants.where((g) => g['grantee_id'] == s.uid && g['revoked'] != true).toList();
           if (mine.isEmpty) return emptyState(context, 'لا يوجد عملاء منحوك التفويض', 'No clients have granted you access');
           return ListView(children: [

@@ -3,7 +3,11 @@
 ## 1) الحصول على APK/AAB تلقائياً (موصى به)
 1. ارفع مجلد المشروع إلى مستودع GitHub خاص بك.
 2. يعمل مسار `.github/workflows/build.yml` تلقائياً: اختبارات المرجع والخادم ← `flutter create` ← تطبيق `tool/patch_android.py` ← `flutter analyze` ← `flutter test` ← بناء APK وAAB.
-3. من تبويب **Actions** ← آخر تشغيل ← **Artifacts** نزّل `ame-smart-fitness-ai-1.0.0` (يحوي `app-release.apk` و`app-release.aab` و`SHA256SUMS.txt` وتقارير التحليل والاختبار).
+3. من تبويب **Actions** ← آخر تشغيل ← **Artifacts** نزّل `ame-smart-fitness-ai-1.2.0`. بداخله:
+   - `ame-smart-fitness-ai-arm64-v8a.apk` ← **هذا لمعظم الهواتف الحديثة** (أصغر حجماً).
+   - `ame-smart-fitness-ai-armeabi-v7a.apk` ← للهواتف القديمة 32-bit.
+   - `ame-smart-fitness-ai-universal.apk` ← يعمل على كل الهواتف لكنه كبير (~190 MB).
+   - `ame-smart-fitness-ai.aab` ← للنشر في Google Play، و`SHA256SUMS.txt` وتقارير التحليل والاختبار.
 
 ## 2) البناء على جهازك
 المتطلبات: Flutter 3.32.x، JDK 17، Android SDK (API 35)، Python 3.10+.
