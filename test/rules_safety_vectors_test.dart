@@ -7,6 +7,8 @@ import 'package:ame_smart_fitness_ai/engines/safety_engine.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'vectors.dart';
 
+String _title(String s) => s.length > 60 ? s.substring(0, 60) : s;
+
 void main() {
   group('inference (real rules.json)', () {
     final rules = ((loadJson('assets/data/rules.json') as Map)['rules'] as List).cast<Map<String, dynamic>>();
@@ -89,7 +91,7 @@ void main() {
     final foods = ((loadJson('assets/data/foods.json') as Map)['foods'] as List).map((e) => Food.fromJson(Map<String, dynamic>.from(e as Map))).toList();
     final ne = NutritionEngine(foods);
     for (final v in loadJson('test_vectors/nutrition_vectors.json') as List) {
-      test('${v['items']}'.substring(0, 60), () {
+      test(_title('${v['items']}'), () {
         final items = (v['items'] as List).map((e) => Map<String, dynamic>.from(e as Map)).toList();
         final got = (v['servings'] != null ? ne.recipePerServing(items, v['servings'] as int) : ne.total(items)).toJson();
         for (final k in (v['expected'] as Map).keys) {

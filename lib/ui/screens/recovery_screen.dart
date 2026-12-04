@@ -68,7 +68,7 @@ class _RecoveryScreenState extends State<RecoveryScreen> {
     }
   }
 
-  Widget _slider(String ar, String en, double v, ValueChanged<double> on, {String lowAr = 'منخفض', String highAr = 'مرتفع'}) => Column(
+  Widget _slider(String ar, String en, double v, ValueChanged<double> on) => Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
           Text('${t(context, ar, en)}: ${v.round()}/10'),

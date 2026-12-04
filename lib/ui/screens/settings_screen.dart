@@ -184,7 +184,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
             builder: (c, snap) {
               if (!snap.hasData) return const SizedBox();
               final g = (snap.data![0] as List<Map<String, dynamic>>).where((x) => x['client_id'] == s.uid && x['revoked'] != true).toList();
-              final users = snap.data![1] as List<Map<String, Object?>>;
+              final users = snap.data![1];
               if (g.isEmpty) return Text(t(context, 'لم تمنح أي مختص وصولاً لبياناتك.', 'You have not granted any professional access.'));
               return Column(children: [
                 for (final x in g)

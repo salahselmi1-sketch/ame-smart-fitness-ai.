@@ -77,10 +77,14 @@ class VoiceService {
       onResult: (r) {
         if (r.finalResult) onWords(r.recognizedWords);
       },
-      localeId: lang == 'ar' ? 'ar_SA' : 'en_US',
-      listenFor: const Duration(seconds: 6),
-      pauseFor: const Duration(seconds: 2),
-      listenOptions: SpeechListenOptions(onDevice: offline, partialResults: false, cancelOnError: true),
+      listenOptions: SpeechListenOptions(
+        onDevice: offline,
+        partialResults: false,
+        cancelOnError: true,
+        localeId: lang == 'ar' ? 'ar_SA' : 'en_US',
+        listenFor: const Duration(seconds: 6),
+        pauseFor: const Duration(seconds: 2),
+      ),
     );
   }
 

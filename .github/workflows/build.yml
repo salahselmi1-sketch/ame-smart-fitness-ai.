@@ -46,8 +46,10 @@ jobs:
       - name: Dependencies
         run: flutter pub get || flutter pub upgrade --major-versions
       - name: Static analysis
+        shell: bash
         run: flutter analyze --no-fatal-infos --no-fatal-warnings | tee analyze.txt
       - name: Unit tests (shared vectors with the reference implementation)
+        shell: bash
         run: flutter test --reporter expanded | tee flutter_test.txt
       - name: Release signing (optional)
         if: env.KS != ''
@@ -68,11 +70,13 @@ jobs:
           ls -l build/app/outputs/flutter-apk/app-release.apk build/app/outputs/bundle/release/app-release.aab
           sha256sum build/app/outputs/flutter-apk/app-release.apk build/app/outputs/bundle/release/app-release.aab | tee SHA256SUMS.txt
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: ame-smart-fitness-ai-1.0.0
           path: |
             build/app/outputs/flutter-apk/app-release.apk
             build/app/outputs/bundle/release/app-release.aab
             SHA256SUMS.txt
+          if-no-files-found: warn
             analyze.txt
             flutter_test.txt

@@ -266,7 +266,7 @@ class AppState extends ChangeNotifier {
     );
   }
 
-  /// Exercises temporarily excluded due to logged pain (tag "ex:<id>").
+  /// Exercises temporarily excluded due to logged pain (tag `ex:ID`).
   Set<String> painExcluded = {};
 
   Future<Map<String, double>> e1rmMap() async {

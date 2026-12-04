@@ -261,7 +261,7 @@ class _ProgressScreenState extends State<ProgressScreen> {
               title: t(context, 'صور قبل وبعد (خاصة)', 'Before / after photos (private)'),
               icon: Icons.photo_library,
               trailing: IconButton(icon: const Icon(Icons.add_a_photo), onPressed: _addPhoto),
-              child: photos.length < 1
+              child: photos.isEmpty
                   ? Text(t(context, 'لا توجد صور. الصور لا تغادر هاتفك.', 'No photos. Photos never leave your phone.'))
                   : Row(children: [
                       for (final p in [photos.last, if (photos.length > 1) photos.first])

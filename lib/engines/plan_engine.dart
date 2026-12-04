@@ -120,7 +120,7 @@ class PlanEngine {
   }
 
   /// Excluded when a contraindication tag matches, or when the exercise itself
-  /// was flagged by pain (restriction tag "ex:<id>").
+  /// was flagged by pain (restriction tag `ex:ID`).
   bool _allowed(Map<String, dynamic> ex, PlanInput i) =>
       !i.restrictions.contains('ex:${ex['id']}') &&
       SafetyEngine.exerciseAllowed((ex['contraindications'] as List).cast<String>(), i.restrictions);

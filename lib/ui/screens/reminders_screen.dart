@@ -69,10 +69,12 @@ class _RemindersScreenState extends State<RemindersScreen> {
                 trailing: const Icon(Icons.access_time),
                 onTap: () async {
                   final tm = await showTimePicker(context: dc, initialTime: TimeOfDay(hour: d['hour'] as int, minute: d['minute'] as int));
-                  if (tm != null) set(() {
-                    d['hour'] = tm.hour;
-                    d['minute'] = tm.minute;
-                  });
+                  if (tm != null) {
+                    set(() {
+                      d['hour'] = tm.hour;
+                      d['minute'] = tm.minute;
+                    });
+                  }
                 },
               ),
               Wrap(spacing: 4, children: [

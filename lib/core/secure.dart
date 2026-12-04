@@ -3,7 +3,7 @@
 import 'dart:convert';
 import 'dart:math' as math;
 import 'dart:typed_data';
-import 'package:cryptography/cryptography.dart';
+import 'package:cryptography/cryptography.dart' hide Pbkdf2;
 import 'package:flutter_secure_storage/flutter_secure_storage.dart';
 import '../engines/admin_engine.dart';
 

@@ -4,7 +4,6 @@ import 'package:flutter/material.dart';
 import '../../core/app_state.dart';
 import '../../core/i18n.dart';
 import '../../core/theme.dart';
-import '../widgets/common.dart';
 import 'library_screens.dart';
 
 class MuscleRegion {

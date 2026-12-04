@@ -321,7 +321,6 @@ class _RehabCaseScreenState extends State<RehabCaseScreen> {
 
   @override
   Widget build(BuildContext context) {
-    final s = AppScope.of(context);
     final ed = widget.editable;
     final pr = RehabEngine.progress(d);
     List<String> strs(String k) => ((d[k] as List?) ?? const []).map((e) => e is Map ? '${e['text']}' : '$e').toList();
