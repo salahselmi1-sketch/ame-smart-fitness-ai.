@@ -1,0 +1,769 @@
+[
+ {
+  "fn": "times",
+  "args": [
+   2026,
+   9,
+   1,
+   31.5326,
+   35.0998,
+   3
+  ],
+  "method": "umm_al_qura",
+  "ramadan": false,
+  "adjust": {},
+  "expected": {
+   "fajr": 4.809406576979122,
+   "sunrise": 6.252480294100585,
+   "maghrib": 19.06150105801595,
+   "dhuhr": 12.661074141853534,
+   "isha": 20.56150105801595
+  }
+ },
+ {
+  "fn": "times",
+  "args": [
+   2027,
+   2,
+   20,
+   31.5326,
+   35.0998,
+   2
+  ],
+  "method": "umm_al_qura",
+  "ramadan": true,
+  "adjust": {},
+  "expected": {
+   "fajr": 4.887662045638417,
+   "sunrise": 6.281377840953764,
+   "maghrib": 17.50367663864975,
+   "dhuhr": 11.888973685723238,
+   "isha": 19.50367663864975
+  }
+ },
+ {
+  "fn": "times",
+  "args": [
+   2027,
+   2,
+   20,
+   31.9454,
+   35.9284,
+   2
+  ],
+  "method": "jordan",
+  "ramadan": true,
+  "adjust": {
+   "fajr": -2,
+   "maghrib": 3
+  },
+  "expected": {
+   "fajr": 4.839446326053296,
+   "sunrise": 6.233384174341162,
+   "maghrib": 17.49131417620461,
+   "isha": 18.802931230643463,
+   "dhuhr": 11.833741616069492
+  }
+ },
+ {
+  "fn": "times",
+  "args": [
+   2027,
+   3,
+   1,
+   30.0444,
+   31.2357,
+   2
+  ],
+  "method": "egypt",
+  "ramadan": true,
+  "adjust": {},
+  "expected": {
+   "fajr": 4.919008913735237,
+   "sunrise": 6.3597870523837745,
+   "maghrib": 17.89560797269813,
+   "isha": 19.18362859918726,
+   "dhuhr": 12.12412685119904
+  }
+ },
+ {
+  "fn": "times",
+  "args": [
+   2027,
+   3,
+   5,
+   21.3891,
+   39.8579,
+   3
+  ],
+  "method": "umm_al_qura",
+  "ramadan": true,
+  "adjust": {},
+  "expected": {
+   "fajr": 5.372737117667267,
+   "sunrise": 6.639358365873134,
+   "maghrib": 18.43691861623834,
+   "dhuhr": 12.535645548919716,
+   "isha": 20.43691861623834
+  }
+ },
+ {
+  "fn": "times",
+  "args": [
+   2027,
+   6,
+   21,
+   69.6,
+   18.9,
+   2
+  ],
+  "method": "mwl",
+  "ramadan": false,
+  "adjust": {},
+  "expected": {
+   "fajr": null,
+   "sunrise": null,
+   "maghrib": null,
+   "isha": null,
+   "dhuhr": 12.769229510021372
+  }
+ },
+ {
+  "fn": "times",
+  "args": [
+   2030,
+   1,
+   15,
+   33.8938,
+   35.5018,
+   2
+  ],
+  "method": "mwl",
+  "ramadan": false,
+  "adjust": {},
+  "expected": {
+   "fajr": 5.253437821130251,
+   "sunrise": 6.717030923920267,
+   "maghrib": 16.86485902841401,
+   "isha": 18.24571391188245,
+   "dhuhr": 11.78889774625663
+  }
+ },
+ {
+  "fn": "times",
+  "args": [
+   2026,
+   12,
+   3,
+   31.5017,
+   34.4668,
+   2
+  ],
+  "method": "isna",
+  "ramadan": false,
+  "adjust": {},
+  "expected": {
+   "fajr": 5.2265050487435625,
+   "sunrise": 6.416315945638302,
+   "maghrib": 16.642088269966102,
+   "isha": 17.831934219590142,
+   "dhuhr": 11.530651200291306
+  }
+ },
+ {
+  "fn": "plan_day",
+  "args": {
+   "fajr": 4.75,
+   "maghrib": 17.5,
+   "isha": 19.5,
+   "fluids_ml": 2800
+  },
+  "expected": {
+   "fasting": true,
+   "consult_doctor": false,
+   "flags": [],
+   "windows": [
+    {
+     "id": "post_iftar",
+     "start": 19.5,
+     "end": 21.0,
+     "rpe_cap": 8,
+     "max_min": 60,
+     "types": [
+      "strength",
+      "cardio",
+      "mobility"
+     ]
+    },
+    {
+     "id": "post_taraweeh",
+     "start": 21.0,
+     "end": 22.0,
+     "rpe_cap": 7,
+     "max_min": 45,
+     "types": [
+      "strength",
+      "mobility"
+     ]
+    }
+   ],
+   "recommended": "post_iftar",
+   "meals": {
+    "iftar": {
+     "time": 17.5,
+     "share": 0.4,
+     "start_with": [
+      "water",
+      "dates"
+     ]
+    },
+    "post_taraweeh_snack": {
+     "time": 20.5,
+     "share": 0.2
+    },
+    "suhoor": {
+     "time": 4.0,
+     "share": 0.4,
+     "stop_eating": 4.583333333333333
+    }
+   },
+   "hydration": {
+    "schedule": [
+     {
+      "time": 17.5,
+      "ml": 500
+     },
+     {
+      "time": 18.5,
+      "ml": 350.0
+     },
+     {
+      "time": 19.5,
+      "ml": 350.0
+     },
+     {
+      "time": 20.5,
+      "ml": 350.0
+     },
+     {
+      "time": 21.5,
+      "ml": 350.0
+     },
+     {
+      "time": 22.5,
+      "ml": 350.0
+     },
+     {
+      "time": 4.0,
+      "ml": 500
+     }
+    ],
+    "total_ml": 2750.0,
+    "target_ml": 2800,
+    "covered_pct": 98.0
+   },
+   "volume_factor": 0.8,
+   "rpe_cap": 8,
+   "hiit_allowed": false,
+   "fasting_hours": 12.8
+  }
+ },
+ {
+  "fn": "plan_day",
+  "args": {
+   "fajr": 4.75,
+   "maghrib": 17.5,
+   "isha": 19.5,
+   "fluids_ml": 2800,
+   "level": "intermediate"
+  },
+  "expected": {
+   "fasting": true,
+   "consult_doctor": false,
+   "flags": [],
+   "windows": [
+    {
+     "id": "pre_iftar",
+     "start": 16.25,
+     "end": 17.25,
+     "rpe_cap": 6,
+     "max_min": 45,
+     "types": [
+      "low_intensity_cardio",
+      "mobility",
+      "technique"
+     ]
+    },
+    {
+     "id": "post_iftar",
+     "start": 19.5,
+     "end": 21.0,
+     "rpe_cap": 8,
+     "max_min": 60,
+     "types": [
+      "strength",
+      "cardio",
+      "mobility"
+     ]
+    },
+    {
+     "id": "post_taraweeh",
+     "start": 21.0,
+     "end": 22.0,
+     "rpe_cap": 7,
+     "max_min": 45,
+     "types": [
+      "strength",
+      "mobility"
+     ]
+    }
+   ],
+   "recommended": "post_iftar",
+   "meals": {
+    "iftar": {
+     "time": 17.5,
+     "share": 0.4,
+     "start_with": [
+      "water",
+      "dates"
+     ]
+    },
+    "post_taraweeh_snack": {
+     "time": 20.5,
+     "share": 0.2
+    },
+    "suhoor": {
+     "time": 4.0,
+     "share": 0.4,
+     "stop_eating": 4.583333333333333
+    }
+   },
+   "hydration": {
+    "schedule": [
+     {
+      "time": 17.5,
+      "ml": 500
+     },
+     {
+      "time": 18.5,
+      "ml": 350.0
+     },
+     {
+      "time": 19.5,
+      "ml": 350.0
+     },
+     {
+      "time": 20.5,
+      "ml": 350.0
+     },
+     {
+      "time": 21.5,
+      "ml": 350.0
+     },
+     {
+      "time": 22.5,
+      "ml": 350.0
+     },
+     {
+      "time": 4.0,
+      "ml": 500
+     }
+    ],
+    "total_ml": 2750.0,
+    "target_ml": 2800,
+    "covered_pct": 98.0
+   },
+   "volume_factor": 0.8,
+   "rpe_cap": 8,
+   "hiit_allowed": false,
+   "fasting_hours": 12.8
+  }
+ },
+ {
+  "fn": "plan_day",
+  "args": {
+   "fajr": 4.1,
+   "maghrib": 19.2,
+   "isha": 21.2,
+   "fluids_ml": 3300,
+   "level": "advanced",
+   "risk": [
+    "kidney_disease"
+   ]
+  },
+  "expected": {
+   "fasting": true,
+   "consult_doctor": true,
+   "flags": [
+    "kidney_disease"
+   ],
+   "windows": [
+    {
+     "id": "post_iftar",
+     "start": 21.2,
+     "end": 22.7,
+     "rpe_cap": 6,
+     "max_min": 45,
+     "types": [
+      "strength",
+      "cardio",
+      "mobility"
+     ]
+    }
+   ],
+   "recommended": "post_iftar",
+   "meals": {
+    "iftar": {
+     "time": 19.2,
+     "share": 0.4,
+     "start_with": [
+      "water",
+      "dates"
+     ]
+    },
+    "post_taraweeh_snack": {
+     "time": 22.2,
+     "share": 0.2
+    },
+    "suhoor": {
+     "time": 3.3499999999999996,
+     "share": 0.4,
+     "stop_eating": 3.933333333333333
+    }
+   },
+   "hydration": {
+    "schedule": [
+     {
+      "time": 19.2,
+      "ml": 500
+     },
+     {
+      "time": 20.2,
+      "ml": 600.0
+     },
+     {
+      "time": 21.2,
+      "ml": 600.0
+     },
+     {
+      "time": 22.2,
+      "ml": 600.0
+     },
+     {
+      "time": 23.2,
+      "ml": 600.0
+     },
+     {
+      "time": 3.3499999999999996,
+      "ml": 500
+     }
+    ],
+    "total_ml": 3400.0,
+    "target_ml": 3300,
+    "covered_pct": 103.0
+   },
+   "volume_factor": 0.8,
+   "rpe_cap": 8,
+   "hiit_allowed": false,
+   "fasting_hours": 15.1
+  }
+ },
+ {
+  "fn": "plan_day",
+  "args": {
+   "fajr": 4.75,
+   "maghrib": 17.5,
+   "isha": 19.5,
+   "fluids_ml": 2500,
+   "age": 70
+  },
+  "expected": {
+   "fasting": true,
+   "consult_doctor": true,
+   "flags": [
+    "age_65_plus"
+   ],
+   "windows": [
+    {
+     "id": "post_iftar",
+     "start": 19.5,
+     "end": 21.0,
+     "rpe_cap": 6,
+     "max_min": 45,
+     "types": [
+      "strength",
+      "cardio",
+      "mobility"
+     ]
+    },
+    {
+     "id": "post_taraweeh",
+     "start": 21.0,
+     "end": 22.0,
+     "rpe_cap": 7,
+     "max_min": 45,
+     "types": [
+      "strength",
+      "mobility"
+     ]
+    }
+   ],
+   "recommended": "post_iftar",
+   "meals": {
+    "iftar": {
+     "time": 17.5,
+     "share": 0.4,
+     "start_with": [
+      "water",
+      "dates"
+     ]
+    },
+    "post_taraweeh_snack": {
+     "time": 20.5,
+     "share": 0.2
+    },
+    "suhoor": {
+     "time": 4.0,
+     "share": 0.4,
+     "stop_eating": 4.583333333333333
+    }
+   },
+   "hydration": {
+    "schedule": [
+     {
+      "time": 17.5,
+      "ml": 500
+     },
+     {
+      "time": 18.5,
+      "ml": 300.0
+     },
+     {
+      "time": 19.5,
+      "ml": 300.0
+     },
+     {
+      "time": 20.5,
+      "ml": 300.0
+     },
+     {
+      "time": 21.5,
+      "ml": 300.0
+     },
+     {
+      "time": 22.5,
+      "ml": 300.0
+     },
+     {
+      "time": 4.0,
+      "ml": 500
+     }
+    ],
+    "total_ml": 2500.0,
+    "target_ml": 2500,
+    "covered_pct": 100.0
+   },
+   "volume_factor": 0.8,
+   "rpe_cap": 8,
+   "hiit_allowed": false,
+   "fasting_hours": 12.8
+  }
+ },
+ {
+  "fn": "plan_day",
+  "args": {
+   "fajr": 4.75,
+   "maghrib": 17.5,
+   "isha": 19.5,
+   "fluids_ml": 2500,
+   "fasting": false
+  },
+  "expected": {
+   "fasting": false,
+   "consult_doctor": false,
+   "flags": [],
+   "windows": [],
+   "meals": null,
+   "hydration": null,
+   "volume_factor": 1.0,
+   "rpe_cap": null
+  }
+ },
+ {
+  "fn": "plan_day",
+  "args": {
+   "fajr": 3.6,
+   "maghrib": 20.4,
+   "isha": 22.4,
+   "fluids_ml": 3800,
+   "level": "advanced",
+   "sleep_at": 23.0
+  },
+  "expected": {
+   "fasting": true,
+   "consult_doctor": false,
+   "flags": [],
+   "windows": [
+    {
+     "id": "pre_iftar",
+     "start": 19.15,
+     "end": 20.15,
+     "rpe_cap": 6,
+     "max_min": 45,
+     "types": [
+      "low_intensity_cardio",
+      "mobility",
+      "technique"
+     ]
+    },
+    {
+     "id": "post_iftar",
+     "start": 22.4,
+     "end": 23.9,
+     "rpe_cap": 8,
+     "max_min": 60,
+     "types": [
+      "strength",
+      "cardio",
+      "mobility"
+     ]
+    }
+   ],
+   "recommended": "post_iftar",
+   "meals": {
+    "iftar": {
+     "time": 20.4,
+     "share": 0.4,
+     "start_with": [
+      "water",
+      "dates"
+     ]
+    },
+    "post_taraweeh_snack": {
+     "time": 23.4,
+     "share": 0.2
+    },
+    "suhoor": {
+     "time": 2.85,
+     "share": 0.4,
+     "stop_eating": 3.4333333333333336
+    }
+   },
+   "hydration": {
+    "schedule": [
+     {
+      "time": 20.4,
+      "ml": 500
+     },
+     {
+      "time": 21.4,
+      "ml": 1000.0
+     },
+     {
+      "time": 22.4,
+      "ml": 1000.0
+     },
+     {
+      "time": 2.85,
+      "ml": 500
+     }
+    ],
+    "total_ml": 3000.0,
+    "target_ml": 3800,
+    "covered_pct": 79.0
+   },
+   "volume_factor": 0.8,
+   "rpe_cap": 8,
+   "hiit_allowed": false,
+   "fasting_hours": 16.8
+  }
+ },
+ {
+  "fn": "plan_day",
+  "args": {
+   "fajr": 4.75,
+   "maghrib": 17.5,
+   "isha": null,
+   "fluids_ml": 2600,
+   "screening": "caution"
+  },
+  "expected": {
+   "fasting": true,
+   "consult_doctor": true,
+   "flags": [],
+   "windows": [
+    {
+     "id": "post_iftar",
+     "start": 19.5,
+     "end": 21.0,
+     "rpe_cap": 6,
+     "max_min": 45,
+     "types": [
+      "strength",
+      "cardio",
+      "mobility"
+     ]
+    }
+   ],
+   "recommended": "post_iftar",
+   "meals": {
+    "iftar": {
+     "time": 17.5,
+     "share": 0.4,
+     "start_with": [
+      "water",
+      "dates"
+     ]
+    },
+    "post_taraweeh_snack": {
+     "time": 20.5,
+     "share": 0.2
+    },
+    "suhoor": {
+     "time": 4.0,
+     "share": 0.4,
+     "stop_eating": 4.583333333333333
+    }
+   },
+   "hydration": {
+    "schedule": [
+     {
+      "time": 17.5,
+      "ml": 500
+     },
+     {
+      "time": 18.5,
+      "ml": 300.0
+     },
+     {
+      "time": 19.5,
+      "ml": 300.0
+     },
+     {
+      "time": 20.5,
+      "ml": 300.0
+     },
+     {
+      "time": 21.5,
+      "ml": 300.0
+     },
+     {
+      "time": 22.5,
+      "ml": 300.0
+     },
+     {
+      "time": 4.0,
+      "ml": 500
+     }
+    ],
+    "total_ml": 2500.0,
+    "target_ml": 2600,
+    "covered_pct": 96.0
+   },
+   "volume_factor": 0.8,
+   "rpe_cap": 8,
+   "hiit_allowed": false,
+   "fasting_hours": 12.8
+  }
+ }
+]

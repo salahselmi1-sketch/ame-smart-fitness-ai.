@@ -1,0 +1,17 @@
+{
+ "pbkdf2": [
+  {
+   "secret": "246810",
+   "stored": "pbkdf2_sha256$1000$AAECAwQFBgcICQoLDA0ODw==$XyTq0zrnoTEG6LQO7nmNvvHG7m41kE5Rw7jf0yp9PyQ="
+  },
+  {
+   "secret": "كلمة-سر",
+   "stored": "pbkdf2_sha256$2000$AQEBAQEBAQEBAQEBAQEBAQ==$yqpB59FZfOJUoYvdaaINhK23E4ob7iw/C1ipVj3HtAI="
+  }
+ ],
+ "backup": {
+  "password": "backup-pass-1",
+  "blob_b64": "QU1FQksxAAECAwQFBgcICQoLDA0OD2RlZmdoaWprbG1ub31WfEMpqqwJ73JF6Q795DpaDb5rURBAn1PUzRWq3zXp1YurlPO4mJ+WxChSjKa1eKiBN7lFFAbrKNV/cui1esY0rHBtL6pJRHmfcQ==",
+  "clear": "{\"schema\": 1, \"users\": [{\"id\": 1, \"name\": \"اختبار\"}]}"
+ }
+}

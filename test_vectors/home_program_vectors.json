@@ -1,0 +1,686 @@
+{
+ "doses": [
+  [
+   "10-12",
+   {
+    "type": "reps",
+    "min": 10.0,
+    "max": 12.0,
+    "hold_each_s": null
+   }
+  ],
+  [
+   "8",
+   {
+    "type": "reps",
+    "min": 8.0,
+    "max": 8.0,
+    "hold_each_s": null
+   }
+  ],
+  [
+   "20-30 s",
+   {
+    "type": "hold",
+    "min": 20.0,
+    "max": 30.0,
+    "hold_each_s": null
+   }
+  ],
+  [
+   "20 s",
+   {
+    "type": "hold",
+    "min": 20.0,
+    "max": 20.0,
+    "hold_each_s": null
+   }
+  ],
+  [
+   "3-5 min",
+   {
+    "type": "time",
+    "min": 3.0,
+    "max": 5.0,
+    "hold_each_s": null
+   }
+  ],
+  [
+   "10 × 5 s",
+   {
+    "type": "reps",
+    "min": 10.0,
+    "max": 10.0,
+    "hold_each_s": 5.0
+   }
+  ],
+  [
+   "12–10",
+   {
+    "type": "reps",
+    "min": 10.0,
+    "max": 12.0,
+    "hold_each_s": null
+   }
+  ],
+  [
+   "as tolerated",
+   null
+  ],
+  [
+   "15 ث",
+   {
+    "type": "hold",
+    "min": 15.0,
+    "max": 15.0,
+    "hold_each_s": null
+   }
+  ]
+ ],
+ "reports": [
+  {
+   "items": [
+    {
+     "id": "glute_bridge",
+     "sets": 2,
+     "reps": "10-12",
+     "days_per_week": 5
+    },
+    {
+     "id": "plank",
+     "sets": 3,
+     "reps": "20-30 s",
+     "days_per_week": 3
+    },
+    {
+     "id": "walk",
+     "sets": 1,
+     "reps": "3-5 min"
+    },
+    {
+     "id": "free",
+     "sets": 2,
+     "reps": "as tolerated",
+     "days_per_week": 2
+    }
+   ],
+   "logs": [
+    {
+     "date": "2027-01-01",
+     "exercise_id": "glute_bridge",
+     "reps": 19,
+     "quality": 89,
+     "rom_deg": 59,
+     "source": "camera"
+    },
+    {
+     "date": "2027-01-02",
+     "exercise_id": "glute_bridge",
+     "reps": 20,
+     "quality": 83,
+     "rom_deg": 56,
+     "source": "camera"
+    },
+    {
+     "date": "2027-01-03",
+     "exercise_id": "glute_bridge",
+     "reps": 21,
+     "quality": 77,
+     "rom_deg": 53,
+     "source": "camera"
+    },
+    {
+     "date": "2027-01-04",
+     "exercise_id": "glute_bridge",
+     "reps": 22,
+     "quality": 71,
+     "rom_deg": 50,
+     "source": "camera"
+    },
+    {
+     "date": "2027-01-05",
+     "exercise_id": "glute_bridge",
+     "reps": 23,
+     "quality": 65,
+     "rom_deg": 47,
+     "source": "camera"
+    },
+    {
+     "date": "2027-01-02",
+     "exercise_id": "plank",
+     "hold_s": 40,
+     "source": "manual"
+    },
+    {
+     "date": "2027-01-05",
+     "exercise_id": "plank",
+     "hold_s": 75,
+     "source": "camera",
+     "quality": 88
+    },
+    {
+     "date": "2027-01-01",
+     "exercise_id": "walk",
+     "minutes": 3,
+     "source": "manual"
+    },
+    {
+     "date": "2027-01-03",
+     "exercise_id": "walk",
+     "minutes": 5,
+     "source": "manual"
+    },
+    {
+     "date": "2027-01-06",
+     "exercise_id": "walk",
+     "minutes": 8,
+     "source": "manual"
+    },
+    {
+     "date": "2027-01-03",
+     "exercise_id": "free",
+     "sets_done": 1
+    },
+    {
+     "date": "2027-01-06",
+     "exercise_id": "free",
+     "sets_done": 2
+    }
+   ],
+   "pains": [
+    {
+     "date": "2027-01-01",
+     "intensity": 3
+    },
+    {
+     "date": "2027-01-05",
+     "intensity": 5
+    }
+   ],
+   "days": 7,
+   "expected": {
+    "days_observed": 7,
+    "adherence_pct": 66.7,
+    "sessions_prescribed": 15,
+    "sessions_done": 10,
+    "pain_max": 5,
+    "pain_first": 3,
+    "pain_last": 5,
+    "exercises": [
+     {
+      "exercise_id": "glute_bridge",
+      "prescribed_sessions": 5,
+      "done_sessions": 5,
+      "partial_sessions": 0,
+      "adherence_pct": 100.0,
+      "avg_quality": 77.0,
+      "quality_first": 89.0,
+      "quality_last": 65.0,
+      "rom_first": 59.0,
+      "rom_last": 47.0,
+      "camera_verified_pct": 100.0,
+      "quality_drop": true,
+      "rom_decline": true
+     },
+     {
+      "exercise_id": "plank",
+      "prescribed_sessions": 3,
+      "done_sessions": 1,
+      "partial_sessions": 1,
+      "adherence_pct": 33.3,
+      "avg_quality": 88.0,
+      "quality_first": 88.0,
+      "quality_last": 88.0,
+      "rom_first": null,
+      "rom_last": null,
+      "camera_verified_pct": 50.0
+     },
+     {
+      "exercise_id": "walk",
+      "prescribed_sessions": 5,
+      "done_sessions": 3,
+      "partial_sessions": 0,
+      "adherence_pct": 60.0,
+      "avg_quality": null,
+      "quality_first": null,
+      "quality_last": null,
+      "rom_first": null,
+      "rom_last": null,
+      "camera_verified_pct": 0.0
+     },
+     {
+      "exercise_id": "free",
+      "prescribed_sessions": 2,
+      "done_sessions": 1,
+      "partial_sessions": 1,
+      "adherence_pct": 50.0,
+      "avg_quality": null,
+      "quality_first": null,
+      "quality_last": null,
+      "rom_first": null,
+      "rom_last": null,
+      "camera_verified_pct": 0.0
+     }
+    ],
+    "flags": [
+     "quality_drop",
+     "rom_decline"
+    ]
+   }
+  },
+  {
+   "items": [
+    {
+     "id": "glute_bridge",
+     "sets": 2,
+     "reps": "10-12",
+     "days_per_week": 5
+    },
+    {
+     "id": "plank",
+     "sets": 3,
+     "reps": "20-30 s",
+     "days_per_week": 3
+    },
+    {
+     "id": "walk",
+     "sets": 1,
+     "reps": "3-5 min"
+    },
+    {
+     "id": "free",
+     "sets": 2,
+     "reps": "as tolerated",
+     "days_per_week": 2
+    }
+   ],
+   "logs": [
+    {
+     "date": "2027-01-01",
+     "exercise_id": "glute_bridge",
+     "reps": 19,
+     "quality": 89,
+     "rom_deg": 59,
+     "source": "camera"
+    },
+    {
+     "date": "2027-01-02",
+     "exercise_id": "glute_bridge",
+     "reps": 20,
+     "quality": 83,
+     "rom_deg": 56,
+     "source": "camera"
+    },
+    {
+     "date": "2027-01-03",
+     "exercise_id": "glute_bridge",
+     "reps": 21,
+     "quality": 77,
+     "rom_deg": 53,
+     "source": "camera"
+    },
+    {
+     "date": "2027-01-04",
+     "exercise_id": "glute_bridge",
+     "reps": 22,
+     "quality": 71,
+     "rom_deg": 50,
+     "source": "camera"
+    }
+   ],
+   "pains": [],
+   "days": 4,
+   "expected": {
+    "days_observed": 4,
+    "adherence_pct": 33.3,
+    "sessions_prescribed": 9,
+    "sessions_done": 3,
+    "pain_max": null,
+    "pain_first": null,
+    "pain_last": null,
+    "exercises": [
+     {
+      "exercise_id": "glute_bridge",
+      "prescribed_sessions": 3,
+      "done_sessions": 4,
+      "partial_sessions": 0,
+      "adherence_pct": 100.0,
+      "avg_quality": 80.0,
+      "quality_first": 89.0,
+      "quality_last": 71.0,
+      "rom_first": 59.0,
+      "rom_last": 50.0,
+      "camera_verified_pct": 100.0,
+      "quality_drop": true
+     },
+     {
+      "exercise_id": "plank",
+      "prescribed_sessions": 2,
+      "done_sessions": 0,
+      "partial_sessions": 0,
+      "adherence_pct": 0.0,
+      "avg_quality": null,
+      "quality_first": null,
+      "quality_last": null,
+      "rom_first": null,
+      "rom_last": null,
+      "camera_verified_pct": null
+     },
+     {
+      "exercise_id": "walk",
+      "prescribed_sessions": 3,
+      "done_sessions": 0,
+      "partial_sessions": 0,
+      "adherence_pct": 0.0,
+      "avg_quality": null,
+      "quality_first": null,
+      "quality_last": null,
+      "rom_first": null,
+      "rom_last": null,
+      "camera_verified_pct": null
+     },
+     {
+      "exercise_id": "free",
+      "prescribed_sessions": 1,
+      "done_sessions": 0,
+      "partial_sessions": 0,
+      "adherence_pct": 0.0,
+      "avg_quality": null,
+      "quality_first": null,
+      "quality_last": null,
+      "rom_first": null,
+      "rom_last": null,
+      "camera_verified_pct": null
+     }
+    ],
+    "flags": [
+     "low_adherence",
+     "quality_drop"
+    ]
+   }
+  },
+  {
+   "items": [
+    {
+     "id": "glute_bridge",
+     "sets": 2,
+     "reps": "10-12",
+     "days_per_week": 5
+    },
+    {
+     "id": "plank",
+     "sets": 3,
+     "reps": "20-30 s",
+     "days_per_week": 3
+    },
+    {
+     "id": "walk",
+     "sets": 1,
+     "reps": "3-5 min"
+    },
+    {
+     "id": "free",
+     "sets": 2,
+     "reps": "as tolerated",
+     "days_per_week": 2
+    }
+   ],
+   "logs": [],
+   "pains": [],
+   "days": 7,
+   "expected": {
+    "days_observed": 7,
+    "adherence_pct": 0.0,
+    "sessions_prescribed": 15,
+    "sessions_done": 0,
+    "pain_max": null,
+    "pain_first": null,
+    "pain_last": null,
+    "exercises": [
+     {
+      "exercise_id": "glute_bridge",
+      "prescribed_sessions": 5,
+      "done_sessions": 0,
+      "partial_sessions": 0,
+      "adherence_pct": 0.0,
+      "avg_quality": null,
+      "quality_first": null,
+      "quality_last": null,
+      "rom_first": null,
+      "rom_last": null,
+      "camera_verified_pct": null
+     },
+     {
+      "exercise_id": "plank",
+      "prescribed_sessions": 3,
+      "done_sessions": 0,
+      "partial_sessions": 0,
+      "adherence_pct": 0.0,
+      "avg_quality": null,
+      "quality_first": null,
+      "quality_last": null,
+      "rom_first": null,
+      "rom_last": null,
+      "camera_verified_pct": null
+     },
+     {
+      "exercise_id": "walk",
+      "prescribed_sessions": 5,
+      "done_sessions": 0,
+      "partial_sessions": 0,
+      "adherence_pct": 0.0,
+      "avg_quality": null,
+      "quality_first": null,
+      "quality_last": null,
+      "rom_first": null,
+      "rom_last": null,
+      "camera_verified_pct": null
+     },
+     {
+      "exercise_id": "free",
+      "prescribed_sessions": 2,
+      "done_sessions": 0,
+      "partial_sessions": 0,
+      "adherence_pct": 0.0,
+      "avg_quality": null,
+      "quality_first": null,
+      "quality_last": null,
+      "rom_first": null,
+      "rom_last": null,
+      "camera_verified_pct": null
+     }
+    ],
+    "flags": [
+     "no_data"
+    ]
+   }
+  },
+  {
+   "items": [
+    {
+     "id": "glute_bridge",
+     "sets": 2,
+     "reps": "10-12",
+     "days_per_week": 5
+    },
+    {
+     "id": "plank",
+     "sets": 3,
+     "reps": "20-30 s",
+     "days_per_week": 3
+    },
+    {
+     "id": "walk",
+     "sets": 1,
+     "reps": "3-5 min"
+    },
+    {
+     "id": "free",
+     "sets": 2,
+     "reps": "as tolerated",
+     "days_per_week": 2
+    }
+   ],
+   "logs": [
+    {
+     "date": "2027-01-01",
+     "exercise_id": "glute_bridge",
+     "reps": 19,
+     "quality": 89,
+     "rom_deg": 59,
+     "source": "camera"
+    },
+    {
+     "date": "2027-01-02",
+     "exercise_id": "glute_bridge",
+     "reps": 20,
+     "quality": 83,
+     "rom_deg": 56,
+     "source": "camera"
+    },
+    {
+     "date": "2027-01-03",
+     "exercise_id": "glute_bridge",
+     "reps": 21,
+     "quality": 77,
+     "rom_deg": 53,
+     "source": "camera"
+    },
+    {
+     "date": "2027-01-04",
+     "exercise_id": "glute_bridge",
+     "reps": 22,
+     "quality": 71,
+     "rom_deg": 50,
+     "source": "camera"
+    },
+    {
+     "date": "2027-01-05",
+     "exercise_id": "glute_bridge",
+     "reps": 23,
+     "quality": 65,
+     "rom_deg": 47,
+     "source": "camera"
+    },
+    {
+     "date": "2027-01-02",
+     "exercise_id": "plank",
+     "hold_s": 40,
+     "source": "manual"
+    },
+    {
+     "date": "2027-01-05",
+     "exercise_id": "plank",
+     "hold_s": 75,
+     "source": "camera",
+     "quality": 88
+    },
+    {
+     "date": "2027-01-01",
+     "exercise_id": "walk",
+     "minutes": 3,
+     "source": "manual"
+    },
+    {
+     "date": "2027-01-03",
+     "exercise_id": "walk",
+     "minutes": 5,
+     "source": "manual"
+    },
+    {
+     "date": "2027-01-06",
+     "exercise_id": "walk",
+     "minutes": 8,
+     "source": "manual"
+    },
+    {
+     "date": "2027-01-03",
+     "exercise_id": "free",
+     "sets_done": 1
+    },
+    {
+     "date": "2027-01-06",
+     "exercise_id": "free",
+     "sets_done": 2
+    }
+   ],
+   "pains": [
+    {
+     "date": "2027-01-02",
+     "intensity": 8
+    }
+   ],
+   "days": 2,
+   "expected": {
+    "days_observed": 2,
+    "adherence_pct": 100.0,
+    "sessions_prescribed": 4,
+    "sessions_done": 4,
+    "pain_max": 8,
+    "pain_first": 8,
+    "pain_last": 8,
+    "exercises": [
+     {
+      "exercise_id": "glute_bridge",
+      "prescribed_sessions": 1,
+      "done_sessions": 5,
+      "partial_sessions": 0,
+      "adherence_pct": 100.0,
+      "avg_quality": 77.0,
+      "quality_first": 89.0,
+      "quality_last": 65.0,
+      "rom_first": 59.0,
+      "rom_last": 47.0,
+      "camera_verified_pct": 100.0,
+      "quality_drop": true,
+      "rom_decline": true
+     },
+     {
+      "exercise_id": "plank",
+      "prescribed_sessions": 1,
+      "done_sessions": 1,
+      "partial_sessions": 1,
+      "adherence_pct": 100.0,
+      "avg_quality": 88.0,
+      "quality_first": 88.0,
+      "quality_last": 88.0,
+      "rom_first": null,
+      "rom_last": null,
+      "camera_verified_pct": 50.0
+     },
+     {
+      "exercise_id": "walk",
+      "prescribed_sessions": 1,
+      "done_sessions": 3,
+      "partial_sessions": 0,
+      "adherence_pct": 100.0,
+      "avg_quality": null,
+      "quality_first": null,
+      "quality_last": null,
+      "rom_first": null,
+      "rom_last": null,
+      "camera_verified_pct": 0.0
+     },
+     {
+      "exercise_id": "free",
+      "prescribed_sessions": 1,
+      "done_sessions": 1,
+      "partial_sessions": 1,
+      "adherence_pct": 100.0,
+      "avg_quality": null,
+      "quality_first": null,
+      "quality_last": null,
+      "rom_first": null,
+      "rom_last": null,
+      "camera_verified_pct": 0.0
+     }
+    ],
+    "flags": [
+     "pain_high",
+     "quality_drop",
+     "rom_decline"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,47 @@
+[
+ {
+  "args": {
+   "sleep_h": 8,
+   "fatigue": 2,
+   "soreness": 2,
+   "stress": 2
+  },
+  "expected": 93.0
+ },
+ {
+  "args": {
+   "sleep_h": 5,
+   "fatigue": 8,
+   "soreness": 7,
+   "stress": 6
+  },
+  "expected": 47.0
+ },
+ {
+  "args": {
+   "sleep_h": 10
+  },
+  "expected": 90.0
+ },
+ {
+  "args": {
+   "fatigue": 5
+  },
+  "expected": 56.0
+ },
+ {
+  "args": {
+   "sleep_h": 7.5,
+   "fatigue": 3,
+   "soreness": 3,
+   "stress": 3,
+   "rhr": 70,
+   "rhr_base": 60
+  },
+  "expected": 77.0
+ },
+ {
+  "args": {},
+  "expected": null
+ }
+]

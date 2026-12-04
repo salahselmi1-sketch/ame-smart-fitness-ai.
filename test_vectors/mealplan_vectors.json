@@ -1,0 +1,2554 @@
+[
+ {
+  "target": {
+   "kcal": 2000,
+   "protein": 130,
+   "carb": 220,
+   "fat": 62
+  },
+  "day": 0,
+  "ramadan": false,
+  "local_dishes": false,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "breakfast": [
+     {
+      "food_id": "egg",
+      "grams": 125.0
+     },
+     {
+      "food_id": "pita_wholewheat",
+      "grams": 100.0
+     },
+     {
+      "food_id": "salad_mixed",
+      "grams": 150.0
+     }
+    ],
+    "lunch": [
+     {
+      "food_id": "chicken_breast",
+      "grams": 115.0
+     },
+     {
+      "food_id": "rice_cooked",
+      "grams": 275.0
+     },
+     {
+      "food_id": "salad_mixed",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 15.0
+     }
+    ],
+    "dinner": [
+     {
+      "food_id": "tuna_water",
+      "grams": 120.0
+     },
+     {
+      "food_id": "pita_wholewheat",
+      "grams": 120.0
+     },
+     {
+      "food_id": "salad_mixed",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 15.0
+     }
+    ],
+    "snack": [
+     {
+      "food_id": "greek_yogurt",
+      "grams": 105.0
+     },
+     {
+      "food_id": "banana",
+      "grams": 140.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 2006.9,
+    "protein": 127.4,
+    "carb": 253.4,
+    "fat": 56.8
+   },
+   "kcal_deviation_pct": 0.3
+  }
+ },
+ {
+  "target": {
+   "kcal": 2000,
+   "protein": 130,
+   "carb": 220,
+   "fat": 62
+  },
+  "day": 0,
+  "ramadan": true,
+  "local_dishes": false,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "iftar": [
+     {
+      "food_id": "dates",
+      "grams": 30.0
+     },
+     {
+      "food_id": "lentil_soup",
+      "grams": 250.0
+     },
+     {
+      "food_id": "chicken_breast",
+      "grams": 135.0
+     },
+     {
+      "food_id": "rice_cooked",
+      "grams": 135.0
+     },
+     {
+      "food_id": "salad_mixed",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 15.0
+     }
+    ],
+    "post_taraweeh_snack": [
+     {
+      "food_id": "greek_yogurt",
+      "grams": 255.0
+     },
+     {
+      "food_id": "banana",
+      "grams": 240.0
+     }
+    ],
+    "suhoor": [
+     {
+      "food_id": "egg",
+      "grams": 125.0
+     },
+     {
+      "food_id": "oats",
+      "grams": 145.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 5.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 2028.2,
+    "protein": 126.7,
+    "carb": 261.1,
+    "fat": 57.0
+   },
+   "kcal_deviation_pct": 1.4
+  }
+ },
+ {
+  "target": {
+   "kcal": 2000,
+   "protein": 130,
+   "carb": 220,
+   "fat": 62
+  },
+  "day": 0,
+  "ramadan": false,
+  "local_dishes": true,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "breakfast": [
+     {
+      "food_id": "egg",
+      "grams": 125.0
+     },
+     {
+      "food_id": "pita_wholewheat",
+      "grams": 100.0
+     },
+     {
+      "food_id": "salad_mixed",
+      "grams": 150.0
+     }
+    ],
+    "lunch": [
+     {
+      "food_id": "chicken_breast",
+      "grams": 115.0
+     },
+     {
+      "food_id": "rice_cooked",
+      "grams": 275.0
+     },
+     {
+      "food_id": "salad_mixed",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 15.0
+     }
+    ],
+    "dinner": [
+     {
+      "food_id": "tuna_water",
+      "grams": 120.0
+     },
+     {
+      "food_id": "pita_wholewheat",
+      "grams": 120.0
+     },
+     {
+      "food_id": "salad_mixed",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 15.0
+     }
+    ],
+    "snack": [
+     {
+      "food_id": "greek_yogurt",
+      "grams": 105.0
+     },
+     {
+      "food_id": "banana",
+      "grams": 140.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 2006.9,
+    "protein": 127.4,
+    "carb": 253.4,
+    "fat": 56.8
+   },
+   "kcal_deviation_pct": 0.3
+  }
+ },
+ {
+  "target": {
+   "kcal": 2000,
+   "protein": 130,
+   "carb": 220,
+   "fat": 62
+  },
+  "day": 0,
+  "ramadan": true,
+  "local_dishes": true,
+  "allergies": [
+   "gluten"
+  ],
+  "expected": {
+   "meals": {
+    "iftar": [
+     {
+      "food_id": "dates",
+      "grams": 30.0
+     },
+     {
+      "food_id": "lentil_soup",
+      "grams": 250.0
+     },
+     {
+      "food_id": "chicken_breast",
+      "grams": 135.0
+     },
+     {
+      "food_id": "rice_cooked",
+      "grams": 135.0
+     },
+     {
+      "food_id": "salad_mixed",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 15.0
+     }
+    ],
+    "post_taraweeh_snack": [
+     {
+      "food_id": "greek_yogurt",
+      "grams": 255.0
+     },
+     {
+      "food_id": "banana",
+      "grams": 240.0
+     }
+    ],
+    "suhoor": [
+     {
+      "food_id": "egg",
+      "grams": 125.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 15.0
+     },
+     {
+      "food_id": "greek_yogurt",
+      "grams": 280.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 1757.0,
+    "protein": 129.9,
+    "carb": 175.9,
+    "fat": 62.3
+   },
+   "kcal_deviation_pct": -12.2
+  }
+ },
+ {
+  "target": {
+   "kcal": 2000,
+   "protein": 130,
+   "carb": 220,
+   "fat": 62
+  },
+  "day": 1,
+  "ramadan": false,
+  "local_dishes": false,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "breakfast": [
+     {
+      "food_id": "labneh",
+      "grams": 100.0
+     },
+     {
+      "food_id": "oats",
+      "grams": 75.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     }
+    ],
+    "lunch": [
+     {
+      "food_id": "lentils_cooked",
+      "grams": 375.0
+     },
+     {
+      "food_id": "bulgur_cooked",
+      "grams": 10.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     },
+     {
+      "food_id": "tahini",
+      "grams": 30.0
+     }
+    ],
+    "dinner": [
+     {
+      "food_id": "egg",
+      "grams": 125.0
+     },
+     {
+      "food_id": "potato_boiled",
+      "grams": 320.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     },
+     {
+      "food_id": "tahini",
+      "grams": 10.0
+     },
+     {
+      "food_id": "cottage",
+      "grams": 200.0
+     }
+    ],
+    "snack": [
+     {
+      "food_id": "almonds",
+      "grams": 40.0
+     },
+     {
+      "food_id": "dates",
+      "grams": 20.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 2108.7,
+    "protein": 120.2,
+    "carb": 250.9,
+    "fat": 76.9
+   },
+   "kcal_deviation_pct": 5.4
+  }
+ },
+ {
+  "target": {
+   "kcal": 2000,
+   "protein": 130,
+   "carb": 220,
+   "fat": 62
+  },
+  "day": 1,
+  "ramadan": true,
+  "local_dishes": false,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "iftar": [
+     {
+      "food_id": "dates",
+      "grams": 30.0
+     },
+     {
+      "food_id": "freekeh_soup",
+      "grams": 250.0
+     },
+     {
+      "food_id": "fish_white",
+      "grams": 185.0
+     },
+     {
+      "food_id": "bulgur_cooked",
+      "grams": 190.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     },
+     {
+      "food_id": "tahini",
+      "grams": 30.0
+     }
+    ],
+    "post_taraweeh_snack": [
+     {
+      "food_id": "yogurt_whole",
+      "grams": 300.0
+     },
+     {
+      "food_id": "apple",
+      "grams": 370.0
+     }
+    ],
+    "suhoor": [
+     {
+      "food_id": "labneh",
+      "grams": 100.0
+     },
+     {
+      "food_id": "pita_wholewheat",
+      "grams": 185.0
+     },
+     {
+      "food_id": "tomato",
+      "grams": 150.0
+     },
+     {
+      "food_id": "tahini",
+      "grams": 10.0
+     },
+     {
+      "food_id": "cottage",
+      "grams": 190.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 2106.9,
+    "protein": 128.2,
+    "carb": 282.1,
+    "fat": 62.2
+   },
+   "kcal_deviation_pct": 5.3
+  }
+ },
+ {
+  "target": {
+   "kcal": 2000,
+   "protein": 130,
+   "carb": 220,
+   "fat": 62
+  },
+  "day": 1,
+  "ramadan": false,
+  "local_dishes": true,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "breakfast": [
+     {
+      "food_id": "labneh",
+      "grams": 100.0
+     },
+     {
+      "food_id": "oats",
+      "grams": 75.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     }
+    ],
+    "lunch": [
+     {
+      "food_id": "chicken_shawarma",
+      "grams": 225.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     },
+     {
+      "food_id": "pita_wholewheat",
+      "grams": 70.0
+     }
+    ],
+    "dinner": [
+     {
+      "food_id": "egg",
+      "grams": 125.0
+     },
+     {
+      "food_id": "potato_boiled",
+      "grams": 325.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     },
+     {
+      "food_id": "tahini",
+      "grams": 10.0
+     }
+    ],
+    "snack": [
+     {
+      "food_id": "almonds",
+      "grams": 40.0
+     },
+     {
+      "food_id": "dates",
+      "grams": 20.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 2028.5,
+    "protein": 112.7,
+    "carb": 208.1,
+    "fat": 88.3
+   },
+   "kcal_deviation_pct": 1.4
+  }
+ },
+ {
+  "target": {
+   "kcal": 2000,
+   "protein": 130,
+   "carb": 220,
+   "fat": 62
+  },
+  "day": 1,
+  "ramadan": true,
+  "local_dishes": true,
+  "allergies": [
+   "gluten"
+  ],
+  "expected": {
+   "meals": {
+    "iftar": [
+     {
+      "food_id": "dates",
+      "grams": 30.0
+     },
+     {
+      "food_id": "lentil_soup",
+      "grams": 250.0
+     },
+     {
+      "food_id": "chicken_shawarma",
+      "grams": 185.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     }
+    ],
+    "post_taraweeh_snack": [
+     {
+      "food_id": "yogurt_whole",
+      "grams": 300.0
+     },
+     {
+      "food_id": "apple",
+      "grams": 395.0
+     }
+    ],
+    "suhoor": [
+     {
+      "food_id": "labneh",
+      "grams": 100.0
+     },
+     {
+      "food_id": "tomato",
+      "grams": 150.0
+     },
+     {
+      "food_id": "tahini",
+      "grams": 20.0
+     },
+     {
+      "food_id": "cottage",
+      "grams": 200.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 1546.0,
+    "protein": 101.5,
+    "carb": 150.1,
+    "fat": 65.8
+   },
+   "kcal_deviation_pct": -22.7
+  }
+ },
+ {
+  "target": {
+   "kcal": 2000,
+   "protein": 130,
+   "carb": 220,
+   "fat": 62
+  },
+  "day": 2,
+  "ramadan": false,
+  "local_dishes": false,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "breakfast": [
+     {
+      "food_id": "greek_yogurt",
+      "grams": 265.0
+     },
+     {
+      "food_id": "pita_white",
+      "grams": 80.0
+     },
+     {
+      "food_id": "tomato",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olives",
+      "grams": 30.0
+     }
+    ],
+    "lunch": [
+     {
+      "food_id": "beef_lean",
+      "grams": 140.0
+     },
+     {
+      "food_id": "potato_boiled",
+      "grams": 385.0
+     },
+     {
+      "food_id": "tomato",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olives",
+      "grams": 30.0
+     }
+    ],
+    "dinner": [
+     {
+      "food_id": "chicken_breast",
+      "grams": 100.0
+     },
+     {
+      "food_id": "bulgur_cooked",
+      "grams": 440.0
+     },
+     {
+      "food_id": "tomato",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olives",
+      "grams": 30.0
+     }
+    ],
+    "snack": [
+     {
+      "food_id": "peanuts",
+      "grams": 40.0
+     },
+     {
+      "food_id": "apple",
+      "grams": 115.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 2080.5,
+    "protein": 137.6,
+    "carb": 257.4,
+    "fat": 62.0
+   },
+   "kcal_deviation_pct": 4.0
+  }
+ },
+ {
+  "target": {
+   "kcal": 2000,
+   "protein": 130,
+   "carb": 220,
+   "fat": 62
+  },
+  "day": 2,
+  "ramadan": true,
+  "local_dishes": false,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "iftar": [
+     {
+      "food_id": "dates",
+      "grams": 30.0
+     },
+     {
+      "food_id": "lentil_soup",
+      "grams": 250.0
+     },
+     {
+      "food_id": "beef_lean",
+      "grams": 160.0
+     },
+     {
+      "food_id": "freekeh_dry",
+      "grams": 55.0
+     },
+     {
+      "food_id": "tomato",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olives",
+      "grams": 5.0
+     }
+    ],
+    "post_taraweeh_snack": [
+     {
+      "food_id": "milk_lowfat",
+      "grams": 375.0
+     },
+     {
+      "food_id": "orange",
+      "grams": 365.0
+     }
+    ],
+    "suhoor": [
+     {
+      "food_id": "greek_yogurt",
+      "grams": 425.0
+     },
+     {
+      "food_id": "bulgur_cooked",
+      "grams": 500.0
+     },
+     {
+      "food_id": "salad_mixed",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olives",
+      "grams": 30.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 1961.0,
+    "protein": 136.3,
+    "carb": 274.2,
+    "fat": 43.2
+   },
+   "kcal_deviation_pct": -2.0
+  }
+ },
+ {
+  "target": {
+   "kcal": 2000,
+   "protein": 130,
+   "carb": 220,
+   "fat": 62
+  },
+  "day": 2,
+  "ramadan": false,
+  "local_dishes": true,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "breakfast": [
+     {
+      "food_id": "greek_yogurt",
+      "grams": 265.0
+     },
+     {
+      "food_id": "pita_white",
+      "grams": 80.0
+     },
+     {
+      "food_id": "tomato",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olives",
+      "grams": 30.0
+     }
+    ],
+    "lunch": [
+     {
+      "food_id": "beef_lean",
+      "grams": 140.0
+     },
+     {
+      "food_id": "potato_boiled",
+      "grams": 385.0
+     },
+     {
+      "food_id": "tomato",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olives",
+      "grams": 30.0
+     }
+    ],
+    "dinner": [
+     {
+      "food_id": "chicken_breast",
+      "grams": 100.0
+     },
+     {
+      "food_id": "bulgur_cooked",
+      "grams": 440.0
+     },
+     {
+      "food_id": "tomato",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olives",
+      "grams": 30.0
+     }
+    ],
+    "snack": [
+     {
+      "food_id": "peanuts",
+      "grams": 40.0
+     },
+     {
+      "food_id": "apple",
+      "grams": 115.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 2080.5,
+    "protein": 137.6,
+    "carb": 257.4,
+    "fat": 62.0
+   },
+   "kcal_deviation_pct": 4.0
+  }
+ },
+ {
+  "target": {
+   "kcal": 2000,
+   "protein": 130,
+   "carb": 220,
+   "fat": 62
+  },
+  "day": 2,
+  "ramadan": true,
+  "local_dishes": true,
+  "allergies": [
+   "gluten"
+  ],
+  "expected": {
+   "meals": {
+    "iftar": [
+     {
+      "food_id": "dates",
+      "grams": 30.0
+     },
+     {
+      "food_id": "lentil_soup",
+      "grams": 250.0
+     },
+     {
+      "food_id": "beef_lean",
+      "grams": 160.0
+     },
+     {
+      "food_id": "sweet_potato",
+      "grams": 185.0
+     },
+     {
+      "food_id": "tomato",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olives",
+      "grams": 10.0
+     }
+    ],
+    "post_taraweeh_snack": [
+     {
+      "food_id": "milk_lowfat",
+      "grams": 375.0
+     },
+     {
+      "food_id": "orange",
+      "grams": 365.0
+     }
+    ],
+    "suhoor": [
+     {
+      "food_id": "greek_yogurt",
+      "grams": 425.0
+     },
+     {
+      "food_id": "salad_mixed",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olives",
+      "grams": 30.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 1526.1,
+    "protein": 117.4,
+    "carb": 180.1,
+    "fat": 42.0
+   },
+   "kcal_deviation_pct": -23.7
+  }
+ },
+ {
+  "target": {
+   "kcal": 2000,
+   "protein": 130,
+   "carb": 220,
+   "fat": 62
+  },
+  "day": 3,
+  "ramadan": false,
+  "local_dishes": false,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "breakfast": [
+     {
+      "food_id": "cottage",
+      "grams": 210.0
+     },
+     {
+      "food_id": "pita_wholewheat",
+      "grams": 90.0
+     },
+     {
+      "food_id": "zucchini",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 10.0
+     }
+    ],
+    "lunch": [
+     {
+      "food_id": "fish_white",
+      "grams": 160.0
+     },
+     {
+      "food_id": "freekeh_dry",
+      "grams": 105.0
+     },
+     {
+      "food_id": "zucchini",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 15.0
+     }
+    ],
+    "dinner": [
+     {
+      "food_id": "sardines_oil",
+      "grams": 125.0
+     },
+     {
+      "food_id": "sweet_potato",
+      "grams": 320.0
+     },
+     {
+      "food_id": "zucchini",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 5.0
+     }
+    ],
+    "snack": [
+     {
+      "food_id": "yogurt_whole",
+      "grams": 295.0
+     },
+     {
+      "food_id": "orange",
+      "grams": 70.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 2030.8,
+    "protein": 138.8,
+    "carb": 233.1,
+    "fat": 65.2
+   },
+   "kcal_deviation_pct": 1.5
+  }
+ },
+ {
+  "target": {
+   "kcal": 2000,
+   "protein": 130,
+   "carb": 220,
+   "fat": 62
+  },
+  "day": 3,
+  "ramadan": true,
+  "local_dishes": false,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "iftar": [
+     {
+      "food_id": "dates",
+      "grams": 30.0
+     },
+     {
+      "food_id": "freekeh_soup",
+      "grams": 250.0
+     },
+     {
+      "food_id": "chicken_thigh",
+      "grams": 165.0
+     },
+     {
+      "food_id": "potato_boiled",
+      "grams": 190.0
+     },
+     {
+      "food_id": "zucchini",
+      "grams": 150.0
+     }
+    ],
+    "post_taraweeh_snack": [
+     {
+      "food_id": "almonds",
+      "grams": 40.0
+     },
+     {
+      "food_id": "watermelon",
+      "grams": 465.0
+     }
+    ],
+    "suhoor": [
+     {
+      "food_id": "ful_cooked",
+      "grams": 375.0
+     },
+     {
+      "food_id": "oats",
+      "grams": 50.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 20.0
+     },
+     {
+      "food_id": "tuna_water",
+      "grams": 90.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 2100.5,
+    "protein": 129.8,
+    "carb": 249.2,
+    "fat": 71.6
+   },
+   "kcal_deviation_pct": 5.0
+  }
+ },
+ {
+  "target": {
+   "kcal": 2000,
+   "protein": 130,
+   "carb": 220,
+   "fat": 62
+  },
+  "day": 3,
+  "ramadan": false,
+  "local_dishes": true,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "breakfast": [
+     {
+      "food_id": "cottage",
+      "grams": 210.0
+     },
+     {
+      "food_id": "pita_wholewheat",
+      "grams": 90.0
+     },
+     {
+      "food_id": "zucchini",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 10.0
+     }
+    ],
+    "lunch": [
+     {
+      "food_id": "fatteh_hummus",
+      "grams": 290.0
+     },
+     {
+      "food_id": "fish_white",
+      "grams": 110.0
+     },
+     {
+      "food_id": "zucchini",
+      "grams": 150.0
+     }
+    ],
+    "dinner": [
+     {
+      "food_id": "sardines_oil",
+      "grams": 125.0
+     },
+     {
+      "food_id": "sweet_potato",
+      "grams": 320.0
+     },
+     {
+      "food_id": "zucchini",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 5.0
+     }
+    ],
+    "snack": [
+     {
+      "food_id": "yogurt_whole",
+      "grams": 295.0
+     },
+     {
+      "food_id": "orange",
+      "grams": 70.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 1998.1,
+    "protein": 134.0,
+    "carb": 209.7,
+    "fat": 73.0
+   },
+   "kcal_deviation_pct": -0.1
+  }
+ },
+ {
+  "target": {
+   "kcal": 2000,
+   "protein": 130,
+   "carb": 220,
+   "fat": 62
+  },
+  "day": 3,
+  "ramadan": true,
+  "local_dishes": true,
+  "allergies": [
+   "gluten"
+  ],
+  "expected": {
+   "meals": {
+    "iftar": [
+     {
+      "food_id": "dates",
+      "grams": 30.0
+     },
+     {
+      "food_id": "lentil_soup",
+      "grams": 250.0
+     },
+     {
+      "food_id": "mansaf",
+      "grams": 195.0
+     },
+     {
+      "food_id": "chicken_thigh",
+      "grams": 70.0
+     },
+     {
+      "food_id": "zucchini",
+      "grams": 150.0
+     }
+    ],
+    "post_taraweeh_snack": [
+     {
+      "food_id": "almonds",
+      "grams": 40.0
+     },
+     {
+      "food_id": "watermelon",
+      "grams": 465.0
+     }
+    ],
+    "suhoor": [
+     {
+      "food_id": "ful_cooked",
+      "grams": 375.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 25.0
+     },
+     {
+      "food_id": "tuna_water",
+      "grams": 140.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 2028.9,
+    "protein": 130.5,
+    "carb": 211.1,
+    "fat": 81.0
+   },
+   "kcal_deviation_pct": 1.4
+  }
+ },
+ {
+  "target": {
+   "kcal": 1600,
+   "protein": 140,
+   "carb": 150,
+   "fat": 48
+  },
+  "day": 0,
+  "ramadan": false,
+  "local_dishes": false,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "breakfast": [
+     {
+      "food_id": "egg",
+      "grams": 125.0
+     },
+     {
+      "food_id": "pita_wholewheat",
+      "grams": 65.0
+     },
+     {
+      "food_id": "salad_mixed",
+      "grams": 150.0
+     }
+    ],
+    "lunch": [
+     {
+      "food_id": "chicken_breast",
+      "grams": 125.0
+     },
+     {
+      "food_id": "rice_cooked",
+      "grams": 185.0
+     },
+     {
+      "food_id": "salad_mixed",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 10.0
+     }
+    ],
+    "dinner": [
+     {
+      "food_id": "tuna_water",
+      "grams": 130.0
+     },
+     {
+      "food_id": "pita_wholewheat",
+      "grams": 80.0
+     },
+     {
+      "food_id": "salad_mixed",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 10.0
+     }
+    ],
+    "snack": [
+     {
+      "food_id": "greek_yogurt",
+      "grams": 115.0
+     },
+     {
+      "food_id": "banana",
+      "grams": 85.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 1588.4,
+    "protein": 123.7,
+    "carb": 174.7,
+    "fat": 45.1
+   },
+   "kcal_deviation_pct": -0.7
+  }
+ },
+ {
+  "target": {
+   "kcal": 1600,
+   "protein": 140,
+   "carb": 150,
+   "fat": 48
+  },
+  "day": 0,
+  "ramadan": true,
+  "local_dishes": false,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "iftar": [
+     {
+      "food_id": "dates",
+      "grams": 30.0
+     },
+     {
+      "food_id": "lentil_soup",
+      "grams": 250.0
+     },
+     {
+      "food_id": "chicken_breast",
+      "grams": 145.0
+     },
+     {
+      "food_id": "rice_cooked",
+      "grams": 35.0
+     },
+     {
+      "food_id": "salad_mixed",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 10.0
+     }
+    ],
+    "post_taraweeh_snack": [
+     {
+      "food_id": "greek_yogurt",
+      "grams": 255.0
+     },
+     {
+      "food_id": "banana",
+      "grams": 150.0
+     }
+    ],
+    "suhoor": [
+     {
+      "food_id": "egg",
+      "grams": 125.0
+     },
+     {
+      "food_id": "oats",
+      "grams": 115.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 1629.5,
+    "protein": 121.1,
+    "carb": 192.5,
+    "fat": 44.7
+   },
+   "kcal_deviation_pct": 1.8
+  }
+ },
+ {
+  "target": {
+   "kcal": 1600,
+   "protein": 140,
+   "carb": 150,
+   "fat": 48
+  },
+  "day": 0,
+  "ramadan": false,
+  "local_dishes": true,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "breakfast": [
+     {
+      "food_id": "egg",
+      "grams": 125.0
+     },
+     {
+      "food_id": "pita_wholewheat",
+      "grams": 65.0
+     },
+     {
+      "food_id": "salad_mixed",
+      "grams": 150.0
+     }
+    ],
+    "lunch": [
+     {
+      "food_id": "chicken_breast",
+      "grams": 125.0
+     },
+     {
+      "food_id": "rice_cooked",
+      "grams": 185.0
+     },
+     {
+      "food_id": "salad_mixed",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 10.0
+     }
+    ],
+    "dinner": [
+     {
+      "food_id": "tuna_water",
+      "grams": 130.0
+     },
+     {
+      "food_id": "pita_wholewheat",
+      "grams": 80.0
+     },
+     {
+      "food_id": "salad_mixed",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 10.0
+     }
+    ],
+    "snack": [
+     {
+      "food_id": "greek_yogurt",
+      "grams": 115.0
+     },
+     {
+      "food_id": "banana",
+      "grams": 85.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 1588.4,
+    "protein": 123.7,
+    "carb": 174.7,
+    "fat": 45.1
+   },
+   "kcal_deviation_pct": -0.7
+  }
+ },
+ {
+  "target": {
+   "kcal": 1600,
+   "protein": 140,
+   "carb": 150,
+   "fat": 48
+  },
+  "day": 0,
+  "ramadan": true,
+  "local_dishes": true,
+  "allergies": [
+   "gluten"
+  ],
+  "expected": {
+   "meals": {
+    "iftar": [
+     {
+      "food_id": "dates",
+      "grams": 30.0
+     },
+     {
+      "food_id": "lentil_soup",
+      "grams": 250.0
+     },
+     {
+      "food_id": "chicken_breast",
+      "grams": 145.0
+     },
+     {
+      "food_id": "rice_cooked",
+      "grams": 35.0
+     },
+     {
+      "food_id": "salad_mixed",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 10.0
+     }
+    ],
+    "post_taraweeh_snack": [
+     {
+      "food_id": "greek_yogurt",
+      "grams": 255.0
+     },
+     {
+      "food_id": "banana",
+      "grams": 150.0
+     }
+    ],
+    "suhoor": [
+     {
+      "food_id": "egg",
+      "grams": 125.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 5.0
+     },
+     {
+      "food_id": "greek_yogurt",
+      "grams": 340.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 1474.6,
+    "protein": 135.3,
+    "carb": 129.6,
+    "fat": 48.2
+   },
+   "kcal_deviation_pct": -7.8
+  }
+ },
+ {
+  "target": {
+   "kcal": 1600,
+   "protein": 140,
+   "carb": 150,
+   "fat": 48
+  },
+  "day": 1,
+  "ramadan": false,
+  "local_dishes": false,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "breakfast": [
+     {
+      "food_id": "labneh",
+      "grams": 100.0
+     },
+     {
+      "food_id": "oats",
+      "grams": 35.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     }
+    ],
+    "lunch": [
+     {
+      "food_id": "lentils_cooked",
+      "grams": 375.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     },
+     {
+      "food_id": "tahini",
+      "grams": 20.0
+     }
+    ],
+    "dinner": [
+     {
+      "food_id": "egg",
+      "grams": 125.0
+     },
+     {
+      "food_id": "potato_boiled",
+      "grams": 185.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     },
+     {
+      "food_id": "tahini",
+      "grams": 5.0
+     },
+     {
+      "food_id": "cottage",
+      "grams": 200.0
+     }
+    ],
+    "snack": [
+     {
+      "food_id": "almonds",
+      "grams": 40.0
+     },
+     {
+      "food_id": "dates",
+      "grams": 5.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 1696.6,
+    "protein": 107.7,
+    "carb": 180.9,
+    "fat": 65.8
+   },
+   "kcal_deviation_pct": 6.0
+  }
+ },
+ {
+  "target": {
+   "kcal": 1600,
+   "protein": 140,
+   "carb": 150,
+   "fat": 48
+  },
+  "day": 1,
+  "ramadan": true,
+  "local_dishes": false,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "iftar": [
+     {
+      "food_id": "dates",
+      "grams": 30.0
+     },
+     {
+      "food_id": "freekeh_soup",
+      "grams": 250.0
+     },
+     {
+      "food_id": "fish_white",
+      "grams": 205.0
+     },
+     {
+      "food_id": "bulgur_cooked",
+      "grams": 45.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     },
+     {
+      "food_id": "tahini",
+      "grams": 15.0
+     }
+    ],
+    "post_taraweeh_snack": [
+     {
+      "food_id": "yogurt_whole",
+      "grams": 300.0
+     },
+     {
+      "food_id": "apple",
+      "grams": 225.0
+     }
+    ],
+    "suhoor": [
+     {
+      "food_id": "labneh",
+      "grams": 100.0
+     },
+     {
+      "food_id": "pita_wholewheat",
+      "grams": 130.0
+     },
+     {
+      "food_id": "tomato",
+      "grams": 150.0
+     },
+     {
+      "food_id": "tahini",
+      "grams": 5.0
+     },
+     {
+      "food_id": "cottage",
+      "grams": 200.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 1674.0,
+    "protein": 120.3,
+    "carb": 200.9,
+    "fat": 49.8
+   },
+   "kcal_deviation_pct": 4.6
+  }
+ },
+ {
+  "target": {
+   "kcal": 1600,
+   "protein": 140,
+   "carb": 150,
+   "fat": 48
+  },
+  "day": 1,
+  "ramadan": false,
+  "local_dishes": true,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "breakfast": [
+     {
+      "food_id": "labneh",
+      "grams": 100.0
+     },
+     {
+      "food_id": "oats",
+      "grams": 35.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     }
+    ],
+    "lunch": [
+     {
+      "food_id": "chicken_shawarma",
+      "grams": 190.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     },
+     {
+      "food_id": "pita_wholewheat",
+      "grams": 35.0
+     }
+    ],
+    "dinner": [
+     {
+      "food_id": "egg",
+      "grams": 125.0
+     },
+     {
+      "food_id": "potato_boiled",
+      "grams": 210.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     },
+     {
+      "food_id": "tahini",
+      "grams": 5.0
+     },
+     {
+      "food_id": "cottage",
+      "grams": 200.0
+     }
+    ],
+    "snack": [
+     {
+      "food_id": "almonds",
+      "grams": 40.0
+     },
+     {
+      "food_id": "dates",
+      "grams": 5.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 1675.4,
+    "protein": 116.3,
+    "carb": 131.3,
+    "fat": 79.2
+   },
+   "kcal_deviation_pct": 4.7
+  }
+ },
+ {
+  "target": {
+   "kcal": 1600,
+   "protein": 140,
+   "carb": 150,
+   "fat": 48
+  },
+  "day": 1,
+  "ramadan": true,
+  "local_dishes": true,
+  "allergies": [
+   "gluten"
+  ],
+  "expected": {
+   "meals": {
+    "iftar": [
+     {
+      "food_id": "dates",
+      "grams": 30.0
+     },
+     {
+      "food_id": "lentil_soup",
+      "grams": 250.0
+     },
+     {
+      "food_id": "chicken_shawarma",
+      "grams": 130.0
+     },
+     {
+      "food_id": "fish_white",
+      "grams": 75.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     }
+    ],
+    "post_taraweeh_snack": [
+     {
+      "food_id": "yogurt_whole",
+      "grams": 300.0
+     },
+     {
+      "food_id": "apple",
+      "grams": 265.0
+     }
+    ],
+    "suhoor": [
+     {
+      "food_id": "labneh",
+      "grams": 100.0
+     },
+     {
+      "food_id": "tomato",
+      "grams": 150.0
+     },
+     {
+      "food_id": "tahini",
+      "grams": 10.0
+     },
+     {
+      "food_id": "cottage",
+      "grams": 200.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 1376.7,
+    "protein": 104.6,
+    "carb": 128.3,
+    "fat": 53.9
+   },
+   "kcal_deviation_pct": -14.0
+  }
+ },
+ {
+  "target": {
+   "kcal": 1600,
+   "protein": 140,
+   "carb": 150,
+   "fat": 48
+  },
+  "day": 2,
+  "ramadan": false,
+  "local_dishes": false,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "breakfast": [
+     {
+      "food_id": "greek_yogurt",
+      "grams": 285.0
+     },
+     {
+      "food_id": "pita_white",
+      "grams": 45.0
+     },
+     {
+      "food_id": "tomato",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olives",
+      "grams": 30.0
+     }
+    ],
+    "lunch": [
+     {
+      "food_id": "beef_lean",
+      "grams": 150.0
+     },
+     {
+      "food_id": "potato_boiled",
+      "grams": 255.0
+     },
+     {
+      "food_id": "tomato",
+      "grams": 150.0
+     }
+    ],
+    "dinner": [
+     {
+      "food_id": "chicken_breast",
+      "grams": 110.0
+     },
+     {
+      "food_id": "bulgur_cooked",
+      "grams": 235.0
+     },
+     {
+      "food_id": "tomato",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olives",
+      "grams": 30.0
+     }
+    ],
+    "snack": [
+     {
+      "food_id": "peanuts",
+      "grams": 40.0
+     },
+     {
+      "food_id": "apple",
+      "grams": 60.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 1681.7,
+    "protein": 132.8,
+    "carb": 165.7,
+    "fat": 58.2
+   },
+   "kcal_deviation_pct": 5.1
+  }
+ },
+ {
+  "target": {
+   "kcal": 1600,
+   "protein": 140,
+   "carb": 150,
+   "fat": 48
+  },
+  "day": 2,
+  "ramadan": true,
+  "local_dishes": false,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "iftar": [
+     {
+      "food_id": "dates",
+      "grams": 30.0
+     },
+     {
+      "food_id": "lentil_soup",
+      "grams": 250.0
+     },
+     {
+      "food_id": "beef_lean",
+      "grams": 175.0
+     },
+     {
+      "food_id": "freekeh_dry",
+      "grams": 15.0
+     },
+     {
+      "food_id": "tomato",
+      "grams": 150.0
+     }
+    ],
+    "post_taraweeh_snack": [
+     {
+      "food_id": "milk_lowfat",
+      "grams": 375.0
+     },
+     {
+      "food_id": "orange",
+      "grams": 245.0
+     }
+    ],
+    "suhoor": [
+     {
+      "food_id": "greek_yogurt",
+      "grams": 425.0
+     },
+     {
+      "food_id": "bulgur_cooked",
+      "grams": 235.0
+     },
+     {
+      "food_id": "salad_mixed",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olives",
+      "grams": 30.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 1569.1,
+    "protein": 125.6,
+    "carb": 181.7,
+    "fat": 42.6
+   },
+   "kcal_deviation_pct": -1.9
+  }
+ },
+ {
+  "target": {
+   "kcal": 1600,
+   "protein": 140,
+   "carb": 150,
+   "fat": 48
+  },
+  "day": 2,
+  "ramadan": false,
+  "local_dishes": true,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "breakfast": [
+     {
+      "food_id": "greek_yogurt",
+      "grams": 285.0
+     },
+     {
+      "food_id": "pita_white",
+      "grams": 45.0
+     },
+     {
+      "food_id": "tomato",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olives",
+      "grams": 30.0
+     }
+    ],
+    "lunch": [
+     {
+      "food_id": "beef_lean",
+      "grams": 150.0
+     },
+     {
+      "food_id": "potato_boiled",
+      "grams": 255.0
+     },
+     {
+      "food_id": "tomato",
+      "grams": 150.0
+     }
+    ],
+    "dinner": [
+     {
+      "food_id": "chicken_breast",
+      "grams": 110.0
+     },
+     {
+      "food_id": "bulgur_cooked",
+      "grams": 235.0
+     },
+     {
+      "food_id": "tomato",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olives",
+      "grams": 30.0
+     }
+    ],
+    "snack": [
+     {
+      "food_id": "peanuts",
+      "grams": 40.0
+     },
+     {
+      "food_id": "apple",
+      "grams": 60.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 1681.7,
+    "protein": 132.8,
+    "carb": 165.7,
+    "fat": 58.2
+   },
+   "kcal_deviation_pct": 5.1
+  }
+ },
+ {
+  "target": {
+   "kcal": 1600,
+   "protein": 140,
+   "carb": 150,
+   "fat": 48
+  },
+  "day": 2,
+  "ramadan": true,
+  "local_dishes": true,
+  "allergies": [
+   "gluten"
+  ],
+  "expected": {
+   "meals": {
+    "iftar": [
+     {
+      "food_id": "dates",
+      "grams": 30.0
+     },
+     {
+      "food_id": "lentil_soup",
+      "grams": 250.0
+     },
+     {
+      "food_id": "beef_lean",
+      "grams": 175.0
+     },
+     {
+      "food_id": "sweet_potato",
+      "grams": 50.0
+     },
+     {
+      "food_id": "tomato",
+      "grams": 150.0
+     }
+    ],
+    "post_taraweeh_snack": [
+     {
+      "food_id": "milk_lowfat",
+      "grams": 375.0
+     },
+     {
+      "food_id": "orange",
+      "grams": 245.0
+     }
+    ],
+    "suhoor": [
+     {
+      "food_id": "greek_yogurt",
+      "grams": 425.0
+     },
+     {
+      "food_id": "salad_mixed",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olives",
+      "grams": 30.0
+     },
+     {
+      "food_id": "chicken_breast",
+      "grams": 75.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 1490.0,
+    "protein": 140.6,
+    "carb": 137.6,
+    "fat": 44.5
+   },
+   "kcal_deviation_pct": -6.9
+  }
+ },
+ {
+  "target": {
+   "kcal": 1600,
+   "protein": 140,
+   "carb": 150,
+   "fat": 48
+  },
+  "day": 3,
+  "ramadan": false,
+  "local_dishes": false,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "breakfast": [
+     {
+      "food_id": "cottage",
+      "grams": 225.0
+     },
+     {
+      "food_id": "pita_wholewheat",
+      "grams": 55.0
+     },
+     {
+      "food_id": "zucchini",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 10.0
+     }
+    ],
+    "lunch": [
+     {
+      "food_id": "fish_white",
+      "grams": 170.0
+     },
+     {
+      "food_id": "freekeh_dry",
+      "grams": 75.0
+     },
+     {
+      "food_id": "zucchini",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 10.0
+     }
+    ],
+    "dinner": [
+     {
+      "food_id": "sardines_oil",
+      "grams": 135.0
+     },
+     {
+      "food_id": "sweet_potato",
+      "grams": 215.0
+     },
+     {
+      "food_id": "zucchini",
+      "grams": 150.0
+     }
+    ],
+    "snack": [
+     {
+      "food_id": "yogurt_whole",
+      "grams": 300.0
+     },
+     {
+      "food_id": "orange",
+      "grams": 10.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 1666.1,
+    "protein": 135.6,
+    "carb": 164.1,
+    "fat": 54.8
+   },
+   "kcal_deviation_pct": 4.1
+  }
+ },
+ {
+  "target": {
+   "kcal": 1600,
+   "protein": 140,
+   "carb": 150,
+   "fat": 48
+  },
+  "day": 3,
+  "ramadan": true,
+  "local_dishes": false,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "iftar": [
+     {
+      "food_id": "dates",
+      "grams": 30.0
+     },
+     {
+      "food_id": "freekeh_soup",
+      "grams": 250.0
+     },
+     {
+      "food_id": "chicken_thigh",
+      "grams": 180.0
+     },
+     {
+      "food_id": "potato_boiled",
+      "grams": 25.0
+     },
+     {
+      "food_id": "zucchini",
+      "grams": 150.0
+     }
+    ],
+    "post_taraweeh_snack": [
+     {
+      "food_id": "almonds",
+      "grams": 40.0
+     },
+     {
+      "food_id": "watermelon",
+      "grams": 130.0
+     }
+    ],
+    "suhoor": [
+     {
+      "food_id": "ful_cooked",
+      "grams": 375.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 10.0
+     },
+     {
+      "food_id": "tuna_water",
+      "grams": 160.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 1686.2,
+    "protein": 138.0,
+    "carb": 157.5,
+    "fat": 59.6
+   },
+   "kcal_deviation_pct": 5.4
+  }
+ },
+ {
+  "target": {
+   "kcal": 1600,
+   "protein": 140,
+   "carb": 150,
+   "fat": 48
+  },
+  "day": 3,
+  "ramadan": false,
+  "local_dishes": true,
+  "allergies": [],
+  "expected": {
+   "meals": {
+    "breakfast": [
+     {
+      "food_id": "cottage",
+      "grams": 225.0
+     },
+     {
+      "food_id": "pita_wholewheat",
+      "grams": 55.0
+     },
+     {
+      "food_id": "zucchini",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 10.0
+     }
+    ],
+    "lunch": [
+     {
+      "food_id": "fatteh_hummus",
+      "grams": 235.0
+     },
+     {
+      "food_id": "fish_white",
+      "grams": 120.0
+     },
+     {
+      "food_id": "zucchini",
+      "grams": 150.0
+     }
+    ],
+    "dinner": [
+     {
+      "food_id": "sardines_oil",
+      "grams": 135.0
+     },
+     {
+      "food_id": "sweet_potato",
+      "grams": 215.0
+     },
+     {
+      "food_id": "zucchini",
+      "grams": 150.0
+     }
+    ],
+    "snack": [
+     {
+      "food_id": "yogurt_whole",
+      "grams": 300.0
+     },
+     {
+      "food_id": "orange",
+      "grams": 10.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 1684.2,
+    "protein": 130.8,
+    "carb": 152.4,
+    "fat": 63.5
+   },
+   "kcal_deviation_pct": 5.3
+  }
+ },
+ {
+  "target": {
+   "kcal": 1600,
+   "protein": 140,
+   "carb": 150,
+   "fat": 48
+  },
+  "day": 3,
+  "ramadan": true,
+  "local_dishes": true,
+  "allergies": [
+   "gluten"
+  ],
+  "expected": {
+   "meals": {
+    "iftar": [
+     {
+      "food_id": "dates",
+      "grams": 30.0
+     },
+     {
+      "food_id": "lentil_soup",
+      "grams": 250.0
+     },
+     {
+      "food_id": "mansaf",
+      "grams": 135.0
+     },
+     {
+      "food_id": "chicken_thigh",
+      "grams": 115.0
+     },
+     {
+      "food_id": "zucchini",
+      "grams": 150.0
+     }
+    ],
+    "post_taraweeh_snack": [
+     {
+      "food_id": "almonds",
+      "grams": 40.0
+     },
+     {
+      "food_id": "watermelon",
+      "grams": 110.0
+     }
+    ],
+    "suhoor": [
+     {
+      "food_id": "ful_cooked",
+      "grams": 375.0
+     },
+     {
+      "food_id": "cucumber",
+      "grams": 150.0
+     },
+     {
+      "food_id": "olive_oil",
+      "grams": 10.0
+     },
+     {
+      "food_id": "tuna_water",
+      "grams": 160.0
+     }
+    ]
+   },
+   "total": {
+    "kcal": 1781.1,
+    "protein": 137.9,
+    "carb": 173.9,
+    "fat": 64.1
+   },
+   "kcal_deviation_pct": 11.3
+  }
+ }
+]

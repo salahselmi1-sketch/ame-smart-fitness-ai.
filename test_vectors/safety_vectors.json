@@ -1,0 +1,200 @@
+[
+ {
+  "fn": "screen",
+  "answers": {},
+  "age": 30,
+  "level": "ok",
+  "reasons": []
+ },
+ {
+  "fn": "screen",
+  "answers": {},
+  "age": 70,
+  "level": "caution",
+  "reasons": [
+   "age_65_plus"
+  ]
+ },
+ {
+  "fn": "screen",
+  "answers": {
+   "heart_condition": true
+  },
+  "age": 40,
+  "level": "needsClearance",
+  "reasons": [
+   "heart_condition"
+  ]
+ },
+ {
+  "fn": "screen",
+  "answers": {
+   "bone_joint_problem": true
+  },
+  "age": 35,
+  "level": "caution",
+  "reasons": [
+   "bone_joint_problem"
+  ]
+ },
+ {
+  "fn": "screen",
+  "answers": {
+   "pregnant": true
+  },
+  "age": 29,
+  "level": "caution",
+  "reasons": [
+   "pregnant"
+  ]
+ },
+ {
+  "fn": "screen",
+  "answers": {
+   "uncontrolled_bp": true,
+   "other_chronic": true
+  },
+  "age": 55,
+  "level": "needsClearance",
+  "reasons": [
+   "other_chronic",
+   "uncontrolled_bp"
+  ]
+ },
+ {
+  "fn": "screen",
+  "answers": {
+   "recent_surgery": true
+  },
+  "age": 25,
+  "level": "needsClearance",
+  "reasons": [
+   "recent_surgery"
+  ]
+ },
+ {
+  "fn": "symptoms",
+  "symptoms": [
+   "chest_pain"
+  ],
+  "level": "emergency",
+  "reasons": [
+   "chest_pain"
+  ]
+ },
+ {
+  "fn": "symptoms",
+  "symptoms": [
+   "nausea"
+  ],
+  "level": "ok",
+  "reasons": []
+ },
+ {
+  "fn": "symptoms",
+  "symptoms": [],
+  "level": "ok",
+  "reasons": []
+ },
+ {
+  "fn": "symptoms",
+  "symptoms": [
+   "dizziness",
+   "sudden_neuro"
+  ],
+  "level": "emergency",
+  "reasons": [
+   "sudden_neuro"
+  ]
+ },
+ {
+  "fn": "pain",
+  "intensity": 2,
+  "type": "dull",
+  "level": "ok"
+ },
+ {
+  "fn": "pain",
+  "intensity": 5,
+  "type": "dull",
+  "level": "caution"
+ },
+ {
+  "fn": "pain",
+  "intensity": 7,
+  "type": "dull",
+  "level": "stop"
+ },
+ {
+  "fn": "pain",
+  "intensity": 3,
+  "type": "sharp",
+  "level": "stop"
+ },
+ {
+  "fn": "pain",
+  "intensity": 0,
+  "type": "numbness",
+  "level": "stop"
+ },
+ {
+  "fn": "hiit",
+  "screening": "ok",
+  "level": "intermediate",
+  "age": 30,
+  "conditions": [],
+  "allowed": true
+ },
+ {
+  "fn": "hiit",
+  "screening": "ok",
+  "level": "beginner",
+  "age": 30,
+  "conditions": [],
+  "allowed": false
+ },
+ {
+  "fn": "hiit",
+  "screening": "caution",
+  "level": "advanced",
+  "age": 30,
+  "conditions": [],
+  "allowed": false
+ },
+ {
+  "fn": "hiit",
+  "screening": "ok",
+  "level": "advanced",
+  "age": 62,
+  "conditions": [],
+  "allowed": false
+ },
+ {
+  "fn": "hiit",
+  "screening": "ok",
+  "level": "advanced",
+  "age": 30,
+  "conditions": [
+   "hypertension"
+  ],
+  "allowed": false
+ },
+ {
+  "fn": "rehab_usable",
+  "risk": "high",
+  "approved_by": null,
+  "usable": false
+ },
+ {
+  "fn": "rehab_usable",
+  "risk": "high",
+  "approved_by": "pt:1",
+  "usable": true
+ },
+ {
+  "fn": "rehab_usable",
+  "risk": "moderate",
+  "approved_by": null,
+  "usable": true
+ }
+]

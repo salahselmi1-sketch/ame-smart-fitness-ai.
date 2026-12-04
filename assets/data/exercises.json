@@ -1,0 +1,3764 @@
+{
+ "version": 1,
+ "exercises": [
+  {
+   "id": "squat_bw",
+   "name_ar": "القرفصاء بوزن الجسم",
+   "name_en": "Bodyweight squat",
+   "category": "strength",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "hamstrings",
+    "adductors",
+    "abs"
+   ],
+   "level": 1,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "قف والقدمان بعرض الكتفين",
+    "ادفع الورك للخلف واثنِ الركبتين",
+    "انزل حتى يصبح الفخذ قريباً من الموازاة",
+    "ادفع بالكعبين للصعود"
+   ],
+   "steps_en": [
+    "Stand feet shoulder-width",
+    "Push hips back and bend knees",
+    "Lower until thighs near parallel",
+    "Drive through heels to stand"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": {
+    "knee_bottom": "90-100°",
+    "knee_top": ">160°"
+   },
+   "common_errors_ar": [
+    "انهيار الركبتين للداخل",
+    "رفع الكعبين",
+    "ميل الجذع الزائد"
+   ],
+   "precautions_ar": [
+    "خفف العمق مع ألم الركبة"
+   ],
+   "contraindications": [
+    "knee_injury_acute"
+   ],
+   "alternatives": [
+    "chair_squat",
+    "wall_sit"
+   ],
+   "camera_rule": "squat",
+   "met": 5.0,
+   "pattern": "squat",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ],
+   "keyframes": [
+    {
+     "knee": 175,
+     "hip": 175,
+     "trunk": 5
+    },
+    {
+     "knee": 95,
+     "hip": 85,
+     "trunk": 35
+    },
+    {
+     "knee": 175,
+     "hip": 175,
+     "trunk": 5
+    }
+   ]
+  },
+  {
+   "id": "chair_squat",
+   "name_ar": "القرفصاء إلى الكرسي",
+   "name_en": "Box/chair squat",
+   "category": "strength",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "hamstrings"
+   ],
+   "level": 1,
+   "equipment": [
+    "chair"
+   ],
+   "environments": [
+    "home",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited",
+    "gym"
+   ],
+   "steps_ar": [
+    "قف أمام كرسي ثابت",
+    "انزل ببطء حتى تلمس المقعد",
+    "انهض دون استخدام اليدين إن أمكن"
+   ],
+   "steps_en": [
+    "Stand in front of a stable chair",
+    "Lower slowly to touch the seat",
+    "Stand up without hands if possible"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "السقوط على الكرسي",
+    "انهيار الركبتين"
+   ],
+   "precautions_ar": [
+    "استخدم كرسياً ثابتاً غير متحرك ومستنداً إلى الحائط"
+   ],
+   "contraindications": [],
+   "alternatives": [
+    "squat_bw",
+    "sit_to_stand"
+   ],
+   "camera_rule": "squat",
+   "met": 3.5,
+   "pattern": "squat",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ],
+   "keyframes": [
+    {
+     "knee": 175,
+     "hip": 175,
+     "trunk": 5
+    },
+    {
+     "knee": 95,
+     "hip": 85,
+     "trunk": 35
+    },
+    {
+     "knee": 175,
+     "hip": 175,
+     "trunk": 5
+    }
+   ]
+  },
+  {
+   "id": "sit_to_stand",
+   "name_ar": "الجلوس والوقوف",
+   "name_en": "Sit-to-stand",
+   "category": "functional",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "abs"
+   ],
+   "level": 1,
+   "equipment": [
+    "chair"
+   ],
+   "environments": [
+    "home",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited",
+    "gym"
+   ],
+   "steps_ar": [
+    "اجلس في منتصف كرسي ثابت والذراعان متقاطعتان على الصدر",
+    "قف بالكامل ثم اجلس"
+   ],
+   "steps_en": [
+    "Sit mid-chair, arms crossed",
+    "Stand fully, then sit back down"
+   ],
+   "phases_ar": [
+    "الجلوس",
+    "الوقوف",
+    "العودة للجلوس"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "عدم الوقوف الكامل",
+    "الاندفاع بالجذع"
+   ],
+   "precautions_ar": [
+    "ضع الكرسي مستنداً إلى الحائط",
+    "توقف عند الدوار"
+   ],
+   "contraindications": [],
+   "alternatives": [
+    "chair_squat"
+   ],
+   "camera_rule": "sit_to_stand",
+   "met": 3.0,
+   "pattern": "squat",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ],
+   "keyframes": [
+    {
+     "knee": 90,
+     "hip": 90
+    },
+    {
+     "knee": 175,
+     "hip": 175
+    },
+    {
+     "knee": 90,
+     "hip": 90
+    }
+   ]
+  },
+  {
+   "id": "goblet_squat",
+   "name_ar": "قرفصاء الكأس",
+   "name_en": "Goblet squat",
+   "category": "strength",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "abs",
+    "upper_back"
+   ],
+   "level": 2,
+   "equipment": [
+    "dumbbell",
+    "water_bottles",
+    "kettlebell"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "احمل الوزن أمام الصدر",
+    "انزل بظهر مستقيم",
+    "اصعد بالدفع من الكعبين"
+   ],
+   "steps_en": [
+    "Hold weight at chest",
+    "Squat with a neutral spine",
+    "Drive up through heels"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "انحناء الظهر",
+    "انهيار الركبتين"
+   ],
+   "precautions_ar": [
+    "تأكد من إحكام قبضة الوزن"
+   ],
+   "contraindications": [
+    "knee_injury_acute",
+    "low_back_pain_acute"
+   ],
+   "alternatives": [
+    "squat_bw"
+   ],
+   "camera_rule": "squat",
+   "met": 5.0,
+   "pattern": "squat",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ],
+   "keyframes": [
+    {
+     "knee": 175,
+     "hip": 175,
+     "trunk": 5
+    },
+    {
+     "knee": 95,
+     "hip": 85,
+     "trunk": 35
+    },
+    {
+     "knee": 175,
+     "hip": 175,
+     "trunk": 5
+    }
+   ]
+  },
+  {
+   "id": "lunge",
+   "name_ar": "الطعن الأمامي",
+   "name_en": "Forward lunge",
+   "category": "strength",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "hamstrings",
+    "adductors"
+   ],
+   "level": 2,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "خطوة للأمام",
+    "انزل حتى تقارب الركبة الخلفية الأرض",
+    "ادفع بالقدم الأمامية للعودة"
+   ],
+   "steps_en": [
+    "Step forward",
+    "Lower until back knee nears floor",
+    "Push back to start"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "ميل الجذع",
+    "انهيار الركبة الأمامية للداخل"
+   ],
+   "precautions_ar": [
+    "استخدم جداراً للتوازن عند الحاجة"
+   ],
+   "contraindications": [
+    "knee_injury_acute",
+    "balance_impairment"
+   ],
+   "alternatives": [
+    "split_squat_supported",
+    "chair_squat"
+   ],
+   "camera_rule": "lunge",
+   "met": 4.0,
+   "pattern": "lunge",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ],
+   "keyframes": [
+    {
+     "knee": 175,
+     "hip": 175
+    },
+    {
+     "knee": 95,
+     "hip": 100
+    },
+    {
+     "knee": 175,
+     "hip": 175
+    }
+   ]
+  },
+  {
+   "id": "split_squat_supported",
+   "name_ar": "القرفصاء المنقسمة مع سند",
+   "name_en": "Supported split squat",
+   "category": "strength",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "adductors"
+   ],
+   "level": 1,
+   "equipment": [
+    "chair",
+    "wall"
+   ],
+   "environments": [
+    "home",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "قف بوضعية خطوة مع وضع اليد على كرسي أو جدار",
+    "انزل وارتفع في نفس المكان"
+   ],
+   "steps_en": [
+    "Stagger stance holding a chair/wall",
+    "Lower and rise in place"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "نقل الوزن للقدم الخلفية فقط"
+   ],
+   "precautions_ar": [
+    "استخدم سنداً ثابتاً"
+   ],
+   "contraindications": [],
+   "alternatives": [
+    "chair_squat"
+   ],
+   "camera_rule": "lunge",
+   "met": 3.5,
+   "pattern": "lunge",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ],
+   "keyframes": [
+    {
+     "knee": 175,
+     "hip": 175
+    },
+    {
+     "knee": 95,
+     "hip": 100
+    },
+    {
+     "knee": 175,
+     "hip": 175
+    }
+   ]
+  },
+  {
+   "id": "glute_bridge",
+   "name_ar": "جسر الألوية",
+   "name_en": "Glute bridge",
+   "category": "strength",
+   "primary": [
+    "glutes"
+   ],
+   "secondary": [
+    "hamstrings",
+    "lower_back"
+   ],
+   "level": 1,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited",
+    "gym"
+   ],
+   "steps_ar": [
+    "استلقِ على الظهر والركبتان مثنيتان",
+    "ارفع الورك حتى يستقيم الجسم من الكتف للركبة",
+    "انزل ببطء"
+   ],
+   "steps_en": [
+    "Lie on back, knees bent",
+    "Lift hips to a straight shoulder–knee line",
+    "Lower slowly"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "تقويس أسفل الظهر",
+    "الدفع بأصابع القدم"
+   ],
+   "precautions_ar": [
+    "تجنب الاستلقاء على الظهر لفترات طويلة في الحمل المتقدم"
+   ],
+   "contraindications": [
+    "pregnancy_late"
+   ],
+   "alternatives": [
+    "hip_hinge_bw"
+   ],
+   "camera_rule": "glute_bridge",
+   "met": 3.0,
+   "pattern": "hinge",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ],
+   "keyframes": [
+    {
+     "hip": 120
+    },
+    {
+     "hip": 175
+    },
+    {
+     "hip": 120
+    }
+   ]
+  },
+  {
+   "id": "hip_hinge_bw",
+   "name_ar": "الانحناء من الورك",
+   "name_en": "Hip hinge (bodyweight)",
+   "category": "strength",
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ],
+   "secondary": [
+    "lower_back"
+   ],
+   "level": 1,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "قف والركبتان مثنيتان قليلاً",
+    "ادفع الورك للخلف مع ظهر مستقيم",
+    "عد للوقوف بشد الألوية"
+   ],
+   "steps_en": [
+    "Soft knees",
+    "Push hips back with a neutral spine",
+    "Return by squeezing glutes"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "تدوير الظهر"
+   ],
+   "precautions_ar": [
+    "أوقف مع ألم أسفل الظهر الممتد للساق"
+   ],
+   "contraindications": [
+    "low_back_pain_acute"
+   ],
+   "alternatives": [
+    "glute_bridge"
+   ],
+   "camera_rule": null,
+   "met": 3.0,
+   "pattern": "hinge",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "rdl_db",
+   "name_ar": "الرفعة الرومانية بالدمبل",
+   "name_en": "Dumbbell Romanian deadlift",
+   "category": "strength",
+   "primary": [
+    "hamstrings",
+    "glutes"
+   ],
+   "secondary": [
+    "lower_back",
+    "forearms"
+   ],
+   "level": 2,
+   "equipment": [
+    "dumbbell",
+    "water_bottles",
+    "barbell"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "احمل الأوزان أمام الفخذين",
+    "انحنِ من الورك مع ظهر مستقيم",
+    "انزل حتى منتصف الساق ثم اصعد"
+   ],
+   "steps_en": [
+    "Hold weights at thighs",
+    "Hinge at hips, neutral spine",
+    "Lower to mid-shin and return"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "تدوير الظهر",
+    "ثني الركبتين كثيراً"
+   ],
+   "precautions_ar": [
+    "ابدأ بأوزان خفيفة"
+   ],
+   "contraindications": [
+    "low_back_pain_acute"
+   ],
+   "alternatives": [
+    "hip_hinge_bw",
+    "glute_bridge"
+   ],
+   "camera_rule": null,
+   "met": 5.0,
+   "pattern": "hinge",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "calf_raise",
+   "name_ar": "رفع الكعبين",
+   "name_en": "Calf raise",
+   "category": "strength",
+   "primary": [
+    "calves"
+   ],
+   "secondary": [
+    "feet"
+   ],
+   "level": 1,
+   "equipment": [
+    "none",
+    "wall"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "قف مستنداً إلى جدار",
+    "ارفع الكعبين لأعلى نقطة",
+    "انزل ببطء"
+   ],
+   "steps_en": [
+    "Stand by a wall",
+    "Rise onto toes",
+    "Lower slowly"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "الارتداد السريع"
+   ],
+   "precautions_ar": [
+    "تجنب مع إصابة وتر أخيل الحادة"
+   ],
+   "contraindications": [
+    "achilles_injury"
+   ],
+   "alternatives": [
+    "seated_calf_raise"
+   ],
+   "camera_rule": null,
+   "met": 2.8,
+   "pattern": "calf",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "seated_calf_raise",
+   "name_ar": "رفع الكعبين جالساً",
+   "name_en": "Seated calf raise",
+   "category": "strength",
+   "primary": [
+    "calves"
+   ],
+   "secondary": [
+    "feet"
+   ],
+   "level": 1,
+   "equipment": [
+    "chair"
+   ],
+   "environments": [
+    "home",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "اجلس والقدمان على الأرض",
+    "ارفع الكعبين ثم أنزلهما"
+   ],
+   "steps_en": [
+    "Sit, feet flat",
+    "Raise and lower heels"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [],
+   "precautions_ar": [],
+   "contraindications": [],
+   "alternatives": [
+    "calf_raise"
+   ],
+   "camera_rule": null,
+   "met": 2.0,
+   "pattern": "calf",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "wall_sit",
+   "name_ar": "الجلوس على الحائط",
+   "name_en": "Wall sit",
+   "category": "strength",
+   "primary": [
+    "quads"
+   ],
+   "secondary": [
+    "glutes"
+   ],
+   "level": 2,
+   "equipment": [
+    "wall"
+   ],
+   "environments": [
+    "home",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "اسند ظهرك إلى الحائط",
+    "انزل حتى تقارب الركبتان 90°",
+    "اثبت للمدة المحددة"
+   ],
+   "steps_en": [
+    "Back against wall",
+    "Slide to ~90° knees",
+    "Hold"
+   ],
+   "phases_ar": [
+    "النزول",
+    "الثبات",
+    "الصعود"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "نزول الركبتين أمام الأصابع كثيراً"
+   ],
+   "precautions_ar": [
+    "تجنب حبس النفس"
+   ],
+   "contraindications": [
+    "knee_injury_acute",
+    "hypertension_uncontrolled"
+   ],
+   "alternatives": [
+    "chair_squat"
+   ],
+   "camera_rule": "wall_sit",
+   "met": 3.0,
+   "pattern": "squat",
+   "tempo": "2-0-2",
+   "hold": true,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ],
+   "keyframes": [
+    {
+     "knee": 95,
+     "hip": 95
+    },
+    {
+     "knee": 95,
+     "hip": 95
+    }
+   ]
+  },
+  {
+   "id": "side_lying_abduction",
+   "name_ar": "تبعيد الورك جانبياً",
+   "name_en": "Side-lying hip abduction",
+   "category": "strength",
+   "primary": [
+    "abductors"
+   ],
+   "secondary": [
+    "glutes"
+   ],
+   "level": 1,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "استلقِ على جانبك",
+    "ارفع الرجل العليا دون تدوير الحوض",
+    "انزل ببطء"
+   ],
+   "steps_en": [
+    "Lie on side",
+    "Lift top leg without rolling pelvis",
+    "Lower slowly"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "تدوير الحوض للخلف"
+   ],
+   "precautions_ar": [],
+   "contraindications": [],
+   "alternatives": [
+    "band_lateral_walk"
+   ],
+   "camera_rule": null,
+   "met": 2.5,
+   "pattern": "abduction",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "band_lateral_walk",
+   "name_ar": "المشي الجانبي بالمطاط",
+   "name_en": "Band lateral walk",
+   "category": "strength",
+   "primary": [
+    "abductors",
+    "glutes"
+   ],
+   "secondary": [
+    "quads"
+   ],
+   "level": 2,
+   "equipment": [
+    "band"
+   ],
+   "environments": [
+    "home",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited",
+    "gym"
+   ],
+   "steps_ar": [
+    "ضع المطاط فوق الركبتين",
+    "انحنِ قليلاً وامشِ جانبياً"
+   ],
+   "steps_en": [
+    "Band above knees",
+    "Half-squat and step sideways"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "انهيار الركبتين للداخل"
+   ],
+   "precautions_ar": [
+    "تأكد من سلامة المطاط من التشقق"
+   ],
+   "contraindications": [],
+   "alternatives": [
+    "side_lying_abduction"
+   ],
+   "camera_rule": null,
+   "met": 3.0,
+   "pattern": "abduction",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "adductor_squeeze",
+   "name_ar": "ضغط المقربات بالوسادة",
+   "name_en": "Adductor squeeze",
+   "category": "strength",
+   "primary": [
+    "adductors"
+   ],
+   "secondary": [
+    "pelvis"
+   ],
+   "level": 1,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "استلقِ أو اجلس ووسادة بين الركبتين",
+    "اضغط 5 ثوانٍ ثم استرخِ"
+   ],
+   "steps_en": [
+    "Pillow between knees",
+    "Squeeze 5 s, relax"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [],
+   "precautions_ar": [
+    "تجنب مع ألم الأربية الحاد"
+   ],
+   "contraindications": [
+    "groin_injury"
+   ],
+   "alternatives": [],
+   "camera_rule": null,
+   "met": 2.0,
+   "pattern": "adduction",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "push_up",
+   "name_ar": "الضغط",
+   "name_en": "Push-up",
+   "category": "strength",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "secondary": [
+    "shoulders",
+    "abs"
+   ],
+   "level": 2,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "ضع اليدين أوسع قليلاً من الكتفين",
+    "حافظ على استقامة الجسم",
+    "انزل حتى يقارب الصدر الأرض ثم ادفع"
+   ],
+   "steps_en": [
+    "Hands slightly wider than shoulders",
+    "Body in a straight line",
+    "Lower chest near floor, push up"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "هبوط الورك",
+    "رفع الورك",
+    "فتح المرفقين 90°"
+   ],
+   "precautions_ar": [
+    "خفف الشدة مع ألم الرسغ أو الكتف"
+   ],
+   "contraindications": [
+    "wrist_injury",
+    "shoulder_injury_acute"
+   ],
+   "alternatives": [
+    "incline_push_up",
+    "wall_push_up"
+   ],
+   "camera_rule": "push_up",
+   "met": 3.8,
+   "pattern": "push_h",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ],
+   "keyframes": [
+    {
+     "elbow": 175,
+     "body": 0
+    },
+    {
+     "elbow": 90,
+     "body": 0
+    },
+    {
+     "elbow": 175,
+     "body": 0
+    }
+   ]
+  },
+  {
+   "id": "incline_push_up",
+   "name_ar": "الضغط المائل",
+   "name_en": "Incline push-up",
+   "category": "strength",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "secondary": [
+    "shoulders"
+   ],
+   "level": 1,
+   "equipment": [
+    "chair",
+    "wall",
+    "bench"
+   ],
+   "environments": [
+    "home",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited",
+    "gym"
+   ],
+   "steps_ar": [
+    "ضع اليدين على سطح ثابت مرتفع",
+    "انزل بجسم مستقيم ثم ادفع"
+   ],
+   "steps_en": [
+    "Hands on a stable raised surface",
+    "Lower with a straight body, push"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "هبوط الورك"
+   ],
+   "precautions_ar": [
+    "تأكد أن السطح ثابت ولا ينزلق"
+   ],
+   "contraindications": [
+    "wrist_injury"
+   ],
+   "alternatives": [
+    "wall_push_up",
+    "push_up"
+   ],
+   "camera_rule": "push_up",
+   "met": 3.0,
+   "pattern": "push_h",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ],
+   "keyframes": [
+    {
+     "elbow": 175,
+     "body": 0
+    },
+    {
+     "elbow": 90,
+     "body": 0
+    },
+    {
+     "elbow": 175,
+     "body": 0
+    }
+   ]
+  },
+  {
+   "id": "wall_push_up",
+   "name_ar": "الضغط على الحائط",
+   "name_en": "Wall push-up",
+   "category": "strength",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "secondary": [
+    "shoulders"
+   ],
+   "level": 1,
+   "equipment": [
+    "wall"
+   ],
+   "environments": [
+    "home",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "قف مقابل الحائط",
+    "اثنِ المرفقين لتقريب الصدر ثم ادفع"
+   ],
+   "steps_en": [
+    "Face a wall",
+    "Bend elbows, then push away"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [],
+   "precautions_ar": [],
+   "contraindications": [],
+   "alternatives": [
+    "incline_push_up"
+   ],
+   "camera_rule": null,
+   "met": 2.5,
+   "pattern": "push_h",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "db_bench_press",
+   "name_ar": "ضغط الصدر بالدمبل",
+   "name_en": "Dumbbell bench press",
+   "category": "strength",
+   "primary": [
+    "chest",
+    "triceps"
+   ],
+   "secondary": [
+    "shoulders"
+   ],
+   "level": 2,
+   "equipment": [
+    "dumbbell",
+    "bench"
+   ],
+   "environments": [
+    "gym",
+    "home"
+   ],
+   "steps_ar": [
+    "استلقِ على المقعد",
+    "انزل الأوزان بجانب الصدر",
+    "ادفع للأعلى"
+   ],
+   "steps_en": [
+    "Lie on bench",
+    "Lower weights beside chest",
+    "Press up"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "تقويس الظهر الزائد"
+   ],
+   "precautions_ar": [
+    "استخدم مساعداً للأوزان الثقيلة"
+   ],
+   "contraindications": [
+    "shoulder_injury_acute"
+   ],
+   "alternatives": [
+    "push_up"
+   ],
+   "camera_rule": null,
+   "met": 5.0,
+   "pattern": "push_h",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "shoulder_press",
+   "name_ar": "الضغط فوق الرأس",
+   "name_en": "Overhead press",
+   "category": "strength",
+   "primary": [
+    "shoulders",
+    "triceps"
+   ],
+   "secondary": [
+    "upper_back",
+    "abs"
+   ],
+   "level": 2,
+   "equipment": [
+    "dumbbell",
+    "water_bottles",
+    "band"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "احمل الأوزان عند مستوى الكتف",
+    "ادفع للأعلى دون تقويس الظهر",
+    "انزل ببطء"
+   ],
+   "steps_en": [
+    "Weights at shoulder level",
+    "Press overhead without arching",
+    "Lower slowly"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "تقويس أسفل الظهر",
+    "عدم تساوي الذراعين"
+   ],
+   "precautions_ar": [
+    "تجنب مع ألم انحشار الكتف"
+   ],
+   "contraindications": [
+    "shoulder_impingement",
+    "hypertension_uncontrolled"
+   ],
+   "alternatives": [
+    "lateral_raise",
+    "pike_push_up"
+   ],
+   "camera_rule": "shoulder_press",
+   "met": 4.0,
+   "pattern": "push_v",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ],
+   "keyframes": [
+    {
+     "elbow": 80,
+     "arm": 170
+    },
+    {
+     "elbow": 175,
+     "arm": 180
+    },
+    {
+     "elbow": 80,
+     "arm": 170
+    }
+   ]
+  },
+  {
+   "id": "pike_push_up",
+   "name_ar": "ضغط الكتف المائل",
+   "name_en": "Pike push-up",
+   "category": "strength",
+   "primary": [
+    "shoulders",
+    "triceps"
+   ],
+   "secondary": [
+    "chest"
+   ],
+   "level": 3,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "اتخذ وضع V المقلوب",
+    "اثنِ المرفقين لتقريب الرأس من الأرض ثم ادفع"
+   ],
+   "steps_en": [
+    "Inverted-V position",
+    "Bend elbows head toward floor, press"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "سقوط الرأس بسرعة"
+   ],
+   "precautions_ar": [
+    "غير مناسب مع ارتفاع الضغط أو الجلوكوما"
+   ],
+   "contraindications": [
+    "hypertension_uncontrolled",
+    "glaucoma",
+    "shoulder_injury_acute"
+   ],
+   "alternatives": [
+    "shoulder_press"
+   ],
+   "camera_rule": null,
+   "met": 4.0,
+   "pattern": "push_v",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "lateral_raise",
+   "name_ar": "الرفرفة الجانبية",
+   "name_en": "Lateral raise",
+   "category": "strength",
+   "primary": [
+    "shoulders"
+   ],
+   "secondary": [
+    "upper_back"
+   ],
+   "level": 1,
+   "equipment": [
+    "dumbbell",
+    "water_bottles",
+    "band"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "قف والأوزان بجانبك",
+    "ارفع الذراعين جانباً حتى مستوى الكتف",
+    "انزل ببطء"
+   ],
+   "steps_en": [
+    "Weights at sides",
+    "Raise to shoulder height",
+    "Lower slowly"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "رفع الكتفين",
+    "أرجحة الجسم"
+   ],
+   "precautions_ar": [
+    "لا ترفع فوق مستوى الكتف مع الألم"
+   ],
+   "contraindications": [
+    "shoulder_impingement"
+   ],
+   "alternatives": [
+    "band_pull_apart"
+   ],
+   "camera_rule": "lateral_raise",
+   "met": 3.0,
+   "pattern": "raise",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ],
+   "keyframes": [
+    {
+     "arm": 10
+    },
+    {
+     "arm": 85
+    },
+    {
+     "arm": 10
+    }
+   ]
+  },
+  {
+   "id": "triceps_dip_chair",
+   "name_ar": "الغطس على الكرسي",
+   "name_en": "Chair dip",
+   "category": "strength",
+   "primary": [
+    "triceps"
+   ],
+   "secondary": [
+    "chest",
+    "shoulders"
+   ],
+   "level": 2,
+   "equipment": [
+    "chair"
+   ],
+   "environments": [
+    "home",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "اجلس على حافة كرسي ثابت",
+    "انزل بثني المرفقين ثم ادفع"
+   ],
+   "steps_en": [
+    "Sit on edge of stable chair",
+    "Lower by bending elbows, push up"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "النزول العميق المؤلم للكتف"
+   ],
+   "precautions_ar": [
+    "كرسي ثابت مستند إلى الحائط فقط"
+   ],
+   "contraindications": [
+    "shoulder_injury_acute",
+    "wrist_injury"
+   ],
+   "alternatives": [
+    "triceps_extension_band"
+   ],
+   "camera_rule": null,
+   "met": 3.5,
+   "pattern": "push_v",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "triceps_extension_band",
+   "name_ar": "بسط الثلاثية بالمطاط",
+   "name_en": "Band triceps extension",
+   "category": "strength",
+   "primary": [
+    "triceps"
+   ],
+   "secondary": [],
+   "level": 1,
+   "equipment": [
+    "band",
+    "dumbbell",
+    "water_bottles"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "ثبت المرفقين بجانب الجسم",
+    "ابسط المرفقين بالكامل ثم عد ببطء"
+   ],
+   "steps_en": [
+    "Elbows fixed by sides",
+    "Extend fully, return slowly"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "تحريك المرفقين"
+   ],
+   "precautions_ar": [],
+   "contraindications": [],
+   "alternatives": [
+    "triceps_dip_chair"
+   ],
+   "camera_rule": null,
+   "met": 2.8,
+   "pattern": "arm",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "db_row",
+   "name_ar": "التجديف بالدمبل",
+   "name_en": "One-arm dumbbell row",
+   "category": "strength",
+   "primary": [
+    "upper_back"
+   ],
+   "secondary": [
+    "biceps",
+    "forearms"
+   ],
+   "level": 2,
+   "equipment": [
+    "dumbbell",
+    "water_bottles"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "اسند يداً وركبة على مقعد/كرسي",
+    "اسحب الوزن نحو الورك",
+    "انزل ببطء"
+   ],
+   "steps_en": [
+    "Support hand & knee on bench/chair",
+    "Row weight to hip",
+    "Lower slowly"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "تدوير الجذع",
+    "رفع الكتف"
+   ],
+   "precautions_ar": [
+    "حافظ على ظهر مستقيم"
+   ],
+   "contraindications": [
+    "low_back_pain_acute"
+   ],
+   "alternatives": [
+    "band_row",
+    "towel_row"
+   ],
+   "camera_rule": null,
+   "met": 4.0,
+   "pattern": "pull_h",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "band_row",
+   "name_ar": "التجديف بالمطاط",
+   "name_en": "Band row",
+   "category": "strength",
+   "primary": [
+    "upper_back"
+   ],
+   "secondary": [
+    "biceps"
+   ],
+   "level": 1,
+   "equipment": [
+    "band"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "ثبت المطاط بنقطة آمنة",
+    "اسحب نحو البطن مع تقريب لوحي الكتف"
+   ],
+   "steps_en": [
+    "Anchor band securely",
+    "Pull to belly, squeeze shoulder blades"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "رفع الكتفين"
+   ],
+   "precautions_ar": [
+    "تأكد من تثبيت المطاط جيداً لتجنب ارتداده"
+   ],
+   "contraindications": [],
+   "alternatives": [
+    "db_row",
+    "towel_row"
+   ],
+   "camera_rule": null,
+   "met": 3.5,
+   "pattern": "pull_h",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "towel_row",
+   "name_ar": "التجديف بالمنشفة والباب",
+   "name_en": "Door/towel isometric row",
+   "category": "strength",
+   "primary": [
+    "upper_back"
+   ],
+   "secondary": [
+    "biceps",
+    "forearms"
+   ],
+   "level": 1,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "لف منشفة حول عمود ثابت",
+    "اسحب بقوة لمدة 5–10 ثوانٍ"
+   ],
+   "steps_en": [
+    "Loop towel round a fixed post",
+    "Pull hard 5–10 s"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [],
+   "precautions_ar": [
+    "لا تستخدم مقبض الباب"
+   ],
+   "contraindications": [],
+   "alternatives": [
+    "band_row"
+   ],
+   "camera_rule": null,
+   "met": 2.5,
+   "pattern": "pull_h",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "lat_pulldown",
+   "name_ar": "السحب العلوي",
+   "name_en": "Lat pulldown",
+   "category": "strength",
+   "primary": [
+    "upper_back"
+   ],
+   "secondary": [
+    "biceps"
+   ],
+   "level": 2,
+   "equipment": [
+    "machine"
+   ],
+   "environments": [
+    "gym"
+   ],
+   "steps_ar": [
+    "اجلس وثبت الفخذين",
+    "اسحب البار نحو أعلى الصدر",
+    "عد ببطء"
+   ],
+   "steps_en": [
+    "Sit, thighs secured",
+    "Pull bar to upper chest",
+    "Return slowly"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "السحب خلف الرقبة",
+    "أرجحة الجسم"
+   ],
+   "precautions_ar": [],
+   "contraindications": [
+    "shoulder_injury_acute"
+   ],
+   "alternatives": [
+    "band_pulldown"
+   ],
+   "camera_rule": null,
+   "met": 4.0,
+   "pattern": "pull_v",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "band_pulldown",
+   "name_ar": "السحب العلوي بالمطاط",
+   "name_en": "Band pulldown",
+   "category": "strength",
+   "primary": [
+    "upper_back"
+   ],
+   "secondary": [
+    "biceps"
+   ],
+   "level": 1,
+   "equipment": [
+    "band"
+   ],
+   "environments": [
+    "home",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited",
+    "gym"
+   ],
+   "steps_ar": [
+    "ثبت المطاط عالياً",
+    "اسحب نحو الصدر مع خفض الكتفين"
+   ],
+   "steps_en": [
+    "Anchor band high",
+    "Pull to chest, shoulders down"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [],
+   "precautions_ar": [
+    "تثبيت آمن للمطاط"
+   ],
+   "contraindications": [],
+   "alternatives": [
+    "lat_pulldown"
+   ],
+   "camera_rule": null,
+   "met": 3.5,
+   "pattern": "pull_v",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "pull_up",
+   "name_ar": "العقلة",
+   "name_en": "Pull-up",
+   "category": "strength",
+   "primary": [
+    "upper_back",
+    "biceps"
+   ],
+   "secondary": [
+    "forearms",
+    "abs"
+   ],
+   "level": 3,
+   "equipment": [
+    "pullup_bar"
+   ],
+   "environments": [
+    "gym",
+    "outdoor",
+    "home"
+   ],
+   "steps_ar": [
+    "امسك البار",
+    "اسحب حتى يتجاوز الذقن البار",
+    "انزل ببطء"
+   ],
+   "steps_en": [
+    "Grip the bar",
+    "Pull chin over bar",
+    "Lower slowly"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "الأرجحة",
+    "المدى الجزئي"
+   ],
+   "precautions_ar": [
+    "تأكد من تحمل البار للوزن"
+   ],
+   "contraindications": [
+    "shoulder_injury_acute"
+   ],
+   "alternatives": [
+    "lat_pulldown",
+    "band_pulldown"
+   ],
+   "camera_rule": null,
+   "met": 8.0,
+   "pattern": "pull_v",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "bicep_curl",
+   "name_ar": "ثني المرفقين",
+   "name_en": "Biceps curl",
+   "category": "strength",
+   "primary": [
+    "biceps"
+   ],
+   "secondary": [
+    "forearms"
+   ],
+   "level": 1,
+   "equipment": [
+    "dumbbell",
+    "water_bottles",
+    "band"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "قف والأوزان بجانبك",
+    "اثنِ المرفقين دون تحريكهما للأمام",
+    "انزل ببطء"
+   ],
+   "steps_en": [
+    "Weights at sides",
+    "Curl without moving elbows",
+    "Lower slowly"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "أرجحة الجذع",
+    "تحريك المرفق"
+   ],
+   "precautions_ar": [],
+   "contraindications": [],
+   "alternatives": [
+    "band_row",
+    "towel_row"
+   ],
+   "camera_rule": "bicep_curl",
+   "met": 2.8,
+   "pattern": "arm",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ],
+   "keyframes": [
+    {
+     "elbow": 170
+    },
+    {
+     "elbow": 45
+    },
+    {
+     "elbow": 170
+    }
+   ]
+  },
+  {
+   "id": "band_pull_apart",
+   "name_ar": "فتح المطاط",
+   "name_en": "Band pull-apart",
+   "category": "strength",
+   "primary": [
+    "upper_back",
+    "shoulders"
+   ],
+   "secondary": [],
+   "level": 1,
+   "equipment": [
+    "band"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "امسك المطاط أمامك",
+    "افتح الذراعين حتى يلمس المطاط الصدر"
+   ],
+   "steps_en": [
+    "Hold band in front",
+    "Pull apart to chest"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "رفع الكتفين"
+   ],
+   "precautions_ar": [],
+   "contraindications": [],
+   "alternatives": [
+    "lateral_raise"
+   ],
+   "camera_rule": null,
+   "met": 2.5,
+   "pattern": "pull_h",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "farmer_carry",
+   "name_ar": "حمل المزارع",
+   "name_en": "Farmer carry",
+   "category": "functional",
+   "primary": [
+    "forearms",
+    "upper_back"
+   ],
+   "secondary": [
+    "abs",
+    "obliques"
+   ],
+   "level": 2,
+   "equipment": [
+    "dumbbell",
+    "water_bottles",
+    "kettlebell"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "احمل وزنين متساويين",
+    "امشِ بجسم مستقيم"
+   ],
+   "steps_en": [
+    "Hold two equal weights",
+    "Walk tall"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "ميل الجذع"
+   ],
+   "precautions_ar": [
+    "أوزان منزلية مغلقة بإحكام فقط"
+   ],
+   "contraindications": [],
+   "alternatives": [
+    "suitcase_hold"
+   ],
+   "camera_rule": null,
+   "met": 4.0,
+   "pattern": "carry",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "grip_squeeze",
+   "name_ar": "تقوية القبضة",
+   "name_en": "Grip squeeze",
+   "category": "rehab",
+   "primary": [
+    "forearms",
+    "hands"
+   ],
+   "secondary": [],
+   "level": 1,
+   "equipment": [
+    "none",
+    "ball"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "اضغط على كرة إسفنجية أو منشفة ملفوفة",
+    "اثبت 3–5 ثوانٍ ثم استرخِ"
+   ],
+   "steps_en": [
+    "Squeeze a soft ball/rolled towel",
+    "Hold 3–5 s, relax"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [],
+   "precautions_ar": [
+    "توقف مع التنميل"
+   ],
+   "contraindications": [],
+   "alternatives": [
+    "finger_opposition"
+   ],
+   "camera_rule": null,
+   "met": 1.5,
+   "pattern": "grip",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "finger_opposition",
+   "name_ar": "تقابل الأصابع",
+   "name_en": "Finger opposition",
+   "category": "rehab",
+   "primary": [
+    "hands"
+   ],
+   "secondary": [
+    "forearms"
+   ],
+   "level": 1,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "المس طرف الإبهام بكل إصبع بالترتيب",
+    "كرر ببطء ودقة"
+   ],
+   "steps_en": [
+    "Touch thumb tip to each fingertip in turn",
+    "Repeat slowly and precisely"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [],
+   "precautions_ar": [],
+   "contraindications": [],
+   "alternatives": [
+    "grip_squeeze"
+   ],
+   "camera_rule": null,
+   "met": 1.3,
+   "pattern": "fine_motor",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "plank",
+   "name_ar": "البلانك",
+   "name_en": "Plank",
+   "category": "strength",
+   "primary": [
+    "abs"
+   ],
+   "secondary": [
+    "obliques",
+    "shoulders",
+    "glutes"
+   ],
+   "level": 2,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "استند على الساعدين وأصابع القدمين",
+    "حافظ على خط مستقيم من الكتف للكاحل",
+    "تنفس بانتظام"
+   ],
+   "steps_en": [
+    "Forearms and toes",
+    "Straight shoulder-to-ankle line",
+    "Breathe steadily"
+   ],
+   "phases_ar": [
+    "اتخاذ الوضعية",
+    "الثبات",
+    "الإنهاء"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "هبوط الورك",
+    "رفع الورك"
+   ],
+   "precautions_ar": [
+    "تجنب حبس النفس مع ارتفاع الضغط"
+   ],
+   "contraindications": [
+    "hypertension_uncontrolled",
+    "shoulder_injury_acute"
+   ],
+   "alternatives": [
+    "knee_plank",
+    "dead_bug"
+   ],
+   "camera_rule": "plank",
+   "met": 3.0,
+   "pattern": "core",
+   "tempo": "2-0-2",
+   "hold": true,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ],
+   "keyframes": [
+    {
+     "body": 0
+    },
+    {
+     "body": 0
+    }
+   ]
+  },
+  {
+   "id": "knee_plank",
+   "name_ar": "البلانك على الركبتين",
+   "name_en": "Knee plank",
+   "category": "strength",
+   "primary": [
+    "abs"
+   ],
+   "secondary": [
+    "shoulders"
+   ],
+   "level": 1,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "استند على الساعدين والركبتين",
+    "حافظ على خط مستقيم من الكتف للركبة"
+   ],
+   "steps_en": [
+    "Forearms and knees",
+    "Straight shoulder-to-knee line"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "هبوط الورك"
+   ],
+   "precautions_ar": [],
+   "contraindications": [],
+   "alternatives": [
+    "plank",
+    "dead_bug"
+   ],
+   "camera_rule": null,
+   "met": 2.5,
+   "pattern": "core",
+   "tempo": "2-0-2",
+   "hold": true,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "dead_bug",
+   "name_ar": "الحشرة الميتة",
+   "name_en": "Dead bug",
+   "category": "strength",
+   "primary": [
+    "abs"
+   ],
+   "secondary": [
+    "obliques",
+    "pelvis"
+   ],
+   "level": 1,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "استلقِ والذراعان والركبتان للأعلى",
+    "مد ذراعاً ورجلاً متقابلتين ببطء مع تثبيت أسفل الظهر"
+   ],
+   "steps_en": [
+    "Lie on back, arms & knees up",
+    "Extend opposite arm/leg slowly, low back stays down"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "تقوس أسفل الظهر"
+   ],
+   "precautions_ar": [],
+   "contraindications": [
+    "pregnancy_late"
+   ],
+   "alternatives": [
+    "knee_plank"
+   ],
+   "camera_rule": null,
+   "met": 2.5,
+   "pattern": "core",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "side_plank",
+   "name_ar": "البلانك الجانبي",
+   "name_en": "Side plank",
+   "category": "strength",
+   "primary": [
+    "obliques"
+   ],
+   "secondary": [
+    "abductors",
+    "shoulders"
+   ],
+   "level": 2,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "استند على ساعد واحد وجانب القدم",
+    "ارفع الورك لخط مستقيم"
+   ],
+   "steps_en": [
+    "One forearm, side of foot",
+    "Lift hips into line"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "هبوط الورك"
+   ],
+   "precautions_ar": [],
+   "contraindications": [
+    "shoulder_injury_acute"
+   ],
+   "alternatives": [
+    "knee_plank"
+   ],
+   "camera_rule": null,
+   "met": 3.0,
+   "pattern": "core",
+   "tempo": "2-0-2",
+   "hold": true,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "bird_dog",
+   "name_ar": "الطائر والكلب",
+   "name_en": "Bird dog",
+   "category": "strength",
+   "primary": [
+    "lower_back",
+    "glutes"
+   ],
+   "secondary": [
+    "abs",
+    "shoulders"
+   ],
+   "level": 1,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "على اليدين والركبتين",
+    "مد ذراعاً ورجلاً متقابلتين دون تدوير الحوض"
+   ],
+   "steps_en": [
+    "Hands and knees",
+    "Extend opposite arm/leg, no pelvic rotation"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "تقويس الظهر"
+   ],
+   "precautions_ar": [],
+   "contraindications": [
+    "wrist_injury"
+   ],
+   "alternatives": [
+    "dead_bug"
+   ],
+   "camera_rule": null,
+   "met": 2.5,
+   "pattern": "core",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "suitcase_hold",
+   "name_ar": "حمل الحقيبة الجانبي",
+   "name_en": "Suitcase hold",
+   "category": "functional",
+   "primary": [
+    "obliques",
+    "forearms"
+   ],
+   "secondary": [
+    "abs"
+   ],
+   "level": 1,
+   "equipment": [
+    "dumbbell",
+    "water_bottles"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "احمل وزناً بيد واحدة",
+    "قف مستقيماً دون ميل 20–30 ثانية"
+   ],
+   "steps_en": [
+    "Hold weight in one hand",
+    "Stand tall without leaning 20–30 s"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "الميل للجانب"
+   ],
+   "precautions_ar": [],
+   "contraindications": [],
+   "alternatives": [
+    "farmer_carry"
+   ],
+   "camera_rule": null,
+   "met": 2.5,
+   "pattern": "carry",
+   "tempo": "2-0-2",
+   "hold": true,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "chin_tuck",
+   "name_ar": "سحب الذقن",
+   "name_en": "Chin tuck",
+   "category": "mobility",
+   "primary": [
+    "neck"
+   ],
+   "secondary": [
+    "upper_back"
+   ],
+   "level": 1,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "اجلس أو قف مستقيماً",
+    "اسحب الذقن للخلف أفقياً دون إمالة الرأس",
+    "اثبت 5 ثوانٍ"
+   ],
+   "steps_en": [
+    "Sit/stand tall",
+    "Glide chin straight back",
+    "Hold 5 s"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "إمالة الرأس للأسفل"
+   ],
+   "precautions_ar": [
+    "توقف مع الدوار أو تنميل الذراع"
+   ],
+   "contraindications": [
+    "neck_injury_acute"
+   ],
+   "alternatives": [
+    "wall_angel"
+   ],
+   "camera_rule": null,
+   "met": 1.3,
+   "pattern": "posture",
+   "tempo": "2-0-2",
+   "hold": true,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "wall_angel",
+   "name_ar": "ملاك الحائط",
+   "name_en": "Wall angel",
+   "category": "mobility",
+   "primary": [
+    "upper_back",
+    "shoulders"
+   ],
+   "secondary": [
+    "neck"
+   ],
+   "level": 1,
+   "equipment": [
+    "wall"
+   ],
+   "environments": [
+    "home",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "قف وظهرك للحائط",
+    "حرك الذراعين لأعلى وأسفل مع ملامسة الحائط"
+   ],
+   "steps_en": [
+    "Back to wall",
+    "Slide arms up and down touching wall"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "تقويس أسفل الظهر"
+   ],
+   "precautions_ar": [],
+   "contraindications": [
+    "shoulder_injury_acute"
+   ],
+   "alternatives": [
+    "band_pull_apart"
+   ],
+   "camera_rule": null,
+   "met": 2.0,
+   "pattern": "posture",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "cat_cow",
+   "name_ar": "القطة والبقرة",
+   "name_en": "Cat–cow",
+   "category": "mobility",
+   "primary": [
+    "lower_back",
+    "abs"
+   ],
+   "secondary": [
+    "neck"
+   ],
+   "level": 1,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "على اليدين والركبتين",
+    "قوّس الظهر للأعلى ثم للأسفل ببطء مع التنفس"
+   ],
+   "steps_en": [
+    "Hands and knees",
+    "Round then arch slowly with breath"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [],
+   "precautions_ar": [],
+   "contraindications": [
+    "wrist_injury"
+   ],
+   "alternatives": [],
+   "camera_rule": null,
+   "met": 2.0,
+   "pattern": "mobility",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "hip_flexor_stretch",
+   "name_ar": "إطالة ثانيات الورك",
+   "name_en": "Hip flexor stretch",
+   "category": "stretch",
+   "primary": [
+    "pelvis",
+    "quads"
+   ],
+   "secondary": [],
+   "level": 1,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "ركبة على الأرض والأخرى للأمام",
+    "ادفع الورك للأمام بلطف 30 ثانية"
+   ],
+   "steps_en": [
+    "Half-kneel",
+    "Shift hips forward gently 30 s"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "تقويس الظهر"
+   ],
+   "precautions_ar": [],
+   "contraindications": [
+    "knee_injury_acute"
+   ],
+   "alternatives": [],
+   "camera_rule": null,
+   "met": 2.0,
+   "pattern": "stretch",
+   "tempo": "2-0-2",
+   "hold": true,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "hamstring_stretch",
+   "name_ar": "إطالة الفخذ الخلفية",
+   "name_en": "Hamstring stretch",
+   "category": "stretch",
+   "primary": [
+    "hamstrings"
+   ],
+   "secondary": [
+    "calves"
+   ],
+   "level": 1,
+   "equipment": [
+    "none",
+    "chair"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "ضع الكعب على سطح منخفض",
+    "انحنِ من الورك بظهر مستقيم 30 ثانية"
+   ],
+   "steps_en": [
+    "Heel on low surface",
+    "Hinge forward, flat back, 30 s"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "تدوير الظهر"
+   ],
+   "precautions_ar": [],
+   "contraindications": [],
+   "alternatives": [],
+   "camera_rule": null,
+   "met": 2.0,
+   "pattern": "stretch",
+   "tempo": "2-0-2",
+   "hold": true,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "quad_stretch",
+   "name_ar": "إطالة الفخذ الأمامية",
+   "name_en": "Standing quad stretch",
+   "category": "stretch",
+   "primary": [
+    "quads"
+   ],
+   "secondary": [
+    "pelvis"
+   ],
+   "level": 1,
+   "equipment": [
+    "wall"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "استند إلى الحائط",
+    "امسك القدم واسحبها نحو الألوية 30 ثانية"
+   ],
+   "steps_en": [
+    "Hold wall",
+    "Pull foot to glutes 30 s"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [],
+   "precautions_ar": [
+    "استخدم سنداً للتوازن"
+   ],
+   "contraindications": [
+    "knee_injury_acute"
+   ],
+   "alternatives": [],
+   "camera_rule": null,
+   "met": 2.0,
+   "pattern": "stretch",
+   "tempo": "2-0-2",
+   "hold": true,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "chest_doorway_stretch",
+   "name_ar": "إطالة الصدر عند الباب",
+   "name_en": "Doorway chest stretch",
+   "category": "stretch",
+   "primary": [
+    "chest"
+   ],
+   "secondary": [
+    "shoulders"
+   ],
+   "level": 1,
+   "equipment": [
+    "wall"
+   ],
+   "environments": [
+    "home",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited",
+    "work"
+   ],
+   "steps_ar": [
+    "ضع الساعدين على إطار الباب",
+    "تقدم خطوة بلطف 30 ثانية"
+   ],
+   "steps_en": [
+    "Forearms on door frame",
+    "Step through gently 30 s"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [],
+   "precautions_ar": [
+    "لا تتجاوز حد الشد المريح"
+   ],
+   "contraindications": [
+    "shoulder_injury_acute"
+   ],
+   "alternatives": [],
+   "camera_rule": null,
+   "met": 2.0,
+   "pattern": "stretch",
+   "tempo": "2-0-2",
+   "hold": true,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "calf_stretch",
+   "name_ar": "إطالة الساق",
+   "name_en": "Wall calf stretch",
+   "category": "stretch",
+   "primary": [
+    "calves"
+   ],
+   "secondary": [
+    "feet"
+   ],
+   "level": 1,
+   "equipment": [
+    "wall"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "ادفع الحائط والرجل الخلفية مستقيمة",
+    "الكعب على الأرض 30 ثانية"
+   ],
+   "steps_en": [
+    "Push wall, back leg straight",
+    "Heel down 30 s"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [],
+   "precautions_ar": [],
+   "contraindications": [],
+   "alternatives": [],
+   "camera_rule": null,
+   "met": 2.0,
+   "pattern": "stretch",
+   "tempo": "2-0-2",
+   "hold": true,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "child_pose",
+   "name_ar": "وضعية الطفل",
+   "name_en": "Child's pose",
+   "category": "stretch",
+   "primary": [
+    "lower_back",
+    "upper_back"
+   ],
+   "secondary": [
+    "glutes"
+   ],
+   "level": 1,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "اجلس على الكعبين",
+    "مد الذراعين للأمام وأرخِ الجذع"
+   ],
+   "steps_en": [
+    "Sit on heels",
+    "Reach arms forward, relax"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [],
+   "precautions_ar": [],
+   "contraindications": [
+    "knee_injury_acute"
+   ],
+   "alternatives": [],
+   "camera_rule": null,
+   "met": 1.5,
+   "pattern": "stretch",
+   "tempo": "2-0-2",
+   "hold": true,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "ankle_circles",
+   "name_ar": "دوائر الكاحل",
+   "name_en": "Ankle circles",
+   "category": "mobility",
+   "primary": [
+    "feet",
+    "calves"
+   ],
+   "secondary": [],
+   "level": 1,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "ارفع القدم قليلاً",
+    "حرك الكاحل بدوائر في الاتجاهين"
+   ],
+   "steps_en": [
+    "Lift foot",
+    "Circle ankle both ways"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [],
+   "precautions_ar": [],
+   "contraindications": [],
+   "alternatives": [],
+   "camera_rule": null,
+   "met": 1.5,
+   "pattern": "mobility",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "shoulder_rom_flexion",
+   "name_ar": "مدى ثني الكتف",
+   "name_en": "Shoulder flexion ROM",
+   "category": "rehab",
+   "primary": [
+    "shoulders"
+   ],
+   "secondary": [],
+   "level": 1,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "قف جانبياً للكاميرا",
+    "ارفع الذراع للأمام لأعلى مدى مريح"
+   ],
+   "steps_en": [
+    "Stand side-on to camera",
+    "Raise arm forward to comfortable max"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [],
+   "precautions_ar": [
+    "لا تتجاوز حد الألم"
+   ],
+   "contraindications": [],
+   "alternatives": [
+    "wall_angel"
+   ],
+   "camera_rule": null,
+   "met": 1.5,
+   "pattern": "rom",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "single_leg_stance",
+   "name_ar": "الوقوف على رجل واحدة",
+   "name_en": "Single-leg stance",
+   "category": "balance",
+   "primary": [
+    "abductors",
+    "feet"
+   ],
+   "secondary": [
+    "glutes",
+    "calves"
+   ],
+   "level": 1,
+   "equipment": [
+    "none",
+    "wall"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "قف بجانب جدار أو كرسي",
+    "ارفع قدماً واثبت حتى 30 ثانية"
+   ],
+   "steps_en": [
+    "Stand by wall/chair",
+    "Lift one foot, hold up to 30 s"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "ميل الجذع"
+   ],
+   "precautions_ar": [
+    "سند قريب دائماً لكبار السن"
+   ],
+   "contraindications": [
+    "balance_impairment_severe"
+   ],
+   "alternatives": [
+    "tandem_stance"
+   ],
+   "camera_rule": null,
+   "met": 1.5,
+   "pattern": "balance",
+   "tempo": "2-0-2",
+   "hold": true,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "tandem_stance",
+   "name_ar": "الوقوف المترادف",
+   "name_en": "Tandem stance",
+   "category": "balance",
+   "primary": [
+    "feet",
+    "abductors"
+   ],
+   "secondary": [],
+   "level": 1,
+   "equipment": [
+    "none",
+    "wall"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "ضع قدماً أمام الأخرى على خط واحد",
+    "اثبت 30 ثانية بجانب سند"
+   ],
+   "steps_en": [
+    "Heel-to-toe stance",
+    "Hold 30 s near support"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [],
+   "precautions_ar": [
+    "سند قريب"
+   ],
+   "contraindications": [],
+   "alternatives": [
+    "single_leg_stance"
+   ],
+   "camera_rule": null,
+   "met": 1.5,
+   "pattern": "balance",
+   "tempo": "2-0-2",
+   "hold": true,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "heel_toe_walk",
+   "name_ar": "المشي كعب–أصابع",
+   "name_en": "Heel-to-toe walk",
+   "category": "balance",
+   "primary": [
+    "feet",
+    "calves"
+   ],
+   "secondary": [
+    "abs"
+   ],
+   "level": 1,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "امشِ بخط مستقيم والكعب يلامس أصابع القدم الأخرى"
+   ],
+   "steps_en": [
+    "Walk a straight line heel touching toes"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [],
+   "precautions_ar": [
+    "بجانب جدار"
+   ],
+   "contraindications": [
+    "balance_impairment_severe"
+   ],
+   "alternatives": [
+    "tandem_stance"
+   ],
+   "camera_rule": null,
+   "met": 2.0,
+   "pattern": "balance",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "brisk_walk",
+   "name_ar": "المشي السريع",
+   "name_en": "Brisk walking",
+   "category": "cardio",
+   "primary": [
+    "quads",
+    "calves"
+   ],
+   "secondary": [
+    "glutes",
+    "hamstrings"
+   ],
+   "level": 1,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "outdoor",
+    "gym",
+    "home"
+   ],
+   "steps_ar": [
+    "امشِ بوتيرة تسمح بالكلام دون الغناء"
+   ],
+   "steps_en": [
+    "Walk at a pace where you can talk but not sing"
+   ],
+   "phases_ar": [
+    "إحماء",
+    "وتيرة مستهدفة",
+    "تهدئة"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [],
+   "precautions_ar": [
+    "حذاء مناسب"
+   ],
+   "contraindications": [],
+   "alternatives": [
+    "march_in_place"
+   ],
+   "camera_rule": null,
+   "met": 4.3,
+   "pattern": "cardio",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "march_in_place",
+   "name_ar": "المشي في المكان",
+   "name_en": "Marching in place",
+   "category": "cardio",
+   "primary": [
+    "quads",
+    "pelvis"
+   ],
+   "secondary": [
+    "calves"
+   ],
+   "level": 1,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "ارفع الركبتين بالتبادل",
+    "حرك الذراعين"
+   ],
+   "steps_en": [
+    "Alternate knee lifts",
+    "Swing arms"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [],
+   "precautions_ar": [],
+   "contraindications": [],
+   "alternatives": [
+    "brisk_walk"
+   ],
+   "camera_rule": null,
+   "met": 3.5,
+   "pattern": "cardio",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "step_up",
+   "name_ar": "الصعود على درجة",
+   "name_en": "Step-up",
+   "category": "strength",
+   "primary": [
+    "quads",
+    "glutes"
+   ],
+   "secondary": [
+    "calves"
+   ],
+   "level": 2,
+   "equipment": [
+    "step"
+   ],
+   "environments": [
+    "home",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited",
+    "gym",
+    "outdoor"
+   ],
+   "steps_ar": [
+    "اصعد بقدم كاملة على درجة ثابتة",
+    "اصعد بالكامل ثم انزل ببطء"
+   ],
+   "steps_en": [
+    "Whole foot on a stable step",
+    "Step up fully, lower slowly"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "الدفع بالقدم السفلى"
+   ],
+   "precautions_ar": [
+    "درجة ثابتة غير منزلقة"
+   ],
+   "contraindications": [
+    "balance_impairment_severe",
+    "knee_injury_acute"
+   ],
+   "alternatives": [
+    "march_in_place"
+   ],
+   "camera_rule": null,
+   "met": 5.0,
+   "pattern": "lunge",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "jumping_jacks",
+   "name_ar": "القفز المفتوح",
+   "name_en": "Jumping jacks",
+   "category": "cardio",
+   "primary": [
+    "calves",
+    "shoulders"
+   ],
+   "secondary": [
+    "quads"
+   ],
+   "level": 2,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "اقفز مع فتح الرجلين ورفع الذراعين",
+    "عد للوضع الأصلي"
+   ],
+   "steps_en": [
+    "Jump feet out, arms up",
+    "Return"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [],
+   "precautions_ar": [
+    "غير مناسب مع آلام الركبة أو الحمل"
+   ],
+   "contraindications": [
+    "knee_injury_acute",
+    "pregnancy",
+    "osteoporosis"
+   ],
+   "alternatives": [
+    "march_in_place"
+   ],
+   "camera_rule": null,
+   "met": 7.7,
+   "pattern": "cardio",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "burpee",
+   "name_ar": "البيربي",
+   "name_en": "Burpee",
+   "category": "cardio",
+   "primary": [
+    "quads",
+    "chest"
+   ],
+   "secondary": [
+    "abs",
+    "shoulders"
+   ],
+   "level": 3,
+   "equipment": [
+    "none"
+   ],
+   "environments": [
+    "home",
+    "gym",
+    "outdoor",
+    "work",
+    "small_space",
+    "limited"
+   ],
+   "steps_ar": [
+    "انزل للقرفصاء",
+    "اقفز للخلف لوضع الضغط",
+    "عد واقفز لأعلى"
+   ],
+   "steps_en": [
+    "Squat down",
+    "Kick back to plank",
+    "Return and jump"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [
+    "هبوط الورك"
+   ],
+   "precautions_ar": [
+    "للمستخدمين المناسبين صحياً فقط"
+   ],
+   "contraindications": [
+    "hypertension_uncontrolled",
+    "knee_injury_acute",
+    "cardiovascular",
+    "pregnancy"
+   ],
+   "alternatives": [
+    "squat_bw",
+    "march_in_place"
+   ],
+   "camera_rule": null,
+   "met": 8.0,
+   "pattern": "cardio",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  },
+  {
+   "id": "cycling",
+   "name_ar": "ركوب الدراجة",
+   "name_en": "Cycling",
+   "category": "cardio",
+   "primary": [
+    "quads"
+   ],
+   "secondary": [
+    "hamstrings",
+    "calves"
+   ],
+   "level": 1,
+   "equipment": [
+    "bike"
+   ],
+   "environments": [
+    "outdoor",
+    "gym"
+   ],
+   "steps_ar": [
+    "اضبط ارتفاع المقعد",
+    "حافظ على وتيرة ثابتة"
+   ],
+   "steps_en": [
+    "Set saddle height",
+    "Keep a steady cadence"
+   ],
+   "phases_ar": [
+    "وضع البداية",
+    "المرحلة اللامركزية (النزول)",
+    "المرحلة المركزية (الصعود)"
+   ],
+   "ref_angles": null,
+   "common_errors_ar": [],
+   "precautions_ar": [
+    "خوذة في الخارج"
+   ],
+   "contraindications": [],
+   "alternatives": [
+    "brisk_walk"
+   ],
+   "camera_rule": null,
+   "met": 6.8,
+   "pattern": "cardio",
+   "tempo": "2-0-2",
+   "hold": false,
+   "media": null,
+   "references": [
+    "ACSM's Guidelines for Exercise Testing and Prescription, 11th ed. (2021)"
+   ]
+  }
+ ]
+}

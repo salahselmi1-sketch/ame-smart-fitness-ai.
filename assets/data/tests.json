@@ -1,0 +1,195 @@
+{
+ "version": 1,
+ "tests": [
+  {
+   "id": "chair_stand_30s",
+   "name_ar": "اختبار الجلوس والوقوف 30 ثانية",
+   "name_en": "30-second chair stand",
+   "method": "camera",
+   "camera_rule": "sit_to_stand",
+   "unit": "reps",
+   "better": "higher",
+   "duration_s": 30,
+   "reference": "Jones, Rikli & Beam (1999) Res Q Exerc Sport 70(2):113-119",
+   "instructions_ar": "اجلس على كرسي ثابت مستند للحائط والذراعان على الصدر، وقف واجلس بأكبر عدد خلال 30 ثانية."
+  },
+  {
+   "id": "pushup_test",
+   "name_ar": "اختبار التحمل العضلي (الضغط)",
+   "name_en": "Push-up endurance test",
+   "method": "camera",
+   "camera_rule": "push_up",
+   "unit": "reps",
+   "better": "higher",
+   "duration_s": null,
+   "reference": "ACSM Guidelines 11th ed.",
+   "instructions_ar": "أدِّ أكبر عدد من تكرارات الضغط الصحيحة دون توقف (أو على الركبتين/المائل حسب المستوى)."
+  },
+  {
+   "id": "plank_hold",
+   "name_ar": "اختبار الثبات (البلانك)",
+   "name_en": "Plank hold",
+   "method": "camera",
+   "camera_rule": "plank",
+   "unit": "s",
+   "better": "higher",
+   "duration_s": null,
+   "reference": "McGill core endurance principles",
+   "instructions_ar": "اثبت في وضع البلانك بأفضل استقامة ممكنة، ويتوقف العداد عند هبوط الورك."
+  },
+  {
+   "id": "single_leg_balance",
+   "name_ar": "اختبار التوازن على رجل واحدة",
+   "name_en": "Single-leg stance",
+   "method": "manual_timer",
+   "camera_rule": null,
+   "unit": "s",
+   "better": "higher",
+   "duration_s": 30,
+   "reference": "Springer et al. (2007) J Geriatr Phys Ther 30(1):8-15",
+   "instructions_ar": "قف بجانب سند وارفع قدماً، ويوقف المرافق المؤقت عند لمس الأرض أو السند."
+  },
+  {
+   "id": "sit_and_reach",
+   "name_ar": "اختبار المرونة (الجلوس ومد الذراعين)",
+   "name_en": "Chair sit-and-reach",
+   "method": "manual",
+   "camera_rule": null,
+   "unit": "cm",
+   "better": "higher",
+   "duration_s": null,
+   "reference": "Rikli & Jones Senior Fitness Test (2013)",
+   "instructions_ar": "قِس المسافة بين أطراف الأصابع وأصابع القدم بالمسطرة (سالب إذا لم تصل)."
+  },
+  {
+   "id": "six_min_walk",
+   "name_ar": "اختبار المشي 6 دقائق",
+   "name_en": "6-minute walk test",
+   "method": "device",
+   "camera_rule": null,
+   "unit": "m",
+   "better": "higher",
+   "duration_s": 360,
+   "reference": "ATS Statement (2002) Am J Respir Crit Care Med 166:111-117",
+   "instructions_ar": "امشِ بأسرع وتيرة آمنة 6 دقائق؛ تُقدّر المسافة بالـGPS في الخارج أو تُدخل يدوياً من ممر مقاس. يحتاج إشرافاً لمرضى القلب والرئة."
+  },
+  {
+   "id": "two_min_step",
+   "name_ar": "اختبار الخطوة دقيقتين",
+   "name_en": "2-minute step test",
+   "method": "manual",
+   "camera_rule": null,
+   "unit": "steps",
+   "better": "higher",
+   "duration_s": 120,
+   "reference": "Rikli & Jones Senior Fitness Test (2013)",
+   "instructions_ar": "ارفع الركبتين بالتبادل لمنتصف المسافة بين الركبة والورك وعدّ مرات رفع الركبة اليمنى."
+  },
+  {
+   "id": "shoulder_flexion_rom",
+   "name_ar": "اختبار المدى الحركي لثني الكتف",
+   "name_en": "Shoulder flexion ROM (estimate)",
+   "method": "camera",
+   "camera_rule": "rom:hip,shoulder,elbow",
+   "unit": "deg",
+   "better": "higher",
+   "duration_s": null,
+   "reference": "Visual estimate; goniometry by a specialist is the reference standard",
+   "instructions_ar": "قف جانبياً للكاميرا وارفع الذراع للأمام لأعلى مدى مريح وثبت ثانيتين."
+  },
+  {
+   "id": "knee_flexion_rom",
+   "name_ar": "اختبار المدى الحركي لثني الركبة",
+   "name_en": "Knee flexion ROM (estimate)",
+   "method": "camera",
+   "camera_rule": "rom:hip,knee,ankle",
+   "unit": "deg",
+   "better": "lower",
+   "duration_s": null,
+   "reference": "Visual estimate; goniometry by a specialist is the reference standard",
+   "instructions_ar": "استلقِ جانبياً للكاميرا واثنِ الركبة لأقصى مدى مريح."
+  },
+  {
+   "id": "posture_assessment",
+   "name_ar": "تقييم القوام",
+   "name_en": "Posture assessment",
+   "method": "camera_photo",
+   "camera_rule": null,
+   "unit": "",
+   "better": null,
+   "duration_s": null,
+   "reference": "Visual screening only — not a diagnosis",
+   "instructions_ar": "التقط صورة أمامية وجانبية لكامل الجسم بإضاءة جيدة وملابس مناسبة."
+  },
+  {
+   "id": "adl_assessment",
+   "name_ar": "تقييم الأنشطة اليومية",
+   "name_en": "Activities of daily living (self-report)",
+   "method": "questionnaire",
+   "camera_rule": null,
+   "unit": "score",
+   "better": "higher",
+   "duration_s": null,
+   "reference": "Self-report screening adapted for app use; formal ADL scales require a specialist",
+   "instructions_ar": "قيّم سهولة أداء كل نشاط من 0 (لا أستطيع) إلى 4 (بسهولة)."
+  },
+  {
+   "id": "bilateral_compare",
+   "name_ar": "مقارنة الأداء بين الجانبين",
+   "name_en": "Left/right comparison",
+   "method": "camera",
+   "camera_rule": "rom:hip,knee,ankle",
+   "unit": "deg",
+   "better": null,
+   "duration_s": null,
+   "reference": "Visual estimate",
+   "instructions_ar": "أدِّ الحركة بكل جانب على حدة أمام الكاميرا لمقارنة المدى الحركي."
+  },
+  {
+   "id": "hr_resting",
+   "name_ar": "نبض الراحة",
+   "name_en": "Resting heart rate",
+   "method": "device",
+   "camera_rule": null,
+   "unit": "bpm",
+   "better": "lower",
+   "duration_s": 60,
+   "reference": "Requires a Bluetooth HR strap/watch or Health Connect; never estimated from the camera",
+   "instructions_ar": "اربط حزام نبض Bluetooth أو استورد من Health Connect، أو أدخل القياس يدوياً من جهاز موثوق."
+  }
+ ],
+ "adl_items": [
+  {
+   "id": "dressing",
+   "ar": "ارتداء الملابس"
+  },
+  {
+   "id": "bathing",
+   "ar": "الاستحمام"
+  },
+  {
+   "id": "stairs",
+   "ar": "صعود الدرج"
+  },
+  {
+   "id": "rise_chair",
+   "ar": "النهوض من الكرسي"
+  },
+  {
+   "id": "carry_bag",
+   "ar": "حمل كيس مشتريات"
+  },
+  {
+   "id": "walk_500",
+   "ar": "المشي 500 متر"
+  },
+  {
+   "id": "reach_shelf",
+   "ar": "الوصول إلى رف مرتفع"
+  },
+  {
+   "id": "floor_pickup",
+   "ar": "التقاط شيء من الأرض"
+  }
+ ]
+}

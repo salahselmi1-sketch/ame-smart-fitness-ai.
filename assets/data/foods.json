@@ -1,0 +1,1680 @@
+{
+ "version": 2,
+ "source": "Base foods approximated from USDA FoodData Central; local dishes are per-100 g estimates for a typical home recipe. Editable.",
+ "foods": [
+  {
+   "id": "rice_cooked",
+   "name_ar": "أرز أبيض مطبوخ",
+   "name_en": "White rice, cooked",
+   "kcal": 130,
+   "protein": 2.7,
+   "carb": 28.2,
+   "fat": 0.3,
+   "serving_g": 150,
+   "group": "carb",
+   "allergens": [],
+   "labels": [
+    "rice"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "bulgur_cooked",
+   "name_ar": "برغل مطبوخ",
+   "name_en": "Bulgur, cooked",
+   "kcal": 83,
+   "protein": 3.1,
+   "carb": 18.6,
+   "fat": 0.2,
+   "serving_g": 150,
+   "group": "carb",
+   "allergens": [
+    "gluten"
+   ],
+   "labels": [
+    "grain"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "freekeh_dry",
+   "name_ar": "فريكة (جافة)",
+   "name_en": "Freekeh, dry",
+   "kcal": 352,
+   "protein": 13.0,
+   "carb": 72.0,
+   "fat": 2.5,
+   "serving_g": 60,
+   "group": "carb",
+   "allergens": [
+    "gluten"
+   ],
+   "labels": [
+    "grain"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "pita_white",
+   "name_ar": "خبز عربي أبيض",
+   "name_en": "Pita bread, white",
+   "kcal": 275,
+   "protein": 9.1,
+   "carb": 55.7,
+   "fat": 1.2,
+   "serving_g": 60,
+   "group": "carb",
+   "allergens": [
+    "gluten"
+   ],
+   "labels": [
+    "bread",
+    "pita"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "pita_wholewheat",
+   "name_ar": "خبز عربي أسمر",
+   "name_en": "Pita bread, whole-wheat",
+   "kcal": 266,
+   "protein": 9.8,
+   "carb": 55.0,
+   "fat": 2.6,
+   "serving_g": 60,
+   "group": "carb",
+   "allergens": [
+    "gluten"
+   ],
+   "labels": [
+    "bread"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "oats",
+   "name_ar": "شوفان (جاف)",
+   "name_en": "Oats, dry",
+   "kcal": 389,
+   "protein": 16.9,
+   "carb": 66.3,
+   "fat": 6.9,
+   "serving_g": 40,
+   "group": "carb",
+   "allergens": [
+    "gluten"
+   ],
+   "labels": [
+    "oatmeal",
+    "porridge"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "pasta_cooked",
+   "name_ar": "معكرونة مطبوخة",
+   "name_en": "Pasta, cooked",
+   "kcal": 158,
+   "protein": 5.8,
+   "carb": 30.9,
+   "fat": 0.9,
+   "serving_g": 150,
+   "group": "carb",
+   "allergens": [
+    "gluten"
+   ],
+   "labels": [
+    "pasta",
+    "noodle"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "potato_boiled",
+   "name_ar": "بطاطا مسلوقة",
+   "name_en": "Potato, boiled",
+   "kcal": 87,
+   "protein": 1.9,
+   "carb": 20.1,
+   "fat": 0.1,
+   "serving_g": 150,
+   "group": "carb",
+   "allergens": [],
+   "labels": [
+    "potato"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "sweet_potato",
+   "name_ar": "بطاطا حلوة مشوية",
+   "name_en": "Sweet potato, baked",
+   "kcal": 90,
+   "protein": 2.0,
+   "carb": 20.7,
+   "fat": 0.2,
+   "serving_g": 150,
+   "group": "carb",
+   "allergens": [],
+   "labels": [
+    "sweet potato"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "lentils_cooked",
+   "name_ar": "عدس مطبوخ",
+   "name_en": "Lentils, cooked",
+   "kcal": 116,
+   "protein": 9.0,
+   "carb": 20.1,
+   "fat": 0.4,
+   "serving_g": 150,
+   "group": "legume",
+   "allergens": [],
+   "labels": [
+    "lentil",
+    "soup"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "chickpeas_cooked",
+   "name_ar": "حمص حب مطبوخ",
+   "name_en": "Chickpeas, cooked",
+   "kcal": 164,
+   "protein": 8.9,
+   "carb": 27.4,
+   "fat": 2.6,
+   "serving_g": 120,
+   "group": "legume",
+   "allergens": [],
+   "labels": [
+    "legume"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "hummus",
+   "name_ar": "حمص بالطحينة",
+   "name_en": "Hummus",
+   "kcal": 166,
+   "protein": 7.9,
+   "carb": 14.3,
+   "fat": 9.6,
+   "serving_g": 60,
+   "group": "legume",
+   "allergens": [
+    "sesame"
+   ],
+   "labels": [
+    "hummus",
+    "dip"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "ful_cooked",
+   "name_ar": "فول مدمس",
+   "name_en": "Fava beans, cooked",
+   "kcal": 110,
+   "protein": 7.6,
+   "carb": 19.7,
+   "fat": 0.4,
+   "serving_g": 150,
+   "group": "legume",
+   "allergens": [],
+   "labels": [
+    "bean"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "falafel",
+   "name_ar": "فلافل",
+   "name_en": "Falafel",
+   "kcal": 333,
+   "protein": 13.3,
+   "carb": 31.8,
+   "fat": 17.8,
+   "serving_g": 70,
+   "group": "legume",
+   "allergens": [
+    "sesame"
+   ],
+   "labels": [
+    "falafel",
+    "fried food"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "green_peas",
+   "name_ar": "بازيلاء",
+   "name_en": "Green peas, cooked",
+   "kcal": 84,
+   "protein": 5.4,
+   "carb": 15.6,
+   "fat": 0.2,
+   "serving_g": 100,
+   "group": "legume",
+   "allergens": [],
+   "labels": [
+    "pea"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "egg",
+   "name_ar": "بيض",
+   "name_en": "Egg, whole",
+   "kcal": 143,
+   "protein": 12.6,
+   "carb": 0.7,
+   "fat": 9.5,
+   "serving_g": 50,
+   "group": "protein",
+   "allergens": [
+    "egg"
+   ],
+   "labels": [
+    "egg"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "chicken_breast",
+   "name_ar": "صدر دجاج مطبوخ",
+   "name_en": "Chicken breast, cooked",
+   "kcal": 165,
+   "protein": 31.0,
+   "carb": 0.0,
+   "fat": 3.6,
+   "serving_g": 120,
+   "group": "protein",
+   "allergens": [],
+   "labels": [
+    "chicken",
+    "meat",
+    "poultry"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "chicken_thigh",
+   "name_ar": "فخذ دجاج مطبوخ بدون جلد",
+   "name_en": "Chicken thigh, cooked, skinless",
+   "kcal": 209,
+   "protein": 26.0,
+   "carb": 0.0,
+   "fat": 10.9,
+   "serving_g": 120,
+   "group": "protein",
+   "allergens": [],
+   "labels": [
+    "chicken",
+    "meat"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "beef_lean",
+   "name_ar": "لحم بقري مفروم قليل الدهن مطبوخ",
+   "name_en": "Lean ground beef (90%), cooked",
+   "kcal": 217,
+   "protein": 26.1,
+   "carb": 0.0,
+   "fat": 11.8,
+   "serving_g": 100,
+   "group": "protein",
+   "allergens": [],
+   "labels": [
+    "meat",
+    "beef"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "lamb_cooked",
+   "name_ar": "لحم غنم مطبوخ",
+   "name_en": "Lamb, cooked",
+   "kcal": 294,
+   "protein": 25.0,
+   "carb": 0.0,
+   "fat": 21.0,
+   "serving_g": 100,
+   "group": "protein",
+   "allergens": [],
+   "labels": [
+    "meat",
+    "lamb"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "tuna_water",
+   "name_ar": "تونة معلبة بالماء",
+   "name_en": "Tuna, canned in water",
+   "kcal": 116,
+   "protein": 25.5,
+   "carb": 0.0,
+   "fat": 0.8,
+   "serving_g": 80,
+   "group": "protein",
+   "allergens": [
+    "fish"
+   ],
+   "labels": [
+    "fish",
+    "seafood"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "sardines_oil",
+   "name_ar": "سردين معلب بالزيت",
+   "name_en": "Sardines, canned in oil",
+   "kcal": 208,
+   "protein": 24.6,
+   "carb": 0.0,
+   "fat": 11.5,
+   "serving_g": 80,
+   "group": "protein",
+   "allergens": [
+    "fish"
+   ],
+   "labels": [
+    "fish"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "fish_white",
+   "name_ar": "سمك أبيض مطبوخ",
+   "name_en": "White fish, cooked",
+   "kcal": 105,
+   "protein": 23.0,
+   "carb": 0.0,
+   "fat": 1.2,
+   "serving_g": 120,
+   "group": "protein",
+   "allergens": [
+    "fish"
+   ],
+   "labels": [
+    "fish",
+    "seafood"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "whey",
+   "name_ar": "بروتين مصل اللبن (بودرة)",
+   "name_en": "Whey protein powder",
+   "kcal": 400,
+   "protein": 80.0,
+   "carb": 8.0,
+   "fat": 6.0,
+   "serving_g": 30,
+   "group": "protein",
+   "allergens": [
+    "dairy"
+   ],
+   "labels": [],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "cottage",
+   "name_ar": "جبنة قريش قليلة الدسم",
+   "name_en": "Cottage cheese, 1%",
+   "kcal": 72,
+   "protein": 12.4,
+   "carb": 2.7,
+   "fat": 1.0,
+   "serving_g": 100,
+   "group": "dairy",
+   "allergens": [
+    "dairy"
+   ],
+   "labels": [
+    "cheese"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "labneh",
+   "name_ar": "لبنة",
+   "name_en": "Labneh",
+   "kcal": 180,
+   "protein": 8.0,
+   "carb": 5.0,
+   "fat": 14.0,
+   "serving_g": 40,
+   "group": "dairy",
+   "allergens": [
+    "dairy"
+   ],
+   "labels": [
+    "cheese",
+    "dairy"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "yogurt_whole",
+   "name_ar": "لبن زبادي كامل الدسم",
+   "name_en": "Yogurt, whole milk",
+   "kcal": 61,
+   "protein": 3.5,
+   "carb": 4.7,
+   "fat": 3.3,
+   "serving_g": 200,
+   "group": "dairy",
+   "allergens": [
+    "dairy"
+   ],
+   "labels": [
+    "yogurt",
+    "dairy"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "greek_yogurt",
+   "name_ar": "زبادي يوناني قليل الدسم",
+   "name_en": "Greek yogurt, low-fat",
+   "kcal": 73,
+   "protein": 9.9,
+   "carb": 3.9,
+   "fat": 1.9,
+   "serving_g": 170,
+   "group": "dairy",
+   "allergens": [
+    "dairy"
+   ],
+   "labels": [
+    "yogurt"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "milk_whole",
+   "name_ar": "حليب كامل الدسم",
+   "name_en": "Milk, whole",
+   "kcal": 61,
+   "protein": 3.2,
+   "carb": 4.8,
+   "fat": 3.3,
+   "serving_g": 250,
+   "group": "dairy",
+   "allergens": [
+    "dairy"
+   ],
+   "labels": [
+    "milk"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "milk_lowfat",
+   "name_ar": "حليب قليل الدسم",
+   "name_en": "Milk, 1% fat",
+   "kcal": 42,
+   "protein": 3.4,
+   "carb": 5.0,
+   "fat": 1.0,
+   "serving_g": 250,
+   "group": "dairy",
+   "allergens": [
+    "dairy"
+   ],
+   "labels": [
+    "milk"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "white_cheese",
+   "name_ar": "جبنة بيضاء (فيتا)",
+   "name_en": "White cheese (feta)",
+   "kcal": 264,
+   "protein": 14.2,
+   "carb": 4.1,
+   "fat": 21.3,
+   "serving_g": 30,
+   "group": "dairy",
+   "allergens": [
+    "dairy"
+   ],
+   "labels": [
+    "cheese"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "olive_oil",
+   "name_ar": "زيت زيتون",
+   "name_en": "Olive oil",
+   "kcal": 884,
+   "protein": 0.0,
+   "carb": 0.0,
+   "fat": 100.0,
+   "serving_g": 10,
+   "group": "fat",
+   "allergens": [],
+   "labels": [
+    "oil"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "tahini",
+   "name_ar": "طحينة",
+   "name_en": "Tahini",
+   "kcal": 595,
+   "protein": 17.0,
+   "carb": 21.2,
+   "fat": 53.8,
+   "serving_g": 15,
+   "group": "fat",
+   "allergens": [
+    "sesame"
+   ],
+   "labels": [],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "olives",
+   "name_ar": "زيتون أخضر",
+   "name_en": "Olives, green",
+   "kcal": 145,
+   "protein": 1.0,
+   "carb": 3.8,
+   "fat": 15.3,
+   "serving_g": 30,
+   "group": "fat",
+   "allergens": [],
+   "labels": [
+    "olive"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "almonds",
+   "name_ar": "لوز",
+   "name_en": "Almonds",
+   "kcal": 579,
+   "protein": 21.2,
+   "carb": 21.6,
+   "fat": 49.9,
+   "serving_g": 25,
+   "group": "fat",
+   "allergens": [
+    "nuts"
+   ],
+   "labels": [
+    "nut",
+    "almond"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "peanuts",
+   "name_ar": "فول سوداني",
+   "name_en": "Peanuts",
+   "kcal": 567,
+   "protein": 25.8,
+   "carb": 16.1,
+   "fat": 49.2,
+   "serving_g": 25,
+   "group": "fat",
+   "allergens": [
+    "peanut"
+   ],
+   "labels": [
+    "nut",
+    "peanut"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "dates",
+   "name_ar": "تمر",
+   "name_en": "Dates",
+   "kcal": 277,
+   "protein": 1.8,
+   "carb": 75.0,
+   "fat": 0.2,
+   "serving_g": 25,
+   "group": "fruit",
+   "allergens": [],
+   "labels": [
+    "date",
+    "dried fruit"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "banana",
+   "name_ar": "موز",
+   "name_en": "Banana",
+   "kcal": 89,
+   "protein": 1.1,
+   "carb": 22.8,
+   "fat": 0.3,
+   "serving_g": 120,
+   "group": "fruit",
+   "allergens": [],
+   "labels": [
+    "banana"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "apple",
+   "name_ar": "تفاح",
+   "name_en": "Apple",
+   "kcal": 52,
+   "protein": 0.3,
+   "carb": 13.8,
+   "fat": 0.2,
+   "serving_g": 180,
+   "group": "fruit",
+   "allergens": [],
+   "labels": [
+    "apple"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "orange",
+   "name_ar": "برتقال",
+   "name_en": "Orange",
+   "kcal": 47,
+   "protein": 0.9,
+   "carb": 11.8,
+   "fat": 0.1,
+   "serving_g": 150,
+   "group": "fruit",
+   "allergens": [],
+   "labels": [
+    "orange",
+    "citrus"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "watermelon",
+   "name_ar": "بطيخ",
+   "name_en": "Watermelon",
+   "kcal": 30,
+   "protein": 0.6,
+   "carb": 7.6,
+   "fat": 0.2,
+   "serving_g": 300,
+   "group": "fruit",
+   "allergens": [],
+   "labels": [
+    "watermelon",
+    "melon"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "tomato",
+   "name_ar": "بندورة",
+   "name_en": "Tomato",
+   "kcal": 18,
+   "protein": 0.9,
+   "carb": 3.9,
+   "fat": 0.2,
+   "serving_g": 120,
+   "group": "veg",
+   "allergens": [],
+   "labels": [
+    "tomato",
+    "vegetable"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "cucumber",
+   "name_ar": "خيار",
+   "name_en": "Cucumber",
+   "kcal": 15,
+   "protein": 0.7,
+   "carb": 3.6,
+   "fat": 0.1,
+   "serving_g": 120,
+   "group": "veg",
+   "allergens": [],
+   "labels": [
+    "cucumber",
+    "vegetable"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "carrot",
+   "name_ar": "جزر",
+   "name_en": "Carrot",
+   "kcal": 41,
+   "protein": 0.9,
+   "carb": 9.6,
+   "fat": 0.2,
+   "serving_g": 80,
+   "group": "veg",
+   "allergens": [],
+   "labels": [
+    "carrot",
+    "vegetable"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "spinach",
+   "name_ar": "سبانخ",
+   "name_en": "Spinach, raw",
+   "kcal": 23,
+   "protein": 2.9,
+   "carb": 3.6,
+   "fat": 0.4,
+   "serving_g": 60,
+   "group": "veg",
+   "allergens": [],
+   "labels": [
+    "spinach",
+    "leaf vegetable"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "eggplant",
+   "name_ar": "باذنجان",
+   "name_en": "Eggplant",
+   "kcal": 25,
+   "protein": 1.0,
+   "carb": 5.9,
+   "fat": 0.2,
+   "serving_g": 150,
+   "group": "veg",
+   "allergens": [],
+   "labels": [
+    "eggplant",
+    "vegetable"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "zucchini",
+   "name_ar": "كوسا",
+   "name_en": "Zucchini",
+   "kcal": 17,
+   "protein": 1.2,
+   "carb": 3.1,
+   "fat": 0.3,
+   "serving_g": 150,
+   "group": "veg",
+   "allergens": [],
+   "labels": [
+    "zucchini",
+    "vegetable"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "onion",
+   "name_ar": "بصل",
+   "name_en": "Onion",
+   "kcal": 40,
+   "protein": 1.1,
+   "carb": 9.3,
+   "fat": 0.1,
+   "serving_g": 50,
+   "group": "veg",
+   "allergens": [],
+   "labels": [
+    "onion"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "salad_mixed",
+   "name_ar": "سلطة خضار مشكلة",
+   "name_en": "Mixed vegetable salad (no dressing)",
+   "kcal": 20,
+   "protein": 1.0,
+   "carb": 4.0,
+   "fat": 0.2,
+   "serving_g": 150,
+   "group": "veg",
+   "allergens": [],
+   "labels": [
+    "salad",
+    "vegetable"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "honey",
+   "name_ar": "عسل",
+   "name_en": "Honey",
+   "kcal": 304,
+   "protein": 0.3,
+   "carb": 82.4,
+   "fat": 0.0,
+   "serving_g": 15,
+   "group": "sugar",
+   "allergens": [],
+   "labels": [
+    "honey"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "sugar",
+   "name_ar": "سكر",
+   "name_en": "Sugar",
+   "kcal": 387,
+   "protein": 0.0,
+   "carb": 100.0,
+   "fat": 0.0,
+   "serving_g": 5,
+   "group": "sugar",
+   "allergens": [],
+   "labels": [
+    "sugar"
+   ],
+   "approx": false,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "maqluba_chicken",
+   "name_ar": "مقلوبة دجاج",
+   "name_en": "Maqluba (chicken, rice, vegetables)",
+   "kcal": 165,
+   "protein": 8.0,
+   "carb": 20.0,
+   "fat": 6.0,
+   "serving_g": 300,
+   "group": "dish",
+   "allergens": [],
+   "labels": [
+    "rice",
+    "chicken",
+    "dish",
+    "food",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "musakhan",
+   "name_ar": "مسخّن",
+   "name_en": "Musakhan (chicken, taboon bread, onion, sumac)",
+   "kcal": 250,
+   "protein": 13.0,
+   "carb": 18.0,
+   "fat": 14.0,
+   "serving_g": 250,
+   "group": "dish",
+   "allergens": [
+    "gluten"
+   ],
+   "labels": [
+    "chicken",
+    "bread",
+    "dish",
+    "food",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "mujaddara",
+   "name_ar": "مجدّرة (عدس وأرز وبصل)",
+   "name_en": "Mujaddara (lentils, rice, onion)",
+   "kcal": 170,
+   "protein": 6.5,
+   "carb": 25.0,
+   "fat": 5.0,
+   "serving_g": 250,
+   "group": "dish",
+   "allergens": [],
+   "labels": [
+    "lentil",
+    "rice",
+    "dish",
+    "food",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "mansaf",
+   "name_ar": "منسف",
+   "name_en": "Mansaf (lamb, jameed, rice)",
+   "kcal": 210,
+   "protein": 12.0,
+   "carb": 17.0,
+   "fat": 10.5,
+   "serving_g": 350,
+   "group": "dish",
+   "allergens": [
+    "dairy"
+   ],
+   "labels": [
+    "meat",
+    "rice",
+    "dish",
+    "food",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "qidreh",
+   "name_ar": "قِدرة خليلية",
+   "name_en": "Qidreh of Hebron (rice, meat, chickpeas)",
+   "kcal": 190,
+   "protein": 9.0,
+   "carb": 22.0,
+   "fat": 7.0,
+   "serving_g": 300,
+   "group": "dish",
+   "allergens": [],
+   "labels": [
+    "rice",
+    "meat",
+    "dish",
+    "food",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "maftoul",
+   "name_ar": "مفتول",
+   "name_en": "Maftoul (with chicken & chickpeas)",
+   "kcal": 160,
+   "protein": 7.0,
+   "carb": 24.0,
+   "fat": 4.0,
+   "serving_g": 300,
+   "group": "dish",
+   "allergens": [
+    "gluten"
+   ],
+   "labels": [
+    "grain",
+    "dish",
+    "food",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "mulukhiyah",
+   "name_ar": "ملوخية بالدجاج (دون أرز)",
+   "name_en": "Mulukhiyah with chicken (no rice)",
+   "kcal": 75,
+   "protein": 6.0,
+   "carb": 4.0,
+   "fat": 4.0,
+   "serving_g": 300,
+   "group": "dish",
+   "allergens": [],
+   "labels": [
+    "soup",
+    "leaf vegetable",
+    "dish",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "warak_dawali",
+   "name_ar": "ورق دوالي محشي بالأرز",
+   "name_en": "Stuffed vine leaves (rice)",
+   "kcal": 150,
+   "protein": 3.0,
+   "carb": 20.0,
+   "fat": 6.5,
+   "serving_g": 200,
+   "group": "dish",
+   "allergens": [],
+   "labels": [
+    "dish",
+    "food",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "kibbeh_fried",
+   "name_ar": "كبّة مقلية",
+   "name_en": "Fried kibbeh",
+   "kcal": 290,
+   "protein": 12.0,
+   "carb": 25.0,
+   "fat": 16.0,
+   "serving_g": 100,
+   "group": "dish",
+   "allergens": [
+    "gluten"
+   ],
+   "labels": [
+    "fried food",
+    "meat",
+    "food",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "fatteh_hummus",
+   "name_ar": "فتّة حمص",
+   "name_en": "Fatteh (chickpeas, bread, tahini, yogurt)",
+   "kcal": 180,
+   "protein": 7.0,
+   "carb": 18.0,
+   "fat": 9.0,
+   "serving_g": 250,
+   "group": "dish",
+   "allergens": [
+    "gluten",
+    "sesame",
+    "dairy"
+   ],
+   "labels": [
+    "dish",
+    "food",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "sumaghiyyeh",
+   "name_ar": "سماقية",
+   "name_en": "Sumaghiyyeh",
+   "kcal": 140,
+   "protein": 6.0,
+   "carb": 12.0,
+   "fat": 8.0,
+   "serving_g": 300,
+   "group": "dish",
+   "allergens": [
+    "sesame"
+   ],
+   "labels": [
+    "dish",
+    "food",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "chicken_shawarma",
+   "name_ar": "شاورما دجاج (لحم فقط)",
+   "name_en": "Chicken shawarma meat",
+   "kcal": 220,
+   "protein": 22.0,
+   "carb": 3.0,
+   "fat": 13.0,
+   "serving_g": 150,
+   "group": "dish",
+   "allergens": [],
+   "labels": [
+    "chicken",
+    "meat",
+    "food",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "shawarma_sandwich",
+   "name_ar": "ساندويش شاورما دجاج",
+   "name_en": "Chicken shawarma sandwich",
+   "kcal": 230,
+   "protein": 11.0,
+   "carb": 24.0,
+   "fat": 10.0,
+   "serving_g": 250,
+   "group": "dish",
+   "allergens": [
+    "gluten",
+    "sesame"
+   ],
+   "labels": [
+    "sandwich",
+    "bread",
+    "food",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "manakish_zaatar",
+   "name_ar": "مناقيش زعتر",
+   "name_en": "Manakish with za'atar",
+   "kcal": 330,
+   "protein": 8.0,
+   "carb": 40.0,
+   "fat": 15.0,
+   "serving_g": 120,
+   "group": "bakery",
+   "allergens": [
+    "gluten",
+    "sesame"
+   ],
+   "labels": [
+    "bread",
+    "pizza",
+    "food",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "fatayer_spinach",
+   "name_ar": "فطاير سبانخ",
+   "name_en": "Spinach fatayer",
+   "kcal": 260,
+   "protein": 6.0,
+   "carb": 32.0,
+   "fat": 12.0,
+   "serving_g": 100,
+   "group": "bakery",
+   "allergens": [
+    "gluten"
+   ],
+   "labels": [
+    "bread",
+    "pastry",
+    "food",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "taboon_bread",
+   "name_ar": "خبز طابون",
+   "name_en": "Taboon bread",
+   "kcal": 270,
+   "protein": 9.0,
+   "carb": 55.0,
+   "fat": 1.5,
+   "serving_g": 100,
+   "group": "carb",
+   "allergens": [
+    "gluten"
+   ],
+   "labels": [
+    "bread",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "kaak_quds",
+   "name_ar": "كعك القدس بالسمسم",
+   "name_en": "Jerusalem sesame ka'ak",
+   "kcal": 300,
+   "protein": 9.0,
+   "carb": 55.0,
+   "fat": 5.0,
+   "serving_g": 100,
+   "group": "bakery",
+   "allergens": [
+    "gluten",
+    "sesame"
+   ],
+   "labels": [
+    "bread",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "zaatar_oil",
+   "name_ar": "زيت وزعتر",
+   "name_en": "Za'atar with olive oil",
+   "kcal": 550,
+   "protein": 5.0,
+   "carb": 12.0,
+   "fat": 53.0,
+   "serving_g": 20,
+   "group": "fat",
+   "allergens": [
+    "sesame"
+   ],
+   "labels": [
+    "olive",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "nabulsi_cheese",
+   "name_ar": "جبنة نابلسية",
+   "name_en": "Nabulsi cheese",
+   "kcal": 290,
+   "protein": 20.0,
+   "carb": 2.0,
+   "fat": 23.0,
+   "serving_g": 40,
+   "group": "dairy",
+   "allergens": [
+    "dairy"
+   ],
+   "labels": [
+    "cheese",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "lentil_soup",
+   "name_ar": "شوربة عدس",
+   "name_en": "Lentil soup",
+   "kcal": 70,
+   "protein": 4.0,
+   "carb": 11.0,
+   "fat": 1.5,
+   "serving_g": 300,
+   "group": "soup",
+   "allergens": [],
+   "labels": [
+    "soup",
+    "lentil",
+    "local",
+    "ramadan"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "freekeh_soup",
+   "name_ar": "شوربة فريكة",
+   "name_en": "Freekeh soup",
+   "kcal": 80,
+   "protein": 3.5,
+   "carb": 11.0,
+   "fat": 2.5,
+   "serving_g": 300,
+   "group": "soup",
+   "allergens": [
+    "gluten"
+   ],
+   "labels": [
+    "soup",
+    "grain",
+    "local",
+    "ramadan"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "knafeh",
+   "name_ar": "كنافة نابلسية",
+   "name_en": "Nabulsi knafeh",
+   "kcal": 330,
+   "protein": 7.0,
+   "carb": 38.0,
+   "fat": 17.0,
+   "serving_g": 120,
+   "group": "dessert",
+   "allergens": [
+    "gluten",
+    "dairy"
+   ],
+   "labels": [
+    "dessert",
+    "cake",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "qatayef_fried_nuts",
+   "name_ar": "قطايف مقلية بالجوز",
+   "name_en": "Fried qatayef with walnuts",
+   "kcal": 360,
+   "protein": 6.0,
+   "carb": 45.0,
+   "fat": 17.0,
+   "serving_g": 80,
+   "group": "dessert",
+   "allergens": [
+    "gluten",
+    "nuts"
+   ],
+   "labels": [
+    "dessert",
+    "pastry",
+    "local",
+    "ramadan"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "awameh",
+   "name_ar": "عوّامة",
+   "name_en": "Awameh",
+   "kcal": 380,
+   "protein": 4.0,
+   "carb": 55.0,
+   "fat": 16.0,
+   "serving_g": 60,
+   "group": "dessert",
+   "allergens": [
+    "gluten"
+   ],
+   "labels": [
+    "dessert",
+    "fried food",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "basbousa",
+   "name_ar": "هريسة (بسبوسة)",
+   "name_en": "Basbousa",
+   "kcal": 330,
+   "protein": 4.5,
+   "carb": 52.0,
+   "fat": 12.0,
+   "serving_g": 80,
+   "group": "dessert",
+   "allergens": [
+    "gluten",
+    "dairy"
+   ],
+   "labels": [
+    "dessert",
+    "cake",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "maamoul_dates",
+   "name_ar": "معمول بالتمر",
+   "name_en": "Date maamoul",
+   "kcal": 420,
+   "protein": 5.0,
+   "carb": 60.0,
+   "fat": 18.0,
+   "serving_g": 40,
+   "group": "dessert",
+   "allergens": [
+    "gluten"
+   ],
+   "labels": [
+    "dessert",
+    "pastry",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "qamar_aldin",
+   "name_ar": "قمر الدين (مشروب)",
+   "name_en": "Qamar al-din drink",
+   "kcal": 60,
+   "protein": 0.5,
+   "carb": 14.0,
+   "fat": 0.1,
+   "serving_g": 250,
+   "group": "drink",
+   "allergens": [],
+   "labels": [
+    "juice",
+    "drink",
+    "local",
+    "ramadan"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "tamarind_drink",
+   "name_ar": "تمر هندي (مشروب)",
+   "name_en": "Tamarind drink",
+   "kcal": 55,
+   "protein": 0.0,
+   "carb": 14.0,
+   "fat": 0.0,
+   "serving_g": 250,
+   "group": "drink",
+   "allergens": [],
+   "labels": [
+    "juice",
+    "drink",
+    "local",
+    "ramadan"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "jallab",
+   "name_ar": "جلّاب",
+   "name_en": "Jallab",
+   "kcal": 70,
+   "protein": 0.0,
+   "carb": 18.0,
+   "fat": 0.0,
+   "serving_g": 250,
+   "group": "drink",
+   "allergens": [],
+   "labels": [
+    "juice",
+    "drink",
+    "local",
+    "ramadan"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "arak_sous",
+   "name_ar": "عرق سوس",
+   "name_en": "Licorice root drink",
+   "kcal": 30,
+   "protein": 0.0,
+   "carb": 7.5,
+   "fat": 0.0,
+   "serving_g": 250,
+   "group": "drink",
+   "allergens": [],
+   "labels": [
+    "drink",
+    "local",
+    "ramadan"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  },
+  {
+   "id": "ayran",
+   "name_ar": "لبن عيران",
+   "name_en": "Ayran (yogurt drink)",
+   "kcal": 37,
+   "protein": 1.7,
+   "carb": 2.5,
+   "fat": 2.0,
+   "serving_g": 250,
+   "group": "dairy",
+   "allergens": [
+    "dairy"
+   ],
+   "labels": [
+    "milk",
+    "drink",
+    "local"
+   ],
+   "approx": true,
+   "price_per_kg": null,
+   "barcode": null
+  }
+ ]
+}

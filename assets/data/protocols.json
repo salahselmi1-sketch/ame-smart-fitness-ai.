@@ -1,0 +1,89 @@
+{
+  "version": 1,
+  "note": "Template protocols. Every protocol must be reviewed and approved by a licensed specialist inside the app before it can be assigned. High-risk protocols can never be assigned by the AI.",
+  "protocols": [
+    {
+      "id": "knee_general_strength",
+      "name_ar": "تقوية عامة للركبة (مرحلة متأخرة، بدون ألم حاد)",
+      "name_en": "General knee strengthening (late phase, no acute pain)",
+      "category": "sports_injury",
+      "risk_level": "moderate",
+      "status": "template",
+      "approved_by": null,
+      "domains": ["Muscle Strengthening", "Range of Motion", "Balance Training"],
+      "exercises": [
+        {"id": "glute_bridge", "sets": 2, "reps": "10-12", "notes_ar": "بدون ألم"},
+        {"id": "chair_squat", "sets": 2, "reps": "8-10", "notes_ar": "عمق مريح"},
+        {"id": "calf_raise", "sets": 2, "reps": "12-15"},
+        {"id": "single_leg_stance", "sets": 3, "reps": "20-30 s"}
+      ],
+      "progression_ar": "زيادة التكرارات ثم العمق ثم الحمل عند عدم وجود ألم يتجاوز 3/10 في اليوم التالي.",
+      "stop_criteria_ar": "تورم، ألم ≥ 4/10، عدم ثبات أو انغلاق المفصل."
+    },
+    {
+      "id": "shoulder_mobility_early",
+      "name_ar": "استعادة المدى الحركي للكتف",
+      "name_en": "Shoulder range-of-motion restoration",
+      "category": "limb_injury",
+      "risk_level": "moderate",
+      "status": "template",
+      "approved_by": null,
+      "domains": ["Range of Motion", "Postural Training"],
+      "exercises": [
+        {"id": "shoulder_rom_flexion", "sets": 2, "reps": "10"},
+        {"id": "wall_angel", "sets": 2, "reps": "8"},
+        {"id": "chin_tuck", "sets": 2, "reps": "10 × 5 s"}
+      ],
+      "progression_ar": "زيادة المدى تدريجياً حسب التحمل وبتوجيه المعالج.",
+      "stop_criteria_ar": "ألم حاد، فقدان قوة مفاجئ، تنميل."
+    },
+    {
+      "id": "senior_function",
+      "name_ar": "القدرات الوظيفية لكبار السن",
+      "name_en": "Functional capacity for older adults",
+      "category": "elderly",
+      "risk_level": "low",
+      "status": "template",
+      "approved_by": null,
+      "domains": ["Functional Activities", "Balance Training", "Endurance Training", "Activities of Daily Living"],
+      "exercises": [
+        {"id": "sit_to_stand", "sets": 2, "reps": "8-10"},
+        {"id": "wall_push_up", "sets": 2, "reps": "10"},
+        {"id": "tandem_stance", "sets": 3, "reps": "20 s"},
+        {"id": "march_in_place", "sets": 1, "reps": "3-5 min"},
+        {"id": "grip_squeeze", "sets": 2, "reps": "10"}
+      ],
+      "progression_ar": "زيادة المدة أو التكرارات 10% أسبوعياً عند الأداء الآمن.",
+      "stop_criteria_ar": "دوار، ألم صدر، ضيق نفس غير معتاد، سقوط."
+    },
+    {
+      "id": "hand_fine_motor",
+      "name_ar": "المهارات الحركية الدقيقة وقوة القبضة",
+      "name_en": "Fine motor and grip training",
+      "category": "neuro",
+      "risk_level": "low",
+      "status": "template",
+      "approved_by": null,
+      "domains": ["Fine Motor Training", "Grip Strength Training", "Coordination Training"],
+      "exercises": [
+        {"id": "finger_opposition", "sets": 3, "reps": "10"},
+        {"id": "grip_squeeze", "sets": 3, "reps": "10 × 3 s"}
+      ],
+      "progression_ar": "زيادة السرعة مع الحفاظ على الدقة، ثم إضافة مقاومة خفيفة.",
+      "stop_criteria_ar": "ألم أو تنميل متزايد."
+    },
+    {
+      "id": "post_surgery_return",
+      "name_ar": "العودة بعد الجراحة (يحدده الجراح/المعالج)",
+      "name_en": "Post-surgical return (defined by surgeon/therapist)",
+      "category": "post_surgery",
+      "risk_level": "high",
+      "status": "template",
+      "approved_by": null,
+      "domains": ["Functional Rehabilitation"],
+      "exercises": [],
+      "progression_ar": "يُحدد بالكامل بواسطة المختص المعالج وفق تعليمات الجراح.",
+      "stop_criteria_ar": "أي علامة عدوى أو ألم غير متوقع."
+    }
+  ]
+}

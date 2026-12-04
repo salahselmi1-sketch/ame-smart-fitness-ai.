@@ -1,0 +1,65 @@
+name: ame_smart_fitness_ai
+description: AME Smart Fitness AI — AI training, nutrition and functional rehabilitation system (offline-first).
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.5.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+
+  # Storage & security
+  sqflite: ^2.4.1
+  path: ^1.9.0
+  path_provider: ^2.1.5
+  shared_preferences: ^2.3.5
+  flutter_secure_storage: ^9.2.4
+  crypto: ^3.0.6
+  cryptography: ^2.7.0
+  archive: ">=3.6.1 <5.0.0"
+
+  # Camera & on-device vision (no network needed at runtime)
+  camera: ^0.11.0
+  google_mlkit_pose_detection: ^0.14.0
+  google_mlkit_image_labeling: ^0.14.0
+  google_mlkit_barcode_scanning: ^0.14.0
+  image_picker: ^1.1.2
+
+  # Voice
+  flutter_tts: ^4.2.0
+  speech_to_text: ^7.0.0
+
+  # Sensors & devices
+  sensors_plus: ^6.1.1
+  pedometer: ^4.0.2
+  geolocator: ^13.0.2
+  flutter_blue_plus: ^1.35.0
+  health: ^12.0.0
+  permission_handler: ^11.3.1
+
+  # Notifications
+  flutter_local_notifications: ^18.0.1
+  timezone: ^0.10.0
+
+  # UI, reports & sharing
+  fl_chart: ^0.70.2
+  pdf: ^3.11.1
+  share_plus: ^10.1.4
+  url_launcher: ^6.3.1
+  http: ^1.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/
+    - assets/fonts/

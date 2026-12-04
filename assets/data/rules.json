@@ -1,0 +1,441 @@
+{
+ "version": 2,
+ "rules": [
+  {
+   "id": "pain_reported",
+   "priority": 100,
+   "when": {
+    "metric": "pain_max_7d",
+    "op": ">=",
+    "value": 4
+   },
+   "action": "stop_exercise_refer",
+   "evidence": [
+    "pain_max_7d",
+    "pain_exercise"
+   ],
+   "confidence_base": 0.95,
+   "text_ar": "تم تسجيل ألم بدرجة 4 أو أكثر خلال الأيام السبعة الماضية. تم إيقاف التمرين المرتبط بالألم مؤقتاً، ويُنصح بمراجعة المختص قبل العودة إليه.",
+   "text_en": "Pain ≥ 4/10 was logged in the last 7 days. The related exercise is paused; consult a specialist before resuming."
+  },
+  {
+   "id": "excessive_fatigue",
+   "priority": 90,
+   "when": {
+    "any": [
+     {
+      "metric": "fatigue_avg_3d",
+      "op": ">=",
+      "value": 7
+     },
+     {
+      "metric": "readiness",
+      "op": "<",
+      "value": 40
+     }
+    ]
+   },
+   "action": "deload_or_rest",
+   "evidence": [
+    "fatigue_avg_3d",
+    "readiness",
+    "avg_sleep_h_7d"
+   ],
+   "confidence_base": 0.8,
+   "text_ar": "مستوى التعب مرتفع أو الجاهزية منخفضة. يُقترح يوم راحة أو جلسة حركة خفيفة، وتخفيض حجم التدريب 30–40% لعدة أيام.",
+   "text_en": "Fatigue is high or readiness low. Take a rest/mobility day and reduce training volume by 30–40% for a few days."
+  },
+  {
+   "id": "weight_loss_too_fast",
+   "priority": 70,
+   "when": {
+    "all": [
+     {
+      "metric": "weight_rate_pct_week",
+      "op": "<",
+      "value": -1.0
+     },
+     {
+      "metric": "weight_entries_21d",
+      "op": ">=",
+      "value": 4
+     }
+    ]
+   },
+   "action": "increase_calories_small",
+   "evidence": [
+    "weight_rate_pct_week",
+    "avg_kcal_vs_target_pct_14d"
+   ],
+   "confidence_base": 0.75,
+   "text_ar": "معدل نزول الوزن أسرع من 1% أسبوعياً، مما قد يزيد فقدان الكتلة العضلية. يُقترح رفع السعرات 100–200 سعرة يومياً.",
+   "text_en": "Weight is dropping faster than 1%/week, which may increase muscle loss. Consider adding 100–200 kcal/day."
+  },
+  {
+   "id": "weight_plateau",
+   "priority": 60,
+   "when": {
+    "all": [
+     {
+      "metric": "goal",
+      "op": "in",
+      "value": [
+       "loseWeight",
+       "burnFat"
+      ]
+     },
+     {
+      "metric": "weight_entries_21d",
+      "op": ">=",
+      "value": 4
+     },
+     {
+      "metric": "weight_change_pct_21d",
+      "op": ">",
+      "value": -0.5
+     }
+    ]
+   },
+   "action": "review_intake_activity",
+   "evidence": [
+    "weight_change_pct_21d",
+    "adherence_pct_14d",
+    "avg_kcal_vs_target_pct_14d",
+    "meal_log_days_14d",
+    "avg_steps_7d"
+   ],
+   "confidence_base": 0.7,
+   "text_ar": "لم ينخفض الوزن بشكل واضح خلال 3 أسابيع. راجع دقة تسجيل الوجبات والالتزام بالسعرات والنشاط اليومي، مع مراعاة أن تغيرات السوائل قد تخفي النزول مؤقتاً.",
+   "text_en": "No clear weight drop in 3 weeks. Review meal-logging accuracy, calorie adherence and daily activity; water shifts can mask loss temporarily."
+  },
+  {
+   "id": "gain_stalled",
+   "priority": 55,
+   "when": {
+    "all": [
+     {
+      "metric": "goal",
+      "op": "in",
+      "value": [
+       "buildMuscle",
+       "gainMass"
+      ]
+     },
+     {
+      "metric": "weight_entries_21d",
+      "op": ">=",
+      "value": 4
+     },
+     {
+      "metric": "weight_rate_pct_week",
+      "op": "<",
+      "value": 0.1
+     }
+    ]
+   },
+   "action": "increase_calories_small",
+   "evidence": [
+    "weight_rate_pct_week",
+    "avg_kcal_vs_target_pct_14d"
+   ],
+   "confidence_base": 0.65,
+   "text_ar": "الوزن لا يرتفع رغم هدف بناء العضلات. يُقترح زيادة 150–250 سعرة يومياً مع متابعة القوة.",
+   "text_en": "Weight is not increasing despite a muscle-gain goal. Consider +150–250 kcal/day while tracking strength."
+  },
+  {
+   "id": "performance_drop",
+   "priority": 65,
+   "when": {
+    "metric": "e1rm_trend_pct_week",
+    "op": "<",
+    "value": -1.0
+   },
+   "action": "review_load_recovery",
+   "evidence": [
+    "e1rm_trend_pct_week",
+    "avg_sleep_h_7d",
+    "fatigue_avg_3d",
+    "avg_protein_vs_target_pct_14d"
+   ],
+   "confidence_base": 0.7,
+   "text_ar": "انخفض مؤشر القوة المقدّر. راجع الحمل التدريبي والنوم والبروتين والاستشفاء قبل زيادة الأحمال.",
+   "text_en": "Estimated strength is trending down. Review training load, sleep, protein and recovery before adding load."
+  },
+  {
+   "id": "repeated_faults",
+   "priority": 75,
+   "when": {
+    "metric": "max_fault_repeats_14d",
+    "op": ">=",
+    "value": 3
+   },
+   "action": "regress_exercise",
+   "evidence": [
+    "max_fault_repeats_14d",
+    "fault_exercise",
+    "fault_code"
+   ],
+   "confidence_base": 0.8,
+   "text_ar": "يتكرر نفس الخطأ الحركي في هذا التمرين. يُقترح تخفيف الصعوبة أو الحمل، أو استخدام بديل أسهل حتى يتحسن الأداء.",
+   "text_en": "The same movement fault keeps recurring. Reduce difficulty/load or use an easier alternative until form improves."
+  },
+  {
+   "id": "progress_ready",
+   "priority": 40,
+   "when": {
+    "all": [
+     {
+      "metric": "top_set_success",
+      "op": "==",
+      "value": true
+     },
+     {
+      "metric": "fatigue_avg_3d",
+      "op": "<",
+      "value": 6
+     },
+     {
+      "not": {
+       "metric": "pain_max_7d",
+       "op": ">=",
+       "value": 4
+      }
+     }
+    ]
+   },
+   "action": "increase_load",
+   "evidence": [
+    "top_set_success",
+    "fatigue_avg_3d"
+   ],
+   "confidence_base": 0.75,
+   "text_ar": "أكملت أعلى عدد تكرارات مستهدف في جميع المجموعات. يُقترح زيادة الحمل 2.5–5% (أو تكرارين لتمارين وزن الجسم).",
+   "text_en": "You hit the top of the rep range on all sets. Increase load 2.5–5% (or +2 reps for bodyweight work)."
+  },
+  {
+   "id": "missing_equipment",
+   "priority": 30,
+   "when": {
+    "metric": "missing_equipment_count",
+    "op": ">",
+    "value": 0
+   },
+   "action": "suggest_alternatives",
+   "evidence": [
+    "missing_equipment_count"
+   ],
+   "confidence_base": 0.9,
+   "text_ar": "بعض تمارين الخطة تحتاج معدات غير متوفرة لديك. تم اقتراح بدائل مناسبة.",
+   "text_en": "Some planned exercises need equipment you don't have; alternatives were suggested."
+  },
+  {
+   "id": "low_adherence",
+   "priority": 50,
+   "when": {
+    "all": [
+     {
+      "metric": "sessions_planned_14d",
+      "op": ">=",
+      "value": 4
+     },
+     {
+      "metric": "adherence_pct_14d",
+      "op": "<",
+      "value": 60
+     }
+    ]
+   },
+   "action": "reorganize_plan",
+   "evidence": [
+    "adherence_pct_14d",
+    "sessions_planned_14d"
+   ],
+   "confidence_base": 0.8,
+   "text_ar": "نسبة الالتزام أقل من 60%. يُقترح تقليل عدد الأيام أو مدة الجلسة لتناسب ظروفك.",
+   "text_en": "Adherence is below 60%. Consider fewer days or shorter sessions to fit your schedule."
+  },
+  {
+   "id": "push_pull_imbalance",
+   "priority": 35,
+   "when": {
+    "any": [
+     {
+      "metric": "push_pull_ratio",
+      "op": ">",
+      "value": 1.5
+     },
+     {
+      "metric": "push_pull_ratio",
+      "op": "<",
+      "value": 0.67
+     }
+    ]
+   },
+   "action": "rebalance_program",
+   "evidence": [
+    "push_pull_ratio"
+   ],
+   "confidence_base": 0.7,
+   "text_ar": "يوجد عدم توازن بين مجموعات الدفع والسحب. يُقترح تعديل التوزيع ليقترب من 1:1.",
+   "text_en": "Push vs pull volume is unbalanced; aim closer to 1:1."
+  },
+  {
+   "id": "low_sleep",
+   "priority": 45,
+   "when": {
+    "metric": "avg_sleep_h_7d",
+    "op": "<",
+    "value": 6
+   },
+   "action": "improve_sleep",
+   "evidence": [
+    "avg_sleep_h_7d"
+   ],
+   "confidence_base": 0.7,
+   "text_ar": "متوسط النوم أقل من 6 ساعات. قلة النوم تؤثر على الاستشفاء والأداء؛ حاول الوصول إلى 7–9 ساعات.",
+   "text_en": "Average sleep is under 6 h, which impairs recovery and performance; aim for 7–9 h."
+  },
+  {
+   "id": "under_logging",
+   "priority": 20,
+   "when": {
+    "metric": "meal_log_days_14d",
+    "op": "<",
+    "value": 5
+   },
+   "action": "log_meals",
+   "evidence": [
+    "meal_log_days_14d"
+   ],
+   "confidence_base": 0.6,
+   "text_ar": "تسجيل الوجبات قليل، لذا فإن توصيات التغذية منخفضة الثقة. سجّل وجباتك لعدة أيام لتحسين الدقة.",
+   "text_en": "Few meals logged, so nutrition advice has low confidence. Log meals for several days."
+  },
+  {
+   "id": "low_protein",
+   "priority": 25,
+   "when": {
+    "all": [
+     {
+      "metric": "meal_log_days_14d",
+      "op": ">=",
+      "value": 5
+     },
+     {
+      "metric": "avg_protein_vs_target_pct_14d",
+      "op": "<",
+      "value": 80
+     }
+    ]
+   },
+   "action": "increase_protein",
+   "evidence": [
+    "avg_protein_vs_target_pct_14d"
+   ],
+   "confidence_base": 0.7,
+   "text_ar": "البروتين المسجل أقل من 80% من الاحتياج المقدر. أضف مصدر بروتين لكل وجبة.",
+   "text_en": "Logged protein is under 80% of target; add a protein source to each meal."
+  },
+  {
+   "id": "ramadan_dehydration_risk",
+   "priority": 85,
+   "when": {
+    "all": [
+     {
+      "metric": "ramadan_active",
+      "op": "==",
+      "value": true
+     },
+     {
+      "metric": "ramadan_water_pct_3d",
+      "op": "<",
+      "value": 70
+     }
+    ]
+   },
+   "action": "hydration_plan",
+   "evidence": [
+    "ramadan_water_pct_3d"
+   ],
+   "confidence_base": 0.75,
+   "text_ar": "شربك للماء بين الإفطار والسحور أقل من 70% من احتياجك التقديري. وزّع الماء على دفعات كل ساعة بعد الإفطار، وتجنب التمرين قبل الإفطار حتى يتحسن.",
+   "text_en": "Your water between iftar and suhoor is under 70% of your estimated need. Spread water hourly after iftar and avoid pre-iftar training until it improves."
+  },
+  {
+   "id": "ramadan_fasted_intensity_high",
+   "priority": 80,
+   "when": {
+    "all": [
+     {
+      "metric": "ramadan_active",
+      "op": "==",
+      "value": true
+     },
+     {
+      "metric": "ramadan_fasted_rpe_max_7d",
+      "op": ">=",
+      "value": 8
+     }
+    ]
+   },
+   "action": "deload_or_rest",
+   "evidence": [
+    "ramadan_fasted_rpe_max_7d"
+   ],
+   "confidence_base": 0.8,
+   "text_ar": "سجّلت جلسة شاقة (RPE ≥ 8) وأنت صائم. أثناء الصيام اجعل الشدة خفيفة (RPE ≤ 6)، وانقل التمارين الشاقة إلى ما بعد الإفطار.",
+   "text_en": "You logged a hard session (RPE ≥ 8) while fasting. Keep fasted training easy (RPE ≤ 6) and move hard work to after iftar."
+  },
+  {
+   "id": "ramadan_short_sleep",
+   "priority": 60,
+   "when": {
+    "all": [
+     {
+      "metric": "ramadan_active",
+      "op": "==",
+      "value": true
+     },
+     {
+      "metric": "avg_sleep_h_7d",
+      "op": "<",
+      "value": 6
+     }
+    ]
+   },
+   "action": "reorganize_plan",
+   "evidence": [
+    "avg_sleep_h_7d"
+   ],
+   "confidence_base": 0.7,
+   "text_ar": "نومك في رمضان أقل من 6 ساعات. اختر فترة التدريب بعد الإفطار بدل ما بعد التراويح، وخذ قيلولة قصيرة (20–30 دقيقة) إن أمكن.",
+   "text_en": "Your Ramadan sleep is under 6 h. Prefer the post-iftar window over post-taraweeh and take a 20–30 min nap if possible."
+  },
+  {
+   "id": "ramadan_weight_drop_fast",
+   "priority": 70,
+   "when": {
+    "all": [
+     {
+      "metric": "ramadan_active",
+      "op": "==",
+      "value": true
+     },
+     {
+      "metric": "weight_rate_pct_week",
+      "op": "<",
+      "value": -1.2
+     }
+    ]
+   },
+   "action": "increase_intake",
+   "evidence": [
+    "weight_rate_pct_week",
+    "weight_entries_21d"
+   ],
+   "confidence_base": 0.7,
+   "text_ar": "وزنك ينخفض بسرعة في رمضان (أكثر من 1.2% أسبوعياً). جزء منه سوائل، لكن تأكد من وجبة سحور كاملة ولا تهمل البروتين.",
+   "text_en": "Your weight is dropping fast in Ramadan (>1.2%/week). Part is fluid, but make sure suhoor is complete and protein is not neglected."
+  }
+ ]
+}

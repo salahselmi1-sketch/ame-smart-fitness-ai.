@@ -1,0 +1,123 @@
+[
+ {
+  "items": [
+   {
+    "food_id": "rice_cooked",
+    "grams": 150
+   },
+   {
+    "food_id": "bulgur_cooked",
+    "grams": 80
+   }
+  ],
+  "expected": {
+   "kcal": 261.4,
+   "protein": 6.5,
+   "carb": 57.2,
+   "fat": 0.6,
+   "cost": 0.0
+  }
+ },
+ {
+  "items": [
+   {
+    "food_id": "rice_cooked",
+    "grams": 35
+   },
+   {
+    "food_id": "bulgur_cooked",
+    "grams": 45
+   },
+   {
+    "food_id": "freekeh_dry",
+    "grams": 55
+   },
+   {
+    "food_id": "pita_white",
+    "grams": 65
+   },
+   {
+    "food_id": "pita_wholewheat",
+    "grams": 75
+   },
+   {
+    "food_id": "oats",
+    "grams": 85
+   },
+   {
+    "food_id": "pasta_cooked",
+    "grams": 95
+   },
+   {
+    "food_id": "potato_boiled",
+    "grams": 105
+   }
+  ],
+  "expected": {
+   "kcal": 1226.8,
+   "protein": 44.6,
+   "carb": 242.1,
+   "fat": 11.1,
+   "cost": 0.0
+  }
+ },
+ {
+  "items": [
+   {
+    "food_id": "unknown_food",
+    "grams": 100
+   }
+  ],
+  "expected": {
+   "kcal": 0.0,
+   "protein": 0.0,
+   "carb": 0.0,
+   "fat": 0.0,
+   "cost": 0.0
+  }
+ },
+ {
+  "items": [
+   {
+    "food_id": "rice_cooked",
+    "grams": 35
+   },
+   {
+    "food_id": "bulgur_cooked",
+    "grams": 45
+   },
+   {
+    "food_id": "freekeh_dry",
+    "grams": 55
+   },
+   {
+    "food_id": "pita_white",
+    "grams": 65
+   },
+   {
+    "food_id": "pita_wholewheat",
+    "grams": 75
+   },
+   {
+    "food_id": "oats",
+    "grams": 85
+   },
+   {
+    "food_id": "pasta_cooked",
+    "grams": 95
+   },
+   {
+    "food_id": "potato_boiled",
+    "grams": 105
+   }
+  ],
+  "servings": 4,
+  "expected": {
+   "kcal": 306.7,
+   "protein": 11.2,
+   "carb": 60.5,
+   "fat": 2.8,
+   "cost": 0.0
+  }
+ }
+]

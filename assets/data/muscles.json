@@ -1,0 +1,501 @@
+{
+ "version": 1,
+ "muscles": [
+  {
+   "id": "neck",
+   "name_ar": "عضلات الرقبة",
+   "name_en": "Neck muscles (SCM, upper trapezius, deep neck flexors)",
+   "location_ar": "مقدمة وجانبي وخلف العنق",
+   "location_en": "Front, sides and back of the neck",
+   "function_ar": "تثبيت الرأس وتحريكه في الانثناء والبسط والدوران والميل",
+   "function_en": "Stabilise and move the head (flexion, extension, rotation, side-bend)",
+   "movements_ar": [
+    "انثناء الرقبة",
+    "بسط الرقبة",
+    "الدوران",
+    "الميل الجانبي"
+   ],
+   "assisting": [
+    "upper_back",
+    "shoulders"
+   ],
+   "common_errors_ar": [
+    "دفع الرأس للأمام أثناء التمارين",
+    "رفع الكتفين نحو الأذنين"
+   ],
+   "precautions_ar": [
+    "تجنب الحركات السريعة أو الأحمال على الرأس",
+    "أوقف التمرين عند الدوار أو التنميل في الذراع"
+   ],
+   "view_front": true,
+   "view_back": true
+  },
+  {
+   "id": "shoulders",
+   "name_ar": "عضلات الكتف (الدالية والكفة المدورة)",
+   "name_en": "Shoulders (deltoids, rotator cuff)",
+   "location_ar": "أعلى الذراع حول مفصل الكتف",
+   "location_en": "Top of the arm around the shoulder joint",
+   "function_ar": "رفع الذراع للأمام والجانب والخلف وتثبيت مفصل الكتف",
+   "function_en": "Raise the arm forward/sideways/backward and stabilise the joint",
+   "movements_ar": [
+    "الثني",
+    "التبعيد",
+    "البسط",
+    "الدوران الداخلي والخارجي"
+   ],
+   "assisting": [
+    "chest",
+    "triceps",
+    "upper_back"
+   ],
+   "common_errors_ar": [
+    "رفع الكتف نحو الأذن",
+    "تقويس أسفل الظهر عند الضغط فوق الرأس"
+   ],
+   "precautions_ar": [
+    "تجنب الضغط فوق الرأس مع ألم الانحشار",
+    "ابدأ بأحمال خفيفة بعد إصابات الكفة المدورة"
+   ],
+   "view_front": true,
+   "view_back": true
+  },
+  {
+   "id": "chest",
+   "name_ar": "عضلات الصدر",
+   "name_en": "Chest (pectoralis major/minor)",
+   "location_ar": "مقدمة القفص الصدري",
+   "location_en": "Front of the rib cage",
+   "function_ar": "تقريب الذراع ودفعها للأمام وتدويرها للداخل",
+   "function_en": "Adduct, push forward and internally rotate the arm",
+   "movements_ar": [
+    "الدفع الأفقي",
+    "تقريب الذراع"
+   ],
+   "assisting": [
+    "triceps",
+    "shoulders"
+   ],
+   "common_errors_ar": [
+    "نزول غير كامل",
+    "فتح المرفقين 90° عن الجسم"
+   ],
+   "precautions_ar": [
+    "تجنب المدى الحركي المؤلم للكتف"
+   ],
+   "view_front": true,
+   "view_back": false
+  },
+  {
+   "id": "biceps",
+   "name_ar": "العضلة ذات الرأسين",
+   "name_en": "Biceps brachii",
+   "location_ar": "مقدمة العضد",
+   "location_en": "Front of the upper arm",
+   "function_ar": "ثني المرفق وتدوير الساعد للخارج",
+   "function_en": "Elbow flexion and forearm supination",
+   "movements_ar": [
+    "ثني المرفق",
+    "السحب"
+   ],
+   "assisting": [
+    "forearms",
+    "shoulders"
+   ],
+   "common_errors_ar": [
+    "أرجحة الجذع",
+    "تحريك المرفق للأمام"
+   ],
+   "precautions_ar": [
+    "تجنب الأحمال الثقيلة مع ألم وتر العضلة"
+   ],
+   "view_front": true,
+   "view_back": false
+  },
+  {
+   "id": "triceps",
+   "name_ar": "العضلة ثلاثية الرؤوس",
+   "name_en": "Triceps brachii",
+   "location_ar": "خلف العضد",
+   "location_en": "Back of the upper arm",
+   "function_ar": "بسط المرفق والمساعدة في بسط الكتف",
+   "function_en": "Elbow extension; assists shoulder extension",
+   "movements_ar": [
+    "بسط المرفق",
+    "الدفع"
+   ],
+   "assisting": [
+    "chest",
+    "shoulders"
+   ],
+   "common_errors_ar": [
+    "فتح المرفقين للخارج",
+    "قفل المرفق بعنف"
+   ],
+   "precautions_ar": [
+    "تجنب الألم في المرفق"
+   ],
+   "view_front": false,
+   "view_back": true
+  },
+  {
+   "id": "forearms",
+   "name_ar": "عضلات الساعد",
+   "name_en": "Forearm flexors/extensors",
+   "location_ar": "بين المرفق والرسغ",
+   "location_en": "Between elbow and wrist",
+   "function_ar": "ثني وبسط الرسغ والأصابع وقوة القبضة",
+   "function_en": "Wrist and finger flexion/extension, grip",
+   "movements_ar": [
+    "القبض",
+    "ثني الرسغ",
+    "بسط الرسغ"
+   ],
+   "assisting": [
+    "hands",
+    "biceps"
+   ],
+   "common_errors_ar": [
+    "ثني الرسغ أثناء الحمل"
+   ],
+   "precautions_ar": [
+    "خفف الحمل عند ألم المرفق الجانبي"
+   ],
+   "view_front": true,
+   "view_back": true
+  },
+  {
+   "id": "hands",
+   "name_ar": "عضلات اليد",
+   "name_en": "Intrinsic hand muscles",
+   "location_ar": "راحة اليد والأصابع",
+   "location_en": "Palm and fingers",
+   "function_ar": "الحركات الدقيقة للأصابع والقبضة الدقيقة",
+   "function_en": "Fine finger movements, precision grip",
+   "movements_ar": [
+    "القبضة الدقيقة",
+    "تبعيد وتقريب الأصابع"
+   ],
+   "assisting": [
+    "forearms"
+   ],
+   "common_errors_ar": [
+    "الضغط بقوة زائدة مع الألم"
+   ],
+   "precautions_ar": [
+    "مراعاة التهاب المفاصل والأعصاب الطرفية"
+   ],
+   "view_front": true,
+   "view_back": false
+  },
+  {
+   "id": "abs",
+   "name_ar": "عضلات البطن",
+   "name_en": "Abdominals (rectus abdominis, transversus)",
+   "location_ar": "مقدمة البطن",
+   "location_en": "Front of the abdomen",
+   "function_ar": "ثني الجذع وتثبيت العمود الفقري وزيادة الضغط داخل البطن",
+   "function_en": "Trunk flexion, spinal stabilisation, intra-abdominal pressure",
+   "movements_ar": [
+    "ثني الجذع",
+    "التثبيت"
+   ],
+   "assisting": [
+    "obliques",
+    "pelvis"
+   ],
+   "common_errors_ar": [
+    "شد الرقبة باليدين",
+    "حبس النفس"
+   ],
+   "precautions_ar": [
+    "تجنب حبس النفس مع ارتفاع الضغط",
+    "تعديل التمارين أثناء الحمل وبعد الولادة"
+   ],
+   "view_front": true,
+   "view_back": false
+  },
+  {
+   "id": "obliques",
+   "name_ar": "العضلات المائلة",
+   "name_en": "Obliques (internal/external)",
+   "location_ar": "جانبي البطن",
+   "location_en": "Sides of the abdomen",
+   "function_ar": "دوران الجذع وميله ومقاومة الدوران",
+   "function_en": "Trunk rotation, side-bend, anti-rotation",
+   "movements_ar": [
+    "الدوران",
+    "الميل الجانبي"
+   ],
+   "assisting": [
+    "abs",
+    "lower_back"
+   ],
+   "common_errors_ar": [
+    "الدوران السريع بالزخم"
+   ],
+   "precautions_ar": [
+    "تجنب الدوران مع الحمل عند آلام أسفل الظهر الحادة"
+   ],
+   "view_front": true,
+   "view_back": true
+  },
+  {
+   "id": "upper_back",
+   "name_ar": "عضلات الظهر (العريضة والمعينية وشبه المنحرفة)",
+   "name_en": "Upper back (lats, rhomboids, trapezius)",
+   "location_ar": "أعلى ووسط الظهر",
+   "location_en": "Upper and middle back",
+   "function_ar": "سحب الذراعين وتقريب لوحي الكتف وتثبيتهما",
+   "function_en": "Pull the arms, retract and stabilise the shoulder blades",
+   "movements_ar": [
+    "السحب الأفقي",
+    "السحب العمودي",
+    "تقريب لوحي الكتف"
+   ],
+   "assisting": [
+    "biceps",
+    "shoulders",
+    "forearms"
+   ],
+   "common_errors_ar": [
+    "رفع الكتفين",
+    "أرجحة الجسم"
+   ],
+   "precautions_ar": [
+    "تجنب السحب فوق الرأس مع ألم الكتف"
+   ],
+   "view_front": false,
+   "view_back": true
+  },
+  {
+   "id": "lower_back",
+   "name_ar": "العضلات القطنية (الناصبة للفقار)",
+   "name_en": "Lower back (erector spinae, multifidus)",
+   "location_ar": "على جانبي أسفل العمود الفقري",
+   "location_en": "Either side of the lumbar spine",
+   "function_ar": "بسط الجذع وتثبيت العمود الفقري",
+   "function_en": "Trunk extension and spinal stabilisation",
+   "movements_ar": [
+    "بسط الجذع",
+    "الثبات"
+   ],
+   "assisting": [
+    "glutes",
+    "hamstrings"
+   ],
+   "common_errors_ar": [
+    "تقويس الظهر المفرط",
+    "تدوير الظهر تحت الحمل"
+   ],
+   "precautions_ar": [
+    "أوقف التمرين مع ألم ممتد إلى الساق أو تنميل"
+   ],
+   "view_front": false,
+   "view_back": true
+  },
+  {
+   "id": "pelvis",
+   "name_ar": "عضلات الحوض (قاع الحوض وثانيات الورك)",
+   "name_en": "Pelvic muscles (pelvic floor, hip flexors)",
+   "location_ar": "داخل الحوض ومقدمة الورك",
+   "location_en": "Inside the pelvis and front of the hip",
+   "function_ar": "دعم أعضاء الحوض وثني الورك وتثبيت الحوض",
+   "function_en": "Support pelvic organs, hip flexion, pelvic stability",
+   "movements_ar": [
+    "ثني الورك",
+    "تثبيت الحوض"
+   ],
+   "assisting": [
+    "abs",
+    "quads"
+   ],
+   "common_errors_ar": [
+    "ميل الحوض الزائد للأمام"
+   ],
+   "precautions_ar": [
+    "تعديل التمارين بعد الولادة أو جراحة الحوض بإشراف المختص"
+   ],
+   "view_front": true,
+   "view_back": false
+  },
+  {
+   "id": "glutes",
+   "name_ar": "العضلات الألوية",
+   "name_en": "Glutes (maximus, medius, minimus)",
+   "location_ar": "الأرداف",
+   "location_en": "Buttocks",
+   "function_ar": "بسط الورك وتبعيده وتثبيت الحوض أثناء المشي",
+   "function_en": "Hip extension, abduction, pelvic stability in gait",
+   "movements_ar": [
+    "بسط الورك",
+    "التبعيد",
+    "الدوران الخارجي"
+   ],
+   "assisting": [
+    "hamstrings",
+    "lower_back",
+    "abductors"
+   ],
+   "common_errors_ar": [
+    "الاعتماد على أسفل الظهر بدلاً من الورك"
+   ],
+   "precautions_ar": [
+    "تجنب المدى المؤلم بعد إصابات الورك"
+   ],
+   "view_front": false,
+   "view_back": true
+  },
+  {
+   "id": "quads",
+   "name_ar": "عضلات الفخذ الأمامية",
+   "name_en": "Quadriceps",
+   "location_ar": "مقدمة الفخذ",
+   "location_en": "Front of the thigh",
+   "function_ar": "بسط الركبة والمساعدة في ثني الورك",
+   "function_en": "Knee extension; rectus femoris assists hip flexion",
+   "movements_ar": [
+    "بسط الركبة",
+    "القرفصاء",
+    "الصعود"
+   ],
+   "assisting": [
+    "glutes",
+    "adductors"
+   ],
+   "common_errors_ar": [
+    "انهيار الركبة للداخل",
+    "رفع الكعبين"
+   ],
+   "precautions_ar": [
+    "خفف العمق مع ألم الركبة الأمامي"
+   ],
+   "view_front": true,
+   "view_back": false
+  },
+  {
+   "id": "hamstrings",
+   "name_ar": "عضلات الفخذ الخلفية",
+   "name_en": "Hamstrings",
+   "location_ar": "خلف الفخذ",
+   "location_en": "Back of the thigh",
+   "function_ar": "ثني الركبة وبسط الورك",
+   "function_en": "Knee flexion and hip extension",
+   "movements_ar": [
+    "ثني الركبة",
+    "بسط الورك",
+    "الانحناء من الورك"
+   ],
+   "assisting": [
+    "glutes",
+    "calves"
+   ],
+   "common_errors_ar": [
+    "تدوير الظهر في تمارين الانحناء"
+   ],
+   "precautions_ar": [
+    "تجنب الإطالة القوية بعد الشد العضلي الحاد"
+   ],
+   "view_front": false,
+   "view_back": true
+  },
+  {
+   "id": "adductors",
+   "name_ar": "العضلات المقربة",
+   "name_en": "Hip adductors",
+   "location_ar": "الجهة الداخلية للفخذ",
+   "location_en": "Inner thigh",
+   "function_ar": "تقريب الفخذ وتثبيت الحوض",
+   "function_en": "Hip adduction, pelvic stability",
+   "movements_ar": [
+    "تقريب الورك"
+   ],
+   "assisting": [
+    "quads",
+    "pelvis"
+   ],
+   "common_errors_ar": [
+    "التباعد الزائد في الإطالة"
+   ],
+   "precautions_ar": [
+    "تجنب الألم في الأربية"
+   ],
+   "view_front": true,
+   "view_back": false
+  },
+  {
+   "id": "abductors",
+   "name_ar": "العضلات المبعدة",
+   "name_en": "Hip abductors (glute med/min, TFL)",
+   "location_ar": "جانب الورك",
+   "location_en": "Side of the hip",
+   "function_ar": "تبعيد الفخذ ومنع هبوط الحوض أثناء الوقوف على رجل واحدة",
+   "function_en": "Hip abduction; prevent pelvic drop on one leg",
+   "movements_ar": [
+    "تبعيد الورك",
+    "الوقوف على رجل"
+   ],
+   "assisting": [
+    "glutes"
+   ],
+   "common_errors_ar": [
+    "ميل الجذع للتعويض"
+   ],
+   "precautions_ar": [
+    "ابدأ بدون مقاومة بعد جراحة الورك"
+   ],
+   "view_front": true,
+   "view_back": true
+  },
+  {
+   "id": "calves",
+   "name_ar": "عضلات الساق",
+   "name_en": "Calves (gastrocnemius, soleus)",
+   "location_ar": "خلف أسفل الساق",
+   "location_en": "Back of the lower leg",
+   "function_ar": "ثني القدم للأسفل والمساعدة في ثني الركبة",
+   "function_en": "Ankle plantarflexion; assists knee flexion",
+   "movements_ar": [
+    "رفع الكعب",
+    "الدفع أثناء المشي والجري"
+   ],
+   "assisting": [
+    "feet",
+    "hamstrings"
+   ],
+   "common_errors_ar": [
+    "الحركة السريعة دون تحكم"
+   ],
+   "precautions_ar": [
+    "تجنب القفز مع إصابة وتر أخيل"
+   ],
+   "view_front": false,
+   "view_back": true
+  },
+  {
+   "id": "feet",
+   "name_ar": "عضلات القدم",
+   "name_en": "Foot muscles (intrinsics, tibialis anterior)",
+   "location_ar": "باطن القدم ومقدمة الساق",
+   "location_en": "Sole of the foot and front of the shin",
+   "function_ar": "دعم قوس القدم والتوازن ورفع مقدمة القدم",
+   "function_en": "Arch support, balance, ankle dorsiflexion",
+   "movements_ar": [
+    "ثني القدم للأعلى",
+    "قبض أصابع القدم",
+    "التوازن"
+   ],
+   "assisting": [
+    "calves"
+   ],
+   "common_errors_ar": [
+    "انهيار قوس القدم"
+   ],
+   "precautions_ar": [
+    "مراعاة اعتلال الأعصاب لدى مرضى السكري"
+   ],
+   "view_front": true,
+   "view_back": true
+  }
+ ]
+}

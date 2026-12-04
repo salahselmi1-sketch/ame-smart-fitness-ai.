@@ -1,0 +1,59 @@
+[
+ {
+  "case": {
+   "sessions_planned": 8,
+   "sessions": [
+    {
+     "pain": 5,
+     "goal_scores": {
+      "a": 20,
+      "b": 40
+     },
+     "stop_flag": false
+    },
+    {
+     "pain": 7,
+     "goal_scores": {
+      "a": 30,
+      "b": 45
+     },
+     "stop_flag": true
+    },
+    {
+     "pain": 3,
+     "goal_scores": {
+      "a": 60,
+      "b": 70
+     },
+     "stop_flag": false
+    }
+   ]
+  },
+  "expected": {
+   "sessions_done": 3,
+   "sessions_planned": 8,
+   "completion_pct": 37.5,
+   "goal_attainment_latest": 65.0,
+   "goal_attainment_change": 35.0,
+   "pain_first": 5,
+   "pain_latest": 3,
+   "stop_flags": 1
+  }
+ },
+ {
+  "case": {
+   "sessions_planned": 0,
+   "sessions": []
+  },
+  "expected": {
+   "sessions_done": 0,
+   "sessions_planned": 0,
+   "completion_pct": null,
+   "goal_attainment_latest": null,
+   "goal_attainment_change": null,
+   "pain_first": null,
+   "pain_latest": null,
+   "stop_flags": 0
+  }
+ }
+]

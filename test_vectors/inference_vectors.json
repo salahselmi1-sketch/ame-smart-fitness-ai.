@@ -1,0 +1,264 @@
+[
+ {
+  "name": "empty",
+  "metrics": {
+   "goal": "fitness"
+  },
+  "expected": []
+ },
+ {
+  "name": "pain_and_fatigue",
+  "metrics": {
+   "goal": "fitness",
+   "pain_max_7d": 6,
+   "pain_exercise": "squat_bw",
+   "fatigue_avg_3d": 8.5,
+   "readiness": 35,
+   "avg_sleep_h_7d": 5.2
+  },
+  "expected": [
+   {
+    "rule_id": "pain_reported",
+    "action": "stop_exercise_refer",
+    "priority": 100,
+    "confidence": 0.95,
+    "missing": [],
+    "evidence_keys": [
+     "pain_exercise",
+     "pain_max_7d"
+    ]
+   },
+   {
+    "rule_id": "excessive_fatigue",
+    "action": "deload_or_rest",
+    "priority": 90,
+    "confidence": 0.8,
+    "missing": [],
+    "evidence_keys": [
+     "avg_sleep_h_7d",
+     "fatigue_avg_3d",
+     "readiness"
+    ]
+   },
+   {
+    "rule_id": "low_sleep",
+    "action": "improve_sleep",
+    "priority": 45,
+    "confidence": 0.7,
+    "missing": [],
+    "evidence_keys": [
+     "avg_sleep_h_7d"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "plateau",
+  "metrics": {
+   "goal": "loseWeight",
+   "weight_entries_21d": 6,
+   "weight_change_pct_21d": 0.1,
+   "adherence_pct_14d": 90,
+   "meal_log_days_14d": 3
+  },
+  "expected": [
+   {
+    "rule_id": "weight_plateau",
+    "action": "review_intake_activity",
+    "priority": 60,
+    "confidence": 0.5,
+    "missing": [
+     "avg_kcal_vs_target_pct_14d",
+     "avg_steps_7d"
+    ],
+    "evidence_keys": [
+     "adherence_pct_14d",
+     "goal",
+     "meal_log_days_14d",
+     "weight_change_pct_21d",
+     "weight_entries_21d"
+    ]
+   },
+   {
+    "rule_id": "under_logging",
+    "action": "log_meals",
+    "priority": 20,
+    "confidence": 0.6,
+    "missing": [],
+    "evidence_keys": [
+     "meal_log_days_14d"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "too_fast_loss",
+  "metrics": {
+   "goal": "burnFat",
+   "weight_entries_21d": 8,
+   "weight_change_pct_21d": -4.5,
+   "weight_rate_pct_week": -1.6
+  },
+  "expected": [
+   {
+    "rule_id": "weight_loss_too_fast",
+    "action": "increase_calories_small",
+    "priority": 70,
+    "confidence": 0.5,
+    "missing": [
+     "avg_kcal_vs_target_pct_14d"
+    ],
+    "evidence_keys": [
+     "weight_entries_21d",
+     "weight_rate_pct_week"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "progress_ready_missing_fatigue",
+  "metrics": {
+   "goal": "buildMuscle",
+   "top_set_success": true,
+   "e1rm_trend_pct_week": 1.2,
+   "readiness": 80,
+   "adherence_pct_14d": 95
+  },
+  "expected": []
+ },
+ {
+  "name": "progress_ready",
+  "metrics": {
+   "goal": "buildMuscle",
+   "top_set_success": true,
+   "fatigue_avg_3d": 3,
+   "e1rm_trend_pct_week": 1.2,
+   "adherence_pct_14d": 95
+  },
+  "expected": [
+   {
+    "rule_id": "progress_ready",
+    "action": "increase_load",
+    "priority": 40,
+    "confidence": 0.5,
+    "missing": [
+     "pain_max_7d"
+    ],
+    "evidence_keys": [
+     "fatigue_avg_3d",
+     "top_set_success"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "progress_blocked_by_pain",
+  "metrics": {
+   "goal": "buildMuscle",
+   "top_set_success": true,
+   "fatigue_avg_3d": 3,
+   "pain_max_7d": 5,
+   "pain_exercise": "goblet_squat"
+  },
+  "expected": [
+   {
+    "rule_id": "pain_reported",
+    "action": "stop_exercise_refer",
+    "priority": 100,
+    "confidence": 0.95,
+    "missing": [],
+    "evidence_keys": [
+     "pain_exercise",
+     "pain_max_7d"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "faults",
+  "metrics": {
+   "goal": "fitness",
+   "max_fault_repeats_14d": 6,
+   "fault_exercise": "squat_bw",
+   "fault_code": "knee_valgus"
+  },
+  "expected": [
+   {
+    "rule_id": "repeated_faults",
+    "action": "regress_exercise",
+    "priority": 75,
+    "confidence": 0.8,
+    "missing": [],
+    "evidence_keys": [
+     "fault_code",
+     "fault_exercise",
+     "max_fault_repeats_14d"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "low_adherence_protein",
+  "metrics": {
+   "goal": "buildMuscle",
+   "adherence_pct_14d": 30,
+   "sessions_planned_14d": 6,
+   "avg_protein_vs_target_pct_14d": 60,
+   "meal_log_days_14d": 10
+  },
+  "expected": [
+   {
+    "rule_id": "low_adherence",
+    "action": "reorganize_plan",
+    "priority": 50,
+    "confidence": 0.8,
+    "missing": [],
+    "evidence_keys": [
+     "adherence_pct_14d",
+     "sessions_planned_14d"
+    ]
+   },
+   {
+    "rule_id": "low_protein",
+    "action": "increase_protein",
+    "priority": 25,
+    "confidence": 0.7,
+    "missing": [],
+    "evidence_keys": [
+     "avg_protein_vs_target_pct_14d",
+     "meal_log_days_14d"
+    ]
+   }
+  ]
+ },
+ {
+  "name": "imbalance_equipment",
+  "metrics": {
+   "goal": "fitness",
+   "push_pull_ratio": 2.4,
+   "missing_equipment_count": 3
+  },
+  "expected": [
+   {
+    "rule_id": "push_pull_imbalance",
+    "action": "rebalance_program",
+    "priority": 35,
+    "confidence": 0.7,
+    "missing": [],
+    "evidence_keys": [
+     "push_pull_ratio"
+    ]
+   },
+   {
+    "rule_id": "missing_equipment",
+    "action": "suggest_alternatives",
+    "priority": 30,
+    "confidence": 0.9,
+    "missing": [],
+    "evidence_keys": [
+     "missing_equipment_count"
+    ]
+   }
+  ]
+ }
+]

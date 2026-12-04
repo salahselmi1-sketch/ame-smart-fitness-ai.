@@ -1,0 +1,615 @@
+[
+ {
+  "fn": "bmi",
+  "args": [
+   70,
+   175
+  ],
+  "expected": {
+   "bmi": 22.9,
+   "category": "normal"
+  }
+ },
+ {
+  "fn": "bmi",
+  "args": [
+   50,
+   160
+  ],
+  "expected": {
+   "bmi": 19.5,
+   "category": "normal"
+  }
+ },
+ {
+  "fn": "bmi",
+  "args": [
+   95,
+   170
+  ],
+  "expected": {
+   "bmi": 32.9,
+   "category": "obese_1"
+  }
+ },
+ {
+  "fn": "bmi",
+  "args": [
+   130,
+   165
+  ],
+  "expected": {
+   "bmi": 47.8,
+   "category": "obese_3"
+  }
+ },
+ {
+  "fn": "bmi",
+  "args": [
+   45,
+   172
+  ],
+  "expected": {
+   "bmi": 15.2,
+   "category": "underweight"
+  }
+ },
+ {
+  "fn": "bmr_mifflin",
+  "args": [
+   "male",
+   80,
+   180,
+   30
+  ],
+  "expected": 1780.0
+ },
+ {
+  "fn": "bmr_harris",
+  "args": [
+   "male",
+   80,
+   180,
+   30
+  ],
+  "expected": 1854.0
+ },
+ {
+  "fn": "bmr_mifflin",
+  "args": [
+   "female",
+   60,
+   165,
+   45
+  ],
+  "expected": 1245.0
+ },
+ {
+  "fn": "bmr_harris",
+  "args": [
+   "female",
+   60,
+   165,
+   45
+  ],
+  "expected": 1319.0
+ },
+ {
+  "fn": "bmr_mifflin",
+  "args": [
+   "male",
+   100,
+   175,
+   70
+  ],
+  "expected": 1749.0
+ },
+ {
+  "fn": "bmr_harris",
+  "args": [
+   "male",
+   100,
+   175,
+   70
+  ],
+  "expected": 1870.0
+ },
+ {
+  "fn": "bmr_mifflin",
+  "args": [
+   "female",
+   52,
+   158,
+   22
+  ],
+  "expected": 1237.0
+ },
+ {
+  "fn": "bmr_harris",
+  "args": [
+   "female",
+   52,
+   158,
+   22
+  ],
+  "expected": 1323.0
+ },
+ {
+  "fn": "bmr_katch",
+  "args": [
+   80,
+   20
+  ],
+  "expected": 1752.0
+ },
+ {
+  "fn": "bmr_katch",
+  "args": [
+   60,
+   30
+  ],
+  "expected": 1277.0
+ },
+ {
+  "fn": "tdee",
+  "args": [
+   1780,
+   "sedentary"
+  ],
+  "expected": 2136.0
+ },
+ {
+  "fn": "tdee",
+  "args": [
+   1780,
+   "light"
+  ],
+  "expected": 2448.0
+ },
+ {
+  "fn": "tdee",
+  "args": [
+   1400,
+   "moderate"
+  ],
+  "expected": 2170.0
+ },
+ {
+  "fn": "tdee",
+  "args": [
+   1600,
+   "very"
+  ],
+  "expected": 2760.0
+ },
+ {
+  "fn": "tdee",
+  "args": [
+   1900,
+   "extreme"
+  ],
+  "expected": 3610.0
+ },
+ {
+  "fn": "target_calories",
+  "args": [
+   2448,
+   1780,
+   "male",
+   "deficit",
+   "beginner"
+  ],
+  "expected": 1958.0
+ },
+ {
+  "fn": "target_calories",
+  "args": [
+   1650,
+   1300,
+   "female",
+   "deficit",
+   "beginner"
+  ],
+  "expected": 1320.0
+ },
+ {
+  "fn": "target_calories",
+  "args": [
+   2448,
+   1780,
+   "male",
+   "surplus",
+   "beginner"
+  ],
+  "expected": 2693.0
+ },
+ {
+  "fn": "target_calories",
+  "args": [
+   2448,
+   1780,
+   "male",
+   "surplus",
+   "advanced"
+  ],
+  "expected": 2570.0
+ },
+ {
+  "fn": "target_calories",
+  "args": [
+   2000,
+   1400,
+   "female",
+   "maintenance",
+   "beginner"
+  ],
+  "expected": 2000
+ },
+ {
+  "fn": "target_calories",
+  "args": [
+   1500,
+   1250,
+   "female",
+   "deficit",
+   "beginner"
+  ],
+  "expected": 1250.0
+ },
+ {
+  "fn": "macros",
+  "args": [
+   1958,
+   80,
+   180,
+   "loseWeight",
+   30
+  ],
+  "expected": {
+   "kcal": 1958,
+   "protein_g": 160.0,
+   "fat_g": 59.0,
+   "carb_g": 197.0,
+   "notes": []
+  }
+ },
+ {
+  "fn": "macros",
+  "args": [
+   2693,
+   70,
+   175,
+   "buildMuscle",
+   25
+  ],
+  "expected": {
+   "kcal": 2693,
+   "protein_g": 126.0,
+   "fat_g": 81.0,
+   "carb_g": 365.0,
+   "notes": []
+  }
+ },
+ {
+  "fn": "macros",
+  "args": [
+   1800,
+   120,
+   165,
+   "burnFat",
+   40
+  ],
+  "expected": {
+   "kcal": 1800,
+   "protein_g": 136.0,
+   "fat_g": 72.0,
+   "carb_g": 152.0,
+   "notes": [
+    "protein_on_reference_weight",
+    "fat_raised_to_minimum"
+   ]
+  }
+ },
+ {
+  "fn": "macros",
+  "args": [
+   2000,
+   70,
+   170,
+   "fitness",
+   70
+  ],
+  "expected": {
+   "kcal": 2000,
+   "protein_g": 98.0,
+   "fat_g": 60.0,
+   "carb_g": 267.0,
+   "notes": []
+  }
+ },
+ {
+  "fn": "macros",
+  "args": [
+   900,
+   90,
+   180,
+   "strength",
+   30
+  ],
+  "expected": {
+   "kcal": 900,
+   "protein_g": 162.0,
+   "fat_g": 54.0,
+   "carb_g": 0,
+   "notes": [
+    "fat_raised_to_minimum",
+    "carb_floor_zero"
+   ]
+  }
+ },
+ {
+  "fn": "fluids_ml",
+  "args": [
+   70,
+   0
+  ],
+  "expected": 2450.0
+ },
+ {
+  "fn": "fluids_ml",
+  "args": [
+   80,
+   1
+  ],
+  "expected": 3300.0
+ },
+ {
+  "fn": "fluids_ml",
+  "args": [
+   60,
+   1.5
+  ],
+  "expected": 2850.0
+ },
+ {
+  "fn": "activity_kcal",
+  "args": [
+   5.0,
+   70,
+   30
+  ],
+  "expected": 183.8
+ },
+ {
+  "fn": "activity_kcal",
+  "args": [
+   3.5,
+   82.5,
+   45
+  ],
+  "expected": 227.4
+ },
+ {
+  "fn": "activity_kcal",
+  "args": [
+   8.3,
+   60,
+   20
+  ],
+  "expected": 174.3
+ },
+ {
+  "fn": "estimate_1rm",
+  "args": [
+   100,
+   5,
+   0
+  ],
+  "expected": 114.6
+ },
+ {
+  "fn": "estimate_1rm",
+  "args": [
+   60,
+   8,
+   2
+  ],
+  "expected": 80.0
+ },
+ {
+  "fn": "estimate_1rm",
+  "args": [
+   40,
+   10,
+   3
+  ],
+  "expected": null
+ },
+ {
+  "fn": "estimate_1rm",
+  "args": [
+   80,
+   1,
+   0
+  ],
+  "expected": 80.0
+ },
+ {
+  "fn": "estimate_1rm",
+  "args": [
+   50,
+   3,
+   1
+  ],
+  "expected": 55.6
+ },
+ {
+  "fn": "epley",
+  "args": [
+   100,
+   5
+  ],
+  "expected": 116.7
+ },
+ {
+  "fn": "brzycki",
+  "args": [
+   100,
+   5
+  ],
+  "expected": 112.5
+ },
+ {
+  "fn": "epley",
+  "args": [
+   60,
+   10
+  ],
+  "expected": 80.0
+ },
+ {
+  "fn": "brzycki",
+  "args": [
+   60,
+   10
+  ],
+  "expected": 80.0
+ },
+ {
+  "fn": "adherence_pct",
+  "args": [
+   7,
+   8
+  ],
+  "expected": 87.5
+ },
+ {
+  "fn": "adherence_pct",
+  "args": [
+   0,
+   3
+  ],
+  "expected": 0.0
+ },
+ {
+  "fn": "adherence_pct",
+  "args": [
+   10,
+   8
+  ],
+  "expected": 100.0
+ },
+ {
+  "fn": "adherence_pct",
+  "args": [
+   3,
+   0
+  ],
+  "expected": 0.0
+ },
+ {
+  "fn": "goal_progress_pct",
+  "args": [
+   90,
+   85,
+   80
+  ],
+  "expected": 50.0
+ },
+ {
+  "fn": "goal_progress_pct",
+  "args": [
+   90,
+   95,
+   80
+  ],
+  "expected": 0.0
+ },
+ {
+  "fn": "goal_progress_pct",
+  "args": [
+   60,
+   65,
+   70
+  ],
+  "expected": 50.0
+ },
+ {
+  "fn": "goal_progress_pct",
+  "args": [
+   70,
+   70,
+   70
+  ],
+  "expected": 100
+ },
+ {
+  "fn": "linear_slope",
+  "args": [
+   [
+    0,
+    1,
+    2,
+    3
+   ],
+   [
+    80,
+    79.5,
+    79.1,
+    78.4
+   ]
+  ],
+  "expected": -0.5199999999999989
+ },
+ {
+  "fn": "weekly_weight_change_kg",
+  "args": [
+   -500
+  ],
+  "expected": -0.45
+ },
+ {
+  "fn": "waist_to_height",
+  "args": [
+   90,
+   175
+  ],
+  "expected": 0.514
+ },
+ {
+  "fn": "session_load",
+  "args": [
+   7,
+   45
+  ],
+  "expected": 315.0
+ },
+ {
+  "fn": "volume_load",
+  "args": [
+   [
+    [
+     10,
+     60
+    ],
+    [
+     8,
+     62.5
+    ],
+    [
+     6,
+     65
+    ]
+   ]
+  ],
+  "expected": 1490.0
+ },
+ {
+  "fn": "intensity_pct",
+  "args": [
+   80,
+   100
+  ],
+  "expected": 80.0
+ }
+]

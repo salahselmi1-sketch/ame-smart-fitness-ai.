@@ -1,0 +1,81 @@
+== 2026-12-03T11:17:26Z
+== Dart structural check (imports, pubspec packages, brackets, cross-file symbols)
+OK
+60 files checked
+== Reference implementation tests
+reference/tests/test_ramadan.py::test_ramadan_isha_and_adjustments PASSED [ 21%]
+reference/tests/test_ramadan.py::test_order_and_extreme_latitude PASSED  [ 23%]
+reference/tests/test_ramadan.py::test_plan_day_rules PASSED              [ 25%]
+reference/tests/test_ramadan.py::test_hydration_schedule PASSED          [ 27%]
+reference/tests/test_ramadan.py::test_meal_plans_accuracy PASSED         [ 29%]
+reference/tests/test_ramadan.py::test_ramadan_structure_and_dishes PASSED [ 31%]
+reference/tests/test_ramadan.py::test_allergies_respected_with_dishes PASSED [ 34%]
+reference/tests/test_ramadan.py::test_local_dishes_energy_consistent PASSED [ 36%]
+reference/tests/test_reference.py::test_dart_rounding_half_away_from_zero PASSED [ 38%]
+reference/tests/test_reference.py::test_bmi PASSED                       [ 40%]
+reference/tests/test_reference.py::test_mifflin PASSED                   [ 42%]
+reference/tests/test_reference.py::test_katch_and_tdee PASSED            [ 44%]
+reference/tests/test_reference.py::test_target_calories_floor_and_surplus PASSED [ 46%]
+reference/tests/test_reference.py::test_macros PASSED                    [ 48%]
+reference/tests/test_reference.py::test_one_rm PASSED                    [ 51%]
+reference/tests/test_reference.py::test_misc PASSED                      [ 53%]
+reference/tests/test_reference.py::test_screening PASSED                 [ 55%]
+reference/tests/test_reference.py::test_emergency_and_pain PASSED        [ 57%]
+reference/tests/test_reference.py::test_hiit_gating_and_rehab_approval PASSED [ 59%]
+reference/tests/test_reference.py::test_missing_metric_never_fires PASSED [ 61%]
+reference/tests/test_reference.py::test_pain_rule_top_priority_and_explained PASSED [ 63%]
+reference/tests/test_reference.py::test_confidence_scales_with_completeness PASSED [ 65%]
+reference/tests/test_reference.py::test_operators PASSED                 [ 68%]
+reference/tests/test_reference.py::test_readiness PASSED                 [ 70%]
+reference/tests/test_reference.py::test_nutrition_scaling PASSED         [ 72%]
+reference/tests/test_reference.py::test_rehab_progress PASSED            [ 74%]
+reference/tests/test_reference.py::test_angle_math PASSED                [ 76%]
+reference/tests/test_reference.py::test_squat_counts_exact_reps[1] PASSED [ 78%]
+reference/tests/test_reference.py::test_squat_counts_exact_reps[3] PASSED [ 80%]
+reference/tests/test_reference.py::test_squat_counts_exact_reps[5] PASSED [ 82%]
+reference/tests/test_reference.py::test_squat_counts_exact_reps[8] PASSED [ 85%]
+reference/tests/test_reference.py::test_partial_reps_not_counted PASSED  [ 87%]
+reference/tests/test_reference.py::test_too_fast_flagged_but_counted PASSED [ 89%]
+reference/tests/test_reference.py::test_major_fault_pauses_until_resume_and_start_position PASSED [ 91%]
+reference/tests/test_reference.py::test_low_confidence_pauses_analysis PASSED [ 93%]
+reference/tests/test_reference.py::test_plank_hold_time_accurate PASSED  [ 95%]
+reference/tests/test_reference.py::test_plank_sag_stops_timer PASSED     [ 97%]
+reference/tests/test_reference.py::test_vectors_file_matches_reference PASSED [100%]
+
+============================== 47 passed in 0.13s ==============================
+== Server tests
+collecting ... collected 6 items / 1 skipped
+
+server/tests/test_logic.py::test_hash_roundtrip_and_format_matches_app PASSED [ 16%]
+server/tests/test_logic.py::test_jwt PASSED                              [ 33%]
+server/tests/test_logic.py::test_rbac_mirrors_app PASSED                 [ 50%]
+server/tests/test_logic.py::test_rbac_table_identical_to_dart PASSED     [ 66%]
+server/tests/test_logic.py::test_ai_policy_cannot_be_widened PASSED      [ 83%]
+server/tests/test_logic.py::test_locked_preamble_identical_to_app PASSED [100%]
+
+=========================== short test summary info ============================
+SKIPPED [1] server/tests/test_api.py:4: could not import 'fastapi': No module named 'fastapi'
+========================= 6 passed, 1 skipped in 0.07s =========================
+== Vectors regenerate deterministically
+deterministic: yes
+== JSON assets parse
+ok assets/data/exercises.json
+ok assets/data/foods.json
+ok assets/data/muscles.json
+ok assets/data/pose_rules.json
+ok assets/data/protocols.json
+ok assets/data/rules.json
+ok assets/data/tests.json
+ok test_vectors/calc_vectors.json
+ok test_vectors/home_program_vectors.json
+ok test_vectors/inference_vectors.json
+ok test_vectors/mealplan_vectors.json
+ok test_vectors/nutrition_vectors.json
+ok test_vectors/pose_vectors.json
+ok test_vectors/ramadan_vectors.json
+ok test_vectors/readiness_vectors.json
+ok test_vectors/rehab_vectors.json
+ok test_vectors/safety_vectors.json
+ok test_vectors/security_vectors.json
+== Python syntax (server)
+ok

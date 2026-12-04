@@ -1,0 +1,14 @@
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+pubspec.lock
+android/key.properties
+android/app/*.jks
+*.jks
+*.keystore
+server/.env
+server/*.db
+__pycache__/
+.pytest_cache/

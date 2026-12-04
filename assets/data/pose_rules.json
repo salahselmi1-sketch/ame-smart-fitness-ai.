@@ -1,0 +1,307 @@
+{
+ "version": 1,
+ "rules": {
+  "squat": {
+   "type": "reps",
+   "joints": [
+    "hip",
+    "knee",
+    "ankle"
+   ],
+   "direction": "decrease",
+   "start": 160,
+   "target": 100,
+   "min_rep_s": 1.2,
+   "view": "front_or_side",
+   "faults": [
+    {
+     "code": "knee_valgus",
+     "severity": "major",
+     "params": {
+      "ratio": 0.75
+     }
+    },
+    {
+     "code": "trunk_lean",
+     "severity": "minor",
+     "params": {
+      "max_deg": 50
+     }
+    },
+    {
+     "code": "asymmetry",
+     "severity": "minor",
+     "params": {
+      "joints": [
+       "hip",
+       "knee",
+       "ankle"
+      ],
+      "max_deg": 20
+     }
+    }
+   ]
+  },
+  "lunge": {
+   "type": "reps",
+   "joints": [
+    "hip",
+    "knee",
+    "ankle"
+   ],
+   "direction": "decrease",
+   "start": 160,
+   "target": 105,
+   "min_rep_s": 1.2,
+   "view": "side",
+   "faults": [
+    {
+     "code": "trunk_lean",
+     "severity": "minor",
+     "params": {
+      "max_deg": 30
+     }
+    }
+   ]
+  },
+  "push_up": {
+   "type": "reps",
+   "joints": [
+    "shoulder",
+    "elbow",
+    "wrist"
+   ],
+   "direction": "decrease",
+   "start": 155,
+   "target": 100,
+   "min_rep_s": 1.0,
+   "view": "side",
+   "faults": [
+    {
+     "code": "hip_sag",
+     "severity": "major",
+     "params": {
+      "min_deg": 155
+     },
+     "phase": "always"
+    },
+    {
+     "code": "hip_pike",
+     "severity": "minor",
+     "params": {
+      "min_deg": 155
+     },
+     "phase": "always"
+    }
+   ]
+  },
+  "bicep_curl": {
+   "type": "reps",
+   "joints": [
+    "shoulder",
+    "elbow",
+    "wrist"
+   ],
+   "direction": "decrease",
+   "start": 150,
+   "target": 65,
+   "min_rep_s": 1.2,
+   "view": "side",
+   "faults": [
+    {
+     "code": "elbow_drift",
+     "severity": "minor",
+     "params": {
+      "max_deg": 30
+     }
+    },
+    {
+     "code": "trunk_lean",
+     "severity": "minor",
+     "params": {
+      "max_deg": 15
+     }
+    }
+   ]
+  },
+  "shoulder_press": {
+   "type": "reps",
+   "joints": [
+    "shoulder",
+    "elbow",
+    "wrist"
+   ],
+   "direction": "increase",
+   "start": 100,
+   "target": 155,
+   "min_rep_s": 1.0,
+   "view": "front",
+   "faults": [
+    {
+     "code": "trunk_lean",
+     "severity": "minor",
+     "params": {
+      "max_deg": 15
+     }
+    },
+    {
+     "code": "shoulder_tilt",
+     "severity": "minor",
+     "params": {
+      "max_deg": 10
+     }
+    },
+    {
+     "code": "asymmetry",
+     "severity": "minor",
+     "params": {
+      "joints": [
+       "shoulder",
+       "elbow",
+       "wrist"
+      ],
+      "max_deg": 25
+     }
+    }
+   ]
+  },
+  "lateral_raise": {
+   "type": "reps",
+   "joints": [
+    "hip",
+    "shoulder",
+    "elbow"
+   ],
+   "direction": "increase",
+   "start": 30,
+   "target": 75,
+   "min_rep_s": 1.2,
+   "view": "front",
+   "faults": [
+    {
+     "code": "shoulder_tilt",
+     "severity": "minor",
+     "params": {
+      "max_deg": 10
+     }
+    },
+    {
+     "code": "trunk_lean",
+     "severity": "minor",
+     "params": {
+      "max_deg": 15
+     }
+    }
+   ]
+  },
+  "glute_bridge": {
+   "type": "reps",
+   "joints": [
+    "shoulder",
+    "hip",
+    "knee"
+   ],
+   "direction": "increase",
+   "start": 140,
+   "target": 165,
+   "min_rep_s": 1.0,
+   "view": "side",
+   "faults": []
+  },
+  "sit_to_stand": {
+   "type": "reps",
+   "joints": [
+    "hip",
+    "knee",
+    "ankle"
+   ],
+   "direction": "increase",
+   "start": 115,
+   "target": 160,
+   "min_rep_s": 0.8,
+   "view": "side",
+   "faults": []
+  },
+  "plank": {
+   "type": "hold",
+   "joints": [
+    "shoulder",
+    "hip",
+    "ankle"
+   ],
+   "hold_range": [
+    155,
+    180
+   ],
+   "view": "side",
+   "faults": [
+    {
+     "code": "hip_sag",
+     "severity": "major",
+     "params": {
+      "min_deg": 150
+     }
+    },
+    {
+     "code": "hip_pike",
+     "severity": "minor",
+     "params": {
+      "min_deg": 155
+     }
+    }
+   ]
+  },
+  "wall_sit": {
+   "type": "hold",
+   "joints": [
+    "hip",
+    "knee",
+    "ankle"
+   ],
+   "hold_range": [
+    75,
+    115
+   ],
+   "view": "side",
+   "faults": []
+  }
+ },
+ "fault_text": {
+  "knee_valgus": {
+   "ar": "الركبتان تنهاران للداخل. ادفع الركبتين للخارج باتجاه أصابع القدم.",
+   "en": "Knees caving in. Push knees out over your toes."
+  },
+  "trunk_lean": {
+   "ar": "الجذع يميل كثيراً. ارفع الصدر وحافظ على ظهر مستقيم.",
+   "en": "Too much forward lean. Lift your chest and keep a neutral spine."
+  },
+  "asymmetry": {
+   "ar": "الحركة غير متساوية بين الجانبين. وزّع الوزن بالتساوي.",
+   "en": "Left and right are uneven. Distribute the load evenly."
+  },
+  "hip_sag": {
+   "ar": "الورك منخفض. شد البطن والألوية لاستقامة الجسم.",
+   "en": "Hips sagging. Brace abs and glutes to straighten your body."
+  },
+  "hip_pike": {
+   "ar": "الورك مرتفع. أنزل الورك ليستقيم الجسم.",
+   "en": "Hips too high. Lower them into a straight line."
+  },
+  "elbow_drift": {
+   "ar": "المرفق يتحرك للأمام. ثبّت المرفق بجانب الجسم.",
+   "en": "Elbow drifting forward. Pin it to your side."
+  },
+  "shoulder_tilt": {
+   "ar": "الكتفان غير متوازيين. ارفع الذراعين بالتساوي.",
+   "en": "Shoulders uneven. Move both arms evenly."
+  },
+  "too_fast": {
+   "ar": "الحركة سريعة. أبطئ وتحكم بالنزول.",
+   "en": "Too fast. Slow down and control the descent."
+  },
+  "incomplete_rom": {
+   "ar": "المدى الحركي غير مكتمل. انزل أكثر إن كان ذلك مريحاً.",
+   "en": "Incomplete range. Go a little deeper if comfortable."
+  }
+ }
+}
